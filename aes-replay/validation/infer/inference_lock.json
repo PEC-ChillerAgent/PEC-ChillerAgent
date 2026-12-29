@@ -1,0 +1,55 @@
+{
+ "spec": {
+  "adapter_manifest": "d3f2f4aa5bec0bc6ef747eb69c58e7396b54d8ffad1201ddfc3f87305fb229c4",
+  "arms": [
+   "CE",
+   "KD",
+   "shuffle",
+   "mean",
+   "pairCE",
+   "pairKD",
+   "pairShuffle",
+   "pairMean",
+   "hardCE",
+   "hardKD",
+   "hardShuffle",
+   "hardMean",
+   "hardPairCE",
+   "hardPairKD",
+   "hardPairShuffle",
+   "hardPairMean",
+   "origCE",
+   "origKD"
+  ],
+  "batch14": 224,
+  "batch8": 448,
+  "count": 448,
+  "ids_digest": "e5070e193e09d48dbdbd0574362cf86332f89374413bfc544803e55917665d4f",
+  "longest": 202,
+  "old_panel_token_overlap_count": 0,
+  "orders": "79b6530e296b4d5ae9d86302e29d221bad3f4f69145c27b289d28d4eaccf7340",
+  "prior": "Qwen3-8B plus focused1186",
+  "prompts": "8e71ef12325bc2a661da9940d36ffb5c59d578b78f3390991864986713c331ef",
+  "seeds": [
+   20261225,
+   17,
+   41,
+   73,
+   109
+  ],
+  "sources": {
+   "base_verified.json": "7ca18e3e8c57ee7c538a3675c0616b85ade90c3defabcd2de9422f1a83e66541",
+   "checkbase.py": "6af2dde20b4f576601f93df1a8a9a4f325ae65e0cde451c0bd48d0dc905deb68",
+   "finish.py": "93da484215d621fc099b91972ad571b187c689f21646af7f90ed4b6df7046024",
+   "run.py": "f59b35bb611f0fdc98b9dca272216528c707c09f4a0b1e060df087a56dbc0909"
+  },
+  "study_lock_sha256": "72e3caaa1b538f953c5be88f438da53d853c26245984af129602f79f54241902",
+  "teacher": "Qwen3-14B",
+  "token_digest": "7b6751cd7015b1c098045316fc31d8cf78ae3e18a1e9350a998eed345bd4f507",
+  "tokenizer": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "tokens": 66220,
+  "training_manifest": "9a5be7b8cfe3bc953b0b6c24fc96d3ea6d03ff7ed10e21b14f979539bee7f335",
+  "training_updates": 0
+ },
+ "utc": "2026-12-29T05:16:11+00:00"
+}

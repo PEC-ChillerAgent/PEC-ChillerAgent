@@ -1,6 +1,8 @@
 # PEC-ChillerAgent | Decision replay for work orders
 
-Companion to *Tracing errors in chiller work orders through decision replay with PEC-ChillerAgent*. Version 1.1 includes the original results and a [research addendum](addendum/README.md) with paired clause-order inference, engineering checks and the revised figures. The original tag remains available. The parent application implements the earlier workflow.
+Companion to *Tracing errors in chiller work orders through decision replay with PEC-ChillerAgent*. Version 1.2 adds a [third, constructed panel](validation/README.md), including 448 new evaluation prompts, recorded scores and an additional rule fixed before the new wording was available. See [availability and exclusions](validation/DATA_AVAILABILITY.md). From this directory, run `python -B -E -s -S -X utf8 validation/verify_validation.py` for the new analysis and see [the current figure instructions](validation/README.md) for Figures 2, 4 and 5. The original checks below are retained for the first two panels.
+
+Version 1.1 includes the original results and a [research addendum](addendum/README.md) with paired clause-order inference, engineering checks and the revised figures. The original tag remains available. The parent application implements the earlier workflow.
 
 See [the methods and data dictionary](METHODS.md) for a worked example, variable definitions, table mappings and the optional adapter implementation. See [metadata](metadata.json) for attribution and sources.
 

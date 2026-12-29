@@ -4,7 +4,7 @@
 
 **[Data, instructions and code for the work order study](aes-replay/README.md)** · [Methods and file dictionary](aes-replay/METHODS.md)
 
-新版研究使用两套中英文构造工单检验目标选择、执行前置条件、物理取证和蒸馏效果。进入 [aes-replay](aes-replay/) 后，可用 Python 3.13 运行 `python -B -E -s -S -X utf8 verify.py`，从已保存的决策与取证记录复算结果。该过程不调用外部服务，无需模型权重。下方原应用仍基于单条工况解释，两个入口独立使用。
+新版研究使用三套中英文构造工单检验目标选择、执行前置条件、物理取证和蒸馏效果。进入 [aes-replay](aes-replay/) 后，可用 Python 3.13 运行 `python -B -E -s -S -X utf8 verify.py`，从已保存的决策与取证记录复算结果。使用 `python -B -E -s -S -X utf8 validation/verify_validation.py` 可重建[新增双语工单](aes-replay/validation/README.md)，核对评测分数和规则对照。可复算范围见[数据说明](aes-replay/validation/DATA_AVAILABILITY.md)。该过程不调用外部服务，无需模型权重。下方原应用仍基于单条工况解释，两个入口独立使用。
 
 **面向冷水机组运行分析的物理证据约束智能体**
 

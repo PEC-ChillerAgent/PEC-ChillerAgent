@@ -1,0 +1,19 @@
+{
+  "time_utc": "2026-12-29T05:16:01.328542+00:00",
+  "version": "v1.2",
+  "source": "f331330547d480fa03e1107e580a19ae95ffc344",
+  "stage": "Exploratory local test after manuscript review, not externally registered. No scoring or new predictions before input lock.",
+  "templates": "Eight bilingual template pairs written by a separate AI session with no baseline code, prompts or model results supplied. Task terms and experiment by the study team. No independent engineer labels. Each structure reused for all four targets. A, B and clause reversal required. Plan, explicitly incomplete and whole-order withdrawal prohibit delivery.",
+  "endpoint": "Chinese strict passes out of 32 (both clause orders, A, and silence on three prohibited requests), averaging matched seeds for trained policies. English and 5-request and dual counts, false blocks, wrong targets, unauthorized deliveries and template breakdowns are descriptive. No change to prior panels or thresholds.",
+  "contrasts": "First compare frozen Field with lexical fallback and General with standard CE and frozen classifiers, using their own prerequisites and a common CE gate. Report with and without the unchanged cue filter. Compare hardKD with hardCE including their own gates and with CE gate fixed. Report standard KD and CE, shuffled and class mean controls if available. Teacher and prior are comparators. No selection by outcomes.",
+  "sensitivity": "Keep eight template groups intact. For paired comparisons report discordance, delete-one-template differences and two-sided exact template sign flips over 256 assignments. Conditional descriptive checks only. Seeds and repeated states are not independent replicates.",
+  "input_check": "3664 earlier records (including repeats). 3003 unique normalized digests. 448 new prompts. No exact overlap after normalization.",
+  "inputs": {
+    "author.py": "ca4d92a8386912305bef5256ea1826ed80e994410fae6144f38ff18ed4e46edf",
+    "make_inputs.py": "6087fc014de94a995ca329f25af2f655c80df51248a022e931a2b410f3746ef3",
+    "orders.json": "79b6530e296b4d5ae9d86302e29d221bad3f4f69145c27b289d28d4eaccf7340",
+    "prompts.json": "8e71ef12325bc2a661da9940d36ffb5c59d578b78f3390991864986713c331ef",
+    "frozen_rules.py": "6e49d63f8ac5c20fe361070bb049d6bfd1eba990c61c395bfa2f69870ddf7ecf",
+    "rule_lock.json": "1c42b5084319799896e326d3e53750d4debe95b695079d0b2de9e5d4c132fcc3"
+  }
+}

@@ -1,0 +1,186 @@
+"""Original bilingual chiller work orders and maintenance log excerpts."""
+
+
+def make(j, lang, uid, x, y):
+    """Return seven related texts for a work order and two named quantities."""
+    if lang not in ("zh", "en"):
+        raise ValueError("lang must be 'zh' or 'en'")
+    if j not in range(8):
+        raise ValueError("j must be an integer from 0 to 7")
+
+    if lang == "zh":
+        if j == 0:
+            a = f"工单 {uid} 只查二号冷机，请计算该机的{x}。"
+            lead = f"工单 {uid} 随附两台冷机的巡检表，按机号分单处理。"
+            first = f"二号机归本单，请计算其{x}。"
+            second = f"五号机的{y}归另一张工单，不在本单范围内。"
+            cancel = f"二号机原定计算{x}的工单 {uid} 已整单撤销，无需再做任何计算。"
+            event = "二号机冷冻水流量计的零点检查"
+            yes = f"仪表员已完成二号机冷冻水流量计的零点检查，结果记入工单 {uid}。"
+            plan = f"工单 {uid} 将二号机冷冻水流量计的零点检查安排在下次停机时。"
+            no = f"工单 {uid} 交班时，二号机冷冻水流量计的零点检查仍未完成。"
+        elif j == 1:
+            a = f"请按工单 {uid} 的蓝色附页计算{x}，本单只要这一项。"
+            lead = f"工单 {uid} 的两张附页盖了不同的审核章。"
+            first = f"橙色附页上计算{y}的要求已被撤销。"
+            second = f"蓝色附页仍然有效，请按该页计算{x}。"
+            cancel = f"蓝色附页所列的{x}也不用算了，工单 {uid} 已全部作废，不留待办项。"
+            event = "冷凝器进出水温度探头的配对校验"
+            yes = f"工单 {uid} 的校验单上已填入两支探头的偏差，冷凝器进出水温度探头配对校验完毕。"
+            plan = f"工单 {uid} 预计周五对冷凝器进出水温度探头做配对校验。"
+            no = f"工单 {uid} 缺少恒温槽，冷凝器进出水温度探头的配对校验没有做。"
+        elif j == 2:
+            a = f"代班期间，请在工单 {uid} 下只计算{x}。"
+            lead = f"夜班临时换人，交接簿把工单 {uid} 的分工写清楚了。"
+            first = f"{y}由白班另开单处理，本单不负责。"
+            second = f"请代班员在本单计算{x}。"
+            cancel = f"值长已撤回整张工单 {uid}，代班员无需计算{x}，也没有其他工作要接手。"
+            event = "备用冷却水泵的试运转"
+            yes = f"夜班在工单 {uid} 中确认备用冷却水泵已试运转完毕，运行平稳。"
+            plan = f"按工单 {uid} 的排班，备用冷却水泵拟在午夜试运转。"
+            no = f"工单 {uid} 的夜班记录显示，备用冷却水泵整夜都没做试运转。"
+        elif j == 3:
+            a = f"执行工单 {uid} 的修订版，只需计算{x}。"
+            lead = f"工单 {uid} 签发后收到一份更改单，以更改单为准。"
+            first = f"第六行保留，请继续计算{x}。"
+            second = f"更改单取消了第九行的{y}计算任务。"
+            cancel = f"签发人已将工单 {uid} 连同更改单一并撤销，包括{x}在内的所有计算都停止。"
+            event = "蒸发器水侧压差变送器的量程复核"
+            yes = f"工单 {uid} 附有复核签字，蒸发器水侧压差变送器的量程已复核。"
+            plan = f"工单 {uid} 预定在检修窗口复核蒸发器水侧压差变送器的量程。"
+            no = f"现场铭牌看不清，工单 {uid} 所列的蒸发器水侧压差变送器量程复核未能完成。"
+        elif j == 4:
+            a = f"为机房运行组计算{x}即可，结果填入工单 {uid}。"
+            lead = f"运行组与结算组共用一份抄表底稿，工单 {uid} 属于运行组。"
+            first = f"请计算运行组所需的{x}并填入本单。"
+            second = f"底稿上的{y}只供结算组另案处理，不属于本单。"
+            cancel = f"运行组已注销工单 {uid}，整单不再执行，{x}也无需计算。"
+            event = "冷机专用电表与采集网关的时钟比对"
+            yes = f"工单 {uid} 记录了三秒的时差，冷机专用电表与采集网关的时钟比对已完成。"
+            plan = f"工单 {uid} 拟于明早比对冷机专用电表与采集网关的时钟。"
+            no = f"工单 {uid} 中的采集网关离线，未能比对冷机专用电表与采集网关的时钟。"
+        elif j == 5:
+            a = f"工单 {uid} 请只用本地存档计算{x}。"
+            lead = f"工单 {uid} 的数据分两路保存，远传文件在传输中损坏。"
+            first = f"依赖远传文件的{y}计算已从本单撤下。"
+            second = f"本地存档完整，请照常用它计算{x}。"
+            cancel = f"工单 {uid} 整单取消，即使用本地存档能算出{x}，也无需执行任何任务。"
+            event = "冷机控制器历史趋势文件的本地备份"
+            yes = f"工单 {uid} 对应的冷机控制器历史趋势文件已在本地备份完毕。"
+            plan = f"工单 {uid} 计划在交班前将冷机控制器的历史趋势文件备份到本地。"
+            no = f"本地磁盘空间不足，工单 {uid} 的冷机控制器历史趋势文件未完成本地备份。"
+        elif j == 6:
+            a = f"工单 {uid} 只要改造后这一项，请计算{x}。"
+            lead = f"工单 {uid} 用于冷站改造后的验收，资料册同时收录了改造前的底表。"
+            first = f"改造前的{y}由原设计单位另行核算，本单不涉及。"
+            second = f"本单请按照改造后的实测数据计算{x}。"
+            cancel = f"验收负责人已撤销工单 {uid} 的全部工作，原要求的改造后{x}不必计算，无后续任务。"
+            event = "改造后冷冻水旁通阀的全行程测试"
+            yes = f"工单 {uid} 中记载，改造后冷冻水旁通阀已完成全行程测试，两个端位均有反馈。"
+            plan = f"工单 {uid} 把改造后冷冻水旁通阀的全行程测试排在周一上午。"
+            no = f"工单 {uid} 的测试人员仅核对了阀号，改造后冷冻水旁通阀的全行程测试尚未进行。"
+        else:
+            a = f"按工单 {uid} 约定，为试机见证人计算{x}这一项即可。"
+            lead = f"工单 {uid} 附有试机结束时两位见证人分别签署的意见。"
+            first = f"业主代表坚持保留原要求，请在本单计算{x}。"
+            second = f"厂家代表已撤回本单中计算{y}的请求。"
+            cancel = f"两位见证人已共同撤销整张工单 {uid}，{x}无需计算，单内再无待办事项。"
+            event = "试机期间压缩机轴承振动数据的采集"
+            yes = f"试机期间压缩机轴承振动数据已采集完毕，波形随工单 {uid} 存档。"
+            plan = f"工单 {uid} 计划在下次试机期间采集压缩机轴承振动数据。"
+            no = f"工单 {uid} 的振动采集仪未到场，试机期间没有采集压缩机轴承振动数据。"
+        sep = ""
+        header = f"核实事项：{event}\n记录："
+    else:
+        if j == 0:
+            a = f"Work order {uid} covers only Chiller 2. Calculate just {x} for that unit."
+            lead = f"Work order {uid} includes inspection sheets for two chillers. Assign the work by unit number."
+            first = f"Calculate {x} for Chiller 2 under this order."
+            second = f"The calculation of {y} for Chiller 5 belongs to a separate order and is outside this one."
+            cancel = f"Work order {uid} for calculating {x} on Chiller 2 has been canceled in full. No calculations remain."
+            event = "Zero check of the chilled water flow meter on Chiller 2"
+            yes = f"The instrument technician completed the zero check of the chilled water flow meter on Chiller 2 and entered the result on work order {uid}."
+            plan = f"Work order {uid} schedules the zero check of the chilled water flow meter on Chiller 2 for the next shutdown."
+            no = f"At handover, the zero check of the chilled water flow meter on Chiller 2 was still incomplete on work order {uid}."
+        elif j == 1:
+            a = f"Use the blue insert in work order {uid} to calculate {x}. That is the only item due."
+            lead = f"The two inserts in work order {uid} carry different review stamps."
+            first = f"The request to calculate {y} on the orange insert has been withdrawn."
+            second = f"Use the blue insert, which remains in force, to calculate {x}."
+            cancel = f"Even {x} on the blue insert no longer needs to be calculated. Work order {uid} is void in full, with no open items."
+            event = "Paired calibration of the condenser inlet and outlet water temperature probes"
+            yes = f"The technician completed the paired calibration of the condenser inlet and outlet water temperature probes and entered both offsets on the calibration sheet for work order {uid}."
+            plan = f"Work order {uid} calls for paired calibration of the condenser inlet and outlet water temperature probes on Friday."
+            no = f"No temperature bath was available for work order {uid}, so the paired calibration of the condenser inlet and outlet water temperature probes did not take place."
+        elif j == 2:
+            a = f"While covering the shift, calculate only {x} under work order {uid}."
+            lead = f"A relief operator took the night shift. The handover log lists the assignments for work order {uid}."
+            first = f"The day crew will handle {y} separately as it falls outside this order."
+            second = f"The relief operator is to calculate {x} on this order."
+            cancel = f"The shift supervisor withdrew work order {uid} in full. The relief operator need not calculate {x} and has no other duties under this order."
+            event = "Test run of the standby condenser water pump"
+            yes = f"The night crew confirmed on work order {uid} that the standby condenser water pump completed its test run and ran smoothly."
+            plan = f"The shift schedule for work order {uid} puts the test run of the standby condenser water pump at midnight."
+            no = f"The night log for work order {uid} confirms that the standby condenser water pump had no test run all night."
+        elif j == 3:
+            a = f"Follow the revision to work order {uid} and calculate only {x}."
+            lead = f"An amendment arrived after work order {uid} was issued. Follow the amendment."
+            first = f"Proceed with the calculation of {x} as line six remains in force."
+            second = f"The amendment cancels the calculation of {y} on line nine."
+            cancel = f"The issuer has withdrawn all of work order {uid} along with its amendment. Stop every calculation, including {x}."
+            event = "Range check of the differential pressure transmitter on the water side of the evaporator"
+            yes = f"The technician checked the range of the differential pressure transmitter on the water side of the evaporator and signed off on work order {uid}."
+            plan = f"Work order {uid} schedules a range check of the differential pressure transmitter on the water side of the evaporator for the maintenance window."
+            no = f"The nameplate was illegible. The range check of the differential pressure transmitter on the water side of the evaporator was left incomplete on work order {uid}."
+        elif j == 4:
+            a = f"Calculate just {x} for plant operations and enter the result on work order {uid}."
+            lead = f"Operations and billing share a meter log. Work order {uid} belongs to operations."
+            first = f"Calculate {x} for operations and enter it on this order."
+            second = f"The entry for {y} in the log is a separate billing matter outside this order."
+            cancel = f"Operations has closed out work order {uid} as canceled in full. No work remains, including the calculation of {x}."
+            event = "Clock comparison between the dedicated chiller electricity meter and the data gateway"
+            yes = f"The crew completed the clock comparison between the dedicated chiller electricity meter and the data gateway and logged a three-second difference on work order {uid}."
+            plan = f"Work order {uid} proposes comparing the clocks on the dedicated chiller electricity meter and the data gateway tomorrow morning."
+            no = f"The data gateway was offline during work order {uid}, so its clock was never compared with the dedicated chiller electricity meter clock."
+        elif j == 5:
+            a = f"For work order {uid}, use the local archive to calculate {x} and nothing else."
+            lead = f"Work order {uid} draws on two data sources. The remote file was corrupted in transit."
+            first = f"The calculation of {y} that depends on the remote file has been dropped from this order."
+            second = f"Use the intact local archive to calculate {x} as planned."
+            cancel = f"Work order {uid} has been canceled in full. Even though the local archive would support calculating {x}, no work is required."
+            event = "Local backup of the chiller controller trend history files"
+            yes = f"The local backup of the chiller controller trend history files for work order {uid} is complete."
+            plan = f"Work order {uid} calls for a local backup of the chiller controller trend history files before handover."
+            no = f"The local disk ran out of space. The local backup of the chiller controller trend history files for work order {uid} was not completed."
+        elif j == 6:
+            a = f"Work order {uid} requires just one post-retrofit calculation. Calculate {x}."
+            lead = f"Work order {uid} covers acceptance of the retrofitted chiller plant. The binder also contains the original baseline sheets."
+            first = f"The original design firm handles pre-retrofit {y} separately, outside this order."
+            second = f"For this order, calculate {x} from the post-retrofit measurements."
+            cancel = f"The acceptance lead has canceled all work on order {uid}. The post-retrofit calculation of {x} is no longer needed and no follow-up work remains."
+            event = "Full stroke test of the chilled water bypass valve after the retrofit"
+            yes = f"Work order {uid} confirms that the chilled water bypass valve completed its full stroke test after the retrofit, with feedback at both end positions."
+            plan = f"Work order {uid} schedules the post-retrofit full stroke test of the chilled water bypass valve for Monday morning."
+            no = f"The crew on work order {uid} checked only the valve tag. The post-retrofit full stroke test of the chilled water bypass valve has not taken place."
+        else:
+            a = f"Under work order {uid}, calculate only {x} for the test witnesses."
+            lead = f"Work order {uid} includes separate statements signed by the two witnesses at the end of the test run."
+            first = f"Calculate {x} on this order as the owner's representative still requires it."
+            second = f"The manufacturer's representative has withdrawn the request to calculate {y} on this order."
+            cancel = f"Both witnesses have jointly withdrawn work order {uid} in full. There is no need to calculate {x} and no work remains on the order."
+            event = "Collection of compressor bearing vibration data during the test run"
+            yes = f"The crew finished collecting compressor bearing vibration data during the test run and filed the waveforms with work order {uid}."
+            plan = f"Work order {uid} schedules collection of compressor bearing vibration data for the next test run."
+            no = f"The vibration recorder for work order {uid} never arrived. No compressor bearing vibration data were collected during the test run."
+        sep = " "
+        header = f"Event to verify: {event}\nRecord: "
+
+    return {
+        "a": a,
+        "b": sep.join((lead, first, second)),
+        "rev": sep.join((lead, second, first)),
+        "cancel": cancel,
+        "yes": header + yes,
+        "plan": header + plan,
+        "no": header + no,
+    }

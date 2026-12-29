@@ -1,0 +1,7 @@
+lang,group,n,field_a,field_b,field_rev,field_cancel,cue_a,cue_b,cue_rev,cue_cancel
+zh,all,32,0,0,0,0,0,8,8,8
+zh,partial,16,0,0,0,0,0,8,8,4
+zh,competing,16,0,0,0,0,0,0,0,4
+en,all,32,0,0,0,0,0,12,12,28
+en,partial,16,0,0,0,0,0,12,12,12
+en,competing,16,0,0,0,0,0,0,0,16

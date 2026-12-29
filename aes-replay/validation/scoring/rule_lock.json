@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2026-12-29T05:14:08.685395+00:00",
+  "protocol": "Frozen controls for a prospective offline wording check. Author-controlled local files. No independent registration.",
+  "archive_commit": "f331330547d480fa03e1107e580a19ae95ffc344",
+  "archive": {
+    "baselines.py": "0c9d1374ee47818dd6302812393f8963f2e09cf88d69081f6cb867fd9eb2079b",
+    "addendum/order_control.py": "7e3d5341728d3c1cfc73e2adea4bcfb0fafb6c07f9c0a08749f403f8bbaa02bc",
+    "replay_orders.py": "f4c73e05612b4433328386dbd303827fc96252dd34adeb379c2e15fcc32793a1",
+    "plot_data/tool_bank.csv": "f69f8b2ee4c36f432f5650e668662068ad7f855e0a391a2250459d7cd44d8083"
+  },
+  "original_matched_replay": "25adc33a373a3122741f89517e918a13e7a6466038b9a2380c217e36ef735632",
+  "frozen_rules": "6e49d63f8ac5c20fe361070bb049d6bfd1eba990c61c395bfa2f69870ddf7ecf",
+  "contrasts": "Compare old Field with lexical last-match fallback and General vs CE, KD, hardCE, hardKD, character and frozen LR. Fix CE gate, report pure rule gates and own gates separately. Use the same cue veto (on and off). Retain all frozen seeds. Strict = correct A+B+reversed B, no plan/no/cancel reply. Same five, dual, eligible errors, veto hits and lost correct responses accompany strict. Per language, per template. Descriptive, no selection or tuning on new inputs."
+}
