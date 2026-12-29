@@ -1,0 +1,11 @@
+﻿test,n,accepted_verdict,accepted_no_version,accepted_no_content
+clean,120,120,120,120
+duplicate,120,0,0,0
+invented_number,33,0,0,33
+misquoted,120,0,0,0
+missing,120,0,0,0
+value_plus_one,87,0,0,87
+wrong_id,120,0,120,0
+wrong_intent,120,120,120,120
+wrong_receipt,120,0,0,0
+wrong_unit,87,0,0,87

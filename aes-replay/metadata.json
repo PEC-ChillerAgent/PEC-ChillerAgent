@@ -1,0 +1,45 @@
+{
+ "creators": [
+  "Zexu Liu",
+  "Jia Wang",
+  "Yalong Yang",
+  "Chi Zhang"
+ ],
+ "description": "Coded decisions on two panels of 32 authored work order families with shared operating states, a separate diagnostic of period selection, and scripts to reproduce the statistical comparisons and illustrations. Includes training budgets, derived physical summaries and timing records. Excludes third-party source reports, original instrument records, training examples and model parameters.",
+ "keywords": [
+  "chiller",
+  "engineering software",
+  "work order",
+  "evidence retrieval",
+  "knowledge distillation",
+  "replay"
+ ],
+ "languages": [
+  "Chinese",
+  "English"
+ ],
+ "related_manuscript": "Tracing work order errors and testing knowledge distillation in PEC-ChillerAgent",
+ "related_sources": [
+  {
+   "Number": "25",
+   "Reference": "[25]Comstock MC, Braun JE, Groll EA. The sensitivity of chiller performance to common faults. HVAC&R Research. 2001, 7, 263–279. doi:10.1080/10789669.2001.10391274",
+   "URL": "https://doi.org/10.1080/10789669.2001.10391274"
+  },
+  {
+   "Number": "26",
+   "Reference": "[26]Taipei City commercial and industrial energy conservation program. Technical services for energy efficiency assessment [in Chinese]. 2013. Inspection sheets CH-1 and CH-2, p. 43. Accessed 28 December 2026. Source document",
+   "URL": "https://www.tgpf.org.tw/event/file/20130412/1.%E7%AF%80%E8%83%BD%E8%A9%95%E4%BC%B0%E8%BC%94%E5%B0%8E%E6%8A%80%E8%A1%93%E6%9C%8D%E5%8B%99%E5%85%A7%E5%AE%B9%E8%AA%AA%E6%98%8E.pdf#page=43"
+  },
+  {
+   "Number": "27",
+   "Reference": "[27]Hetero Labs Limited. Detailed energy audit at Hetero Labs Limited (Unit-III, Unit-IX), HDL-IX & CPP. June 2024 compliance compilation, Table 60, US-2/RFS 007. Accessed 28 December 2026. Source document",
+   "URL": "https://www.hetero.com/pdf/Infra-EC-Compliance%28June2024%29.pdf#page=369"
+  }
+ ],
+ "repository": "https://github.com/PEC-ChillerAgent/PEC-ChillerAgent",
+ "rights": "No additional licence is granted here. The terms of the original works and third-party components are unchanged.",
+ "status": "Public research companion",
+ "subdirectory": "aes-replay",
+ "title": "Decision records and replay code for PEC-ChillerAgent",
+ "version": "1.0"
+}

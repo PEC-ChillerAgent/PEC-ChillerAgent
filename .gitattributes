@@ -7,3 +7,6 @@
 *.png binary
 *.pdf binary
 *.vsdx binary
+
+# Preserve exact bytes of the offline replay, including CSV line endings.
+/aes-replay/** -text

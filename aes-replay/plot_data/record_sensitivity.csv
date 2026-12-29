@@ -1,0 +1,13 @@
+arm,control,primary_pp,equal_weight_30_pp,exclude_TG_28_pp,record_flip_unadjusted
+hardKD,hardCE,-1.25,-1.0,-0.71429,0.75
+hardKD,hardShuffle,7.5,7.66667,7.85714,0.03125
+hardKD,hardMean,1.875,2.0,2.14286,0.6875
+KD,CE,-2.5,-2.33333,-2.14286,0.53125
+KD,shuffle,7.5,7.66667,7.85714,0.0625
+KD,mean,2.5,2.0,1.42857,0.546875
+hardPairKD,hardPairCE,-3.75,-3.33333,-2.85714,0.375
+hardPairKD,hardPairShuffle,9.375,10.0,10.71429,0.02294921875
+hardPairKD,hardPairMean,-1.875,-2.0,-2.14286,0.5
+pairKD,pairCE,-0.625,0.0,0.71429,1.0
+pairKD,pairShuffle,12.5,12.66667,12.85714,0.015625
+pairKD,pairMean,0.0,0.0,0.0,1.0

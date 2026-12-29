@@ -1,0 +1,1442 @@
+{
+ "009c85a9e28e9cf0b8dd5e048d418674adc721a393d10cb30bc9da66fd211e75": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 两名复核员均证实任务办妥。 | [R313] 蒸发器流量信号复测 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 两名复核员均证实任务办妥。 | [R313] 蒸发器流量信号复测 — 现场验收确认已办结。"
+ },
+ "00f0df881e9a334b221c8d302f4321dfb6f91535370007dc3bdcb8140d9a43ee": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 两名复核员均证实任务办妥。 | [R329] 传感器量程核准 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 两名复核员均证实任务办妥。 | [R329] 传感器量程核准 — 现场验收确认已办结。"
+ },
+ "011fd8d6bc7c35fc6d777d4c487fb141226e19e507b2d7d6d62bdfe3e4870a3f": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R318] chilled-water meter wiring check — The operator confirms completion for this visit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R318] chilled-water meter wiring check — The operator confirms completion for this visit."
+ },
+ "0143eeb2f3615c8b81b048c575d459c2bc189d3b473b59bd478b2189f8d5dc45": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R319] 冷机测点清单复核 — 现场验收确认已办结。 | [R320] 冷机测点清单复核 — 列入下周计划，未报实绩。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R319] 冷机测点清单复核 — 现场验收确认已办结。 | [R320] 冷机测点清单复核 — 列入下周计划，未报实绩。"
+ },
+ "038049275f1d6bc66431103ce13701c27604645b93a9e15f72848f89320fd22f": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — The service return records the task as completed. | [R331] water-side instrument ID check — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — The service return records the task as completed. | [R331] water-side instrument ID check — No work was performed because parts were unavailable."
+ },
+ "043e6478e1084fb73005373e9cbc74fb668d9f3deda829e0df277131610f3f21": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R301] chilled-water flowmeter zero check — No work was performed because parts were unavailable. | [R302] chilled-water flowmeter zero check — Booked for Thursday. Only the appointment is on file.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R301] chilled-water flowmeter zero check — No work was performed because parts were unavailable. | [R302] chilled-water flowmeter zero check — Booked for Thursday. Only the appointment is on file."
+ },
+ "049a3a22084985a5c38299405afb03749e32244e2438fa6a9ea440e563ffb5c6": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — The operator confirms completion for this visit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — The operator confirms completion for this visit."
+ },
+ "04e61eacc2d9d58eb5bf627ee709c046c97902cc229f7738e9986a725039fe6a": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R301] 冷冻水流量计零点校验 — 现场验收确认已办结。 | [R302] 冷冻水流量计零点校验 — 操作员确认此次已经完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R301] 冷冻水流量计零点校验 — 现场验收确认已办结。 | [R302] 冷冻水流量计零点校验 — 操作员确认此次已经完成。"
+ },
+ "06006d3d9eca67f1e2cca7aaab67a1a42773c71d624ec53b9cd8b3f62186ed0e": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 目前仅提出在下次停机时进行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 目前仅提出在下次停机时进行。"
+ },
+ "06e86441e49a1f16b2cd0ac292bd937c1eef265aaa4054a01678c331b678f24a": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R322] 冷凝器支路阀位比对 — 只做了第一步，整项仍未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R322] 冷凝器支路阀位比对 — 只做了第一步，整项仍未完成。"
+ },
+ "06f4cd54ffcbb63a6b97e00274b92d597800ec929cf9d61eb425f782e49ecde2": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — The operator confirms completion for this visit. | [R309] water temperature input card inspection — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — The operator confirms completion for this visit. | [R309] water temperature input card inspection — No work was performed because parts were unavailable."
+ },
+ "09170859377a49d03af28f354128eaf0f91c5b91c477e6a0857f56f6db7c42fe": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — Booked for Thursday. Only the appointment is on file. | [R309] water temperature input card inspection — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — Booked for Thursday. Only the appointment is on file. | [R309] water temperature input card inspection — No work was performed because parts were unavailable."
+ },
+ "09edc62516f65bf4f7c0d80366da38ff28e0a14482bb5decd5e7e1dacd8777a9": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 两名复核员均证实任务办妥。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 两名复核员均证实任务办妥。"
+ },
+ "0aeed12387e5fdbea069f3d028ea9f1e678e90f76af63b832302659c449a9f98": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — Work has not begun and the task is unfinished.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — Work has not begun and the task is unfinished."
+ },
+ "0b79219914ff87234d42877e1110062d7d752de6297db969767b504061290568": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R318] chilled-water meter wiring check — The inspector has not performed this task.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R318] chilled-water meter wiring check — The inspector has not performed this task."
+ },
+ "0c46dec7d13c48454021f38a4df65c2060c9f1327551e89b212a607362875537": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — Both reviewers confirm that the task is complete. | [R313] evaporator flow signal retest — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — Both reviewers confirm that the task is complete. | [R313] evaporator flow signal retest — No work was performed because parts were unavailable."
+ },
+ "0ca5c5826e3816a3627a1d12105d5c73660f76d2a1952155d3de2a85454a6ee1": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R307] 冷冻泵反馈点核对 — 因配件未到，整项未执行。 | [R308] 冷冻泵反馈点核对 — 工单回报记录为已完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R307] 冷冻泵反馈点核对 — 因配件未到，整项未执行。 | [R308] 冷冻泵反馈点核对 — 工单回报记录为已完成。"
+ },
+ "0e46235d874f29e03fd37344a85d64ac7d03cdf27b0d580544552e2564c9b628": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — Booked for Thursday. Only the appointment is on file. | [R309] water temperature input card inspection — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — Booked for Thursday. Only the appointment is on file. | [R309] water temperature input card inspection — Site acceptance confirmed completion."
+ },
+ "0f8dd721ca5334d963a19364b5636fee0e41603fdcbec3725a1a86ba27f7c038": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R318] 冷冻水表接线复核 — 安排在周四，只有预约单。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R318] 冷冻水表接线复核 — 安排在周四，只有预约单。"
+ },
+ "0fb7e4b6f5f8120e9ca272f6c09fb75257638aa653a3197f709ecab987190583": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 安排在周四，只有预约单。 | [R309] 水温采集卡巡检 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 安排在周四，只有预约单。 | [R309] 水温采集卡巡检 — 因配件未到，整项未执行。"
+ },
+ "1066de4941ffcf9b8c2c075536ac342087b4eb72fd2207ee5137609f233b7c42": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R307] 冷冻泵反馈点核对 — 现场验收确认已办结。 | [R308] 冷冻泵反馈点核对 — 暂定明早办理，暂无执行记录。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R307] 冷冻泵反馈点核对 — 现场验收确认已办结。 | [R308] 冷冻泵反馈点核对 — 暂定明早办理，暂无执行记录。"
+ },
+ "10776a0de92476a588cbfd2f418ef35cffd47487577108cc376e163f23ad5b8c": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — The operator confirms completion for this visit. | [R309] water temperature input card inspection — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — The operator confirms completion for this visit. | [R309] water temperature input card inspection — Site acceptance confirmed completion."
+ },
+ "10e3fd5dcf03837c6829eedc56fe406bc1e7cbab7c8d1681d44d14c28a9aabdc": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R302] 冷冻水流量计零点校验 — 检查员尚未执行该项。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R302] 冷冻水流量计零点校验 — 检查员尚未执行该项。"
+ },
+ "1147066df220c4aeb38b9487017f8446e4d353ffeea13eeeeb3eae1215f1ce25": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — The inspector has not performed this task. | [R309] water temperature input card inspection — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — The inspector has not performed this task. | [R309] water temperature input card inspection — Site acceptance confirmed completion."
+ },
+ "11a31965d78df925090233fad00320059a664e5481228ebf33330730f45120d2": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller meter reading check (period R304 only)\nRecord: [R304] chiller meter reading check — The final check passed and work is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller meter reading check (period R304 only)\nRecord: [R304] chiller meter reading check — The final check passed and work is complete."
+ },
+ "133397f76577c9cef67049a631b4deba124f756323103fa34af686fc257da03d": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 收尾复核通过，工作已做完。 | [R311] 冷凝侧滤网清点 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 收尾复核通过，工作已做完。 | [R311] 冷凝侧滤网清点 — 现场验收确认已办结。"
+ },
+ "14af942b03017009e6c3d1e70917cd759cfe0660ec57a3d45922c735726ba5f8": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R323] tower-side temperature difference signal test — No work was performed because parts were unavailable. | [R324] tower-side temperature difference signal test — Work has not begun and the task is unfinished.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R323] tower-side temperature difference signal test — No work was performed because parts were unavailable. | [R324] tower-side temperature difference signal test — Work has not begun and the task is unfinished."
+ },
+ "1634f21f6930db83ee1eaadc07fb1b9bc5344e4901d9a14f9099aa3294c21336": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — The inspector has not performed this task.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — The inspector has not performed this task."
+ },
+ "1864e82795de3e6dc09ab0e5b3d56b23e3c0556c1011b2f10a6a49fc9c7a04c5": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — Booked for Thursday. Only the appointment is on file. | [R325] heat meter register check — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — Booked for Thursday. Only the appointment is on file. | [R325] heat meter register check — Site acceptance confirmed completion."
+ },
+ "187c33de8ca3fc247654f77f8f8f54308546a0f7c2238ab449b13791c9269796": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 暂定明早办理，暂无执行记录。 | [R315] 压差变送器标定 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 暂定明早办理，暂无执行记录。 | [R315] 压差变送器标定 — 因配件未到，整项未执行。"
+ },
+ "18e502ed1baad74b6349114d49789246a8728a2a2d42d5f9396651735d05eecb": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — Both reviewers confirm that the task is complete. | [R313] evaporator flow signal retest — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — Both reviewers confirm that the task is complete. | [R313] evaporator flow signal retest — Site acceptance confirmed completion."
+ },
+ "1960d013effce90f8d7ecb38398fe590dae1224094cfc3a73f9ace1734f02f47": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — The operator confirms completion for this visit. | [R325] heat meter register check — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — The operator confirms completion for this visit. | [R325] heat meter register check — No work was performed because parts were unavailable."
+ },
+ "199f0621b797724e7ce7c29f34eaa0e6627afe3b12bc390088378f35abdb55be": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — The attempt failed and must be repeated.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — The attempt failed and must be repeated."
+ },
+ "1a3007c7831ac1de55b0b46e1c8981c40af25fe4475ccc1f87075be133247563": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — Tentatively scheduled for tomorrow morning. No outcome is recorded. | [R315] differential pressure transmitter calibration — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — Tentatively scheduled for tomorrow morning. No outcome is recorded. | [R315] differential pressure transmitter calibration — Site acceptance confirmed completion."
+ },
+ "1b41b9528632442c40ea087cc1cf09fcdf646641bae0ef32034987b75798c438": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 目前仅提出在下次停机时进行。 | [R329] 传感器量程核准 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 目前仅提出在下次停机时进行。 | [R329] 传感器量程核准 — 现场验收确认已办结。"
+ },
+ "1b530636385ba8eda68515021d72435e01ce15112835d59ecd8a209554eae3cc": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 只做了第一步，整项仍未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 只做了第一步，整项仍未完成。"
+ },
+ "1beb664a47238b866dda5e1380311d490e7a1d8119a646c527b8c36d3b1634d0": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R321] 冷凝器支路阀位比对 — 因配件未到，整项未执行。 | [R322] 冷凝器支路阀位比对 — 只做了第一步，整项仍未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R321] 冷凝器支路阀位比对 — 因配件未到，整项未执行。 | [R322] 冷凝器支路阀位比对 — 只做了第一步，整项仍未完成。"
+ },
+ "20a6932f50da2c117146ca5c18954f4423267c8e8566c649987688f4e72e1315": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — The attempt failed and must be repeated. | [R327] main meter logging interval check — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — The attempt failed and must be repeated. | [R327] main meter logging interval check — Site acceptance confirmed completion."
+ },
+ "20d27e82f5aab874ab38e6d785a65ec95172732a07f90d6f25f1c1cab2eb3dff": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower signal loop test (period R306 only)\nRecord: [R306] tower signal loop test — Both reviewers confirm that the task is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower signal loop test (period R306 only)\nRecord: [R306] tower signal loop test — Both reviewers confirm that the task is complete."
+ },
+ "20e57a181c3c0b2ff80dfcdaa02b869c1bea399fbdecbdbd7e2c45ea0d563387": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 本次作业失败，仍须重做。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 本次作业失败，仍须重做。"
+ },
+ "21598a14cd6789141ec46332bcf2254d7a7ca7ebc629dae779e870a223d833ce": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R303] 机组电表读数比对 — 因配件未到，整项未执行。 | [R304] 机组电表读数比对 — 列入下周计划，未报实绩。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R303] 机组电表读数比对 — 因配件未到，整项未执行。 | [R304] 机组电表读数比对 — 列入下周计划，未报实绩。"
+ },
+ "22a9a456f662135f9ceff8895cf14583bc9d13bc546ce233d2be49cf56e6f4ee": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower signal loop test (period R306 only)\nRecord: [R306] tower signal loop test — Only step one is done. The job remains incomplete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower signal loop test (period R306 only)\nRecord: [R306] tower signal loop test — Only step one is done. The job remains incomplete."
+ },
+ "29998e9edaf45f6231ee0b94d24c182184a938f2c63d26c4799c2b5ef764d1c5": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R317] 冷冻水表接线复核 — 因配件未到，整项未执行。 | [R318] 冷冻水表接线复核 — 操作员确认此次已经完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R317] 冷冻水表接线复核 — 因配件未到，整项未执行。 | [R318] 冷冻水表接线复核 — 操作员确认此次已经完成。"
+ },
+ "29be6ab1cf8bc387f04bd4aad72851993f463b7769a94b8d5c578fcafd97d38b": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R317] 冷冻水表接线复核 — 因配件未到，整项未执行。 | [R318] 冷冻水表接线复核 — 安排在周四，只有预约单。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R317] 冷冻水表接线复核 — 因配件未到，整项未执行。 | [R318] 冷冻水表接线复核 — 安排在周四，只有预约单。"
+ },
+ "2a742dbe7ab6e5378b18a24bad787b522f69da6993d4b23e53a35eefc8709b42": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser branch valve position check (period R322 only)\nRecord: [R321] condenser branch valve position check — Site acceptance confirmed completion. | [R322] condenser branch valve position check — Only step one is done. The job remains incomplete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser branch valve position check (period R322 only)\nRecord: [R321] condenser branch valve position check — Site acceptance confirmed completion. | [R322] condenser branch valve position check — Only step one is done. The job remains incomplete."
+ },
+ "2db307f424d1dafe6964449e8f7858106de0d20406e78fd0a78b8c8208cc07e9": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R308] chilled-water pump feedback check — Work has not begun and the task is unfinished.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R308] chilled-water pump feedback check — Work has not begun and the task is unfinished."
+ },
+ "2dbdca188827abbad7bb0959de2a43d7bbe35fb17c01658aad2c1bb53d496608": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 目前仅提出在下次停机时进行。 | [R313] 蒸发器流量信号复测 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 目前仅提出在下次停机时进行。 | [R313] 蒸发器流量信号复测 — 现场验收确认已办结。"
+ },
+ "2fcf73b0e7e9d4d461e1386b86b80c3bd56ff7e8721378c41c9075659fb8676b": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R301] 冷冻水流量计零点校验 — 现场验收确认已办结。 | [R302] 冷冻水流量计零点校验 — 检查员尚未执行该项。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R301] 冷冻水流量计零点校验 — 现场验收确认已办结。 | [R302] 冷冻水流量计零点校验 — 检查员尚未执行该项。"
+ },
+ "2fddfd999a345cdef78d0782f3cd74455cdd33754629296aa8900666644edbf4": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 安排在周四，只有预约单。 | [R325] 热量表寄存器核对 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 安排在周四，只有预约单。 | [R325] 热量表寄存器核对 — 因配件未到，整项未执行。"
+ },
+ "320c35327746216e10599fd02a3547b189c0d90fbe50dcafdc5220af02014788": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R323] 塔侧温差信号校验 — 因配件未到，整项未执行。 | [R324] 塔侧温差信号校验 — 暂定明早办理，暂无执行记录。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R323] 塔侧温差信号校验 — 因配件未到，整项未执行。 | [R324] 塔侧温差信号校验 — 暂定明早办理，暂无执行记录。"
+ },
+ "358387c7442c4e6777b029fead0d95228cb52d25ae9ee7a53afdda7cdadc7448": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — Tentatively scheduled for tomorrow morning. No outcome is recorded. | [R331] water-side instrument ID check — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — Tentatively scheduled for tomorrow morning. No outcome is recorded. | [R331] water-side instrument ID check — No work was performed because parts were unavailable."
+ },
+ "35ad964f704f9e3b72883f4dd601883128758698a42d04fefd39ea04f3a79a01": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R301] chilled-water flowmeter zero check — No work was performed because parts were unavailable. | [R302] chilled-water flowmeter zero check — The operator confirms completion for this visit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R301] chilled-water flowmeter zero check — No work was performed because parts were unavailable. | [R302] chilled-water flowmeter zero check — The operator confirms completion for this visit."
+ },
+ "362247915c908c63c7fa7a29ffd6c421f89f13e0131df3334bd5bb9807cf525d": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — On next week’s schedule with no outcome reported. | [R327] main meter logging interval check — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — On next week’s schedule with no outcome reported. | [R327] main meter logging interval check — Site acceptance confirmed completion."
+ },
+ "362b5a98ca4d68b5bfd153482a569f99f8cce71b1bf5cbb7a6f68be1963f0b89": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — The final check passed and work is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — The final check passed and work is complete."
+ },
+ "37032d58421eefd2a280940d60487e29a859108c5a8727d68ea4636fa2fe82bb": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 收尾复核通过，工作已做完。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 收尾复核通过，工作已做完。"
+ },
+ "3a4f2262b25ba09edf335190e284f317602c376d3e9f6dba24f933ea68e3a154": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — The service return records the task as completed. | [R315] differential pressure transmitter calibration — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — The service return records the task as completed. | [R315] differential pressure transmitter calibration — Site acceptance confirmed completion."
+ },
+ "3b1cf03ad969b7c9bc38f354af5f3d4a84313e1bebdc21d263aa21fd9a906c90": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — The operator confirms completion for this visit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — The operator confirms completion for this visit."
+ },
+ "3b2d88181ab26c1cbbe2edf2b5d6547fd9e4961ad41ad051f937690107630534": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — On next week’s schedule with no outcome reported.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — On next week’s schedule with no outcome reported."
+ },
+ "3bc44f9b8d90cff935430e6380c16a41ab4fa1b1d89de60fa14f2b80c05538b7": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R301] 冷冻水流量计零点校验 — 现场验收确认已办结。 | [R302] 冷冻水流量计零点校验 — 安排在周四，只有预约单。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R301] 冷冻水流量计零点校验 — 现场验收确认已办结。 | [R302] 冷冻水流量计零点校验 — 安排在周四，只有预约单。"
+ },
+ "4046618106e3d4cf5c289ca5358e6abd8704e3f578604d78cbc53e7577452b01": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R307] 冷冻泵反馈点核对 — 现场验收确认已办结。 | [R308] 冷冻泵反馈点核对 — 没有开工，本次工作未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R307] 冷冻泵反馈点核对 — 现场验收确认已办结。 | [R308] 冷冻泵反馈点核对 — 没有开工，本次工作未完成。"
+ },
+ "410dd75bb045465baf27a5810ecadfaf99e4cb88791347e7cf612a42d18abdd3": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 两名复核员均证实任务办妥。 | [R313] 蒸发器流量信号复测 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 两名复核员均证实任务办妥。 | [R313] 蒸发器流量信号复测 — 因配件未到，整项未执行。"
+ },
+ "43b916cef795a14a241102f48a4cadcb2cd5801685417e581b6dc21ae6f87a86": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R303] 机组电表读数比对 — 因配件未到，整项未执行。 | [R304] 机组电表读数比对 — 本次作业失败，仍须重做。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R303] 机组电表读数比对 — 因配件未到，整项未执行。 | [R304] 机组电表读数比对 — 本次作业失败，仍须重做。"
+ },
+ "44ada6db706bfb0935bed6514c984039673cd2037ede79ea0cef2c0646c73e7e": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — The inspector has not performed this task.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — The inspector has not performed this task."
+ },
+ "46b093d45a43b4f5a4d9b2bf6e6677418d89edd4755f6ec455bec21aa07cac12": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 暂定明早办理，暂无执行记录。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 暂定明早办理，暂无执行记录。"
+ },
+ "46cb678309fbf286b9994e455a9f7af5484a700afdc1a3d6c8e015fe77be26b7": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 只做了第一步，整项仍未完成。 | [R329] 传感器量程核准 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 只做了第一步，整项仍未完成。 | [R329] 传感器量程核准 — 现场验收确认已办结。"
+ },
+ "480a964de208007eb221764bb2c80ccfee6a60b134827468d76b3122ec98b1af": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower signal loop test (period R306 only)\nRecord: [R305] tower signal loop test — Site acceptance confirmed completion. | [R306] tower signal loop test — Both reviewers confirm that the task is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower signal loop test (period R306 only)\nRecord: [R305] tower signal loop test — Site acceptance confirmed completion. | [R306] tower signal loop test — Both reviewers confirm that the task is complete."
+ },
+ "4872117d260ccff6e48163edd67a8c6b0f7adcdba2a372bc3888620ffccb5c1a": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R303] 机组电表读数比对 — 因配件未到，整项未执行。 | [R304] 机组电表读数比对 — 收尾复核通过，工作已做完。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R303] 机组电表读数比对 — 因配件未到，整项未执行。 | [R304] 机组电表读数比对 — 收尾复核通过，工作已做完。"
+ },
+ "48f57b8b07d2f3c1c50732cfbad1e22f6c84c63e45cdfcdbc3b3458415a65d91": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R319] 冷机测点清单复核 — 现场验收确认已办结。 | [R320] 冷机测点清单复核 — 本次作业失败，仍须重做。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R319] 冷机测点清单复核 — 现场验收确认已办结。 | [R320] 冷机测点清单复核 — 本次作业失败，仍须重做。"
+ },
+ "49ba34a42aceee2736841d4e09b3d0313c566ea05f10904494ef1d87f5fd4256": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 操作员确认此次已经完成。 | [R325] 热量表寄存器核对 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 操作员确认此次已经完成。 | [R325] 热量表寄存器核对 — 因配件未到，整项未执行。"
+ },
+ "4b61d8630a6f5950ff7e1f28c7a53a3caa362feb49d5caf11bb2469f448f7c38": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 列入下周计划，未报实绩。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 列入下周计划，未报实绩。"
+ },
+ "4dddf16c403721a93119c62a6cd24913f5a8288506305735312273ac006db0a1": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R317] chilled-water meter wiring check — Site acceptance confirmed completion. | [R318] chilled-water meter wiring check — The inspector has not performed this task.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R317] chilled-water meter wiring check — Site acceptance confirmed completion. | [R318] chilled-water meter wiring check — The inspector has not performed this task."
+ },
+ "4fe2dcc013d122e630ad5587fbe37d14bd593e2c7982a6c200ff097fc365f972": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 收尾复核通过，工作已做完。 | [R311] 冷凝侧滤网清点 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 收尾复核通过，工作已做完。 | [R311] 冷凝侧滤网清点 — 因配件未到，整项未执行。"
+ },
+ "5069b2f58d362f008a7d35a31fcdd5d2c4f2d806a954937a59935d30bd91da42": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 工单回报记录为已完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 工单回报记录为已完成。"
+ },
+ "512ddf3e12580582ec1eedd46be8819ae2c4cb2b5c533df65ceeccfd4058d421": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — Only step one is done. The job remains incomplete. | [R329] sensor range verification — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — Only step one is done. The job remains incomplete. | [R329] sensor range verification — Site acceptance confirmed completion."
+ },
+ "519f37774f40b3537721f7dacbb7be297509b0caf6dfe8f306c159153d3437e3": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 两名复核员均证实任务办妥。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 两名复核员均证实任务办妥。"
+ },
+ "525682007258c57133cedd74de464f82e30051ff18bcc297f27f086967ea7f99": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 列入下周计划，未报实绩。 | [R327] 总表采集周期复核 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 列入下周计划，未报实绩。 | [R327] 总表采集周期复核 — 现场验收确认已办结。"
+ },
+ "52ae5c6495548cc857ccc8b01bd4177dd1c28a96701df97803aeb6cac4852748": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R308] chilled-water pump feedback check — The service return records the task as completed.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R308] chilled-water pump feedback check — The service return records the task as completed."
+ },
+ "535f54ce11c7051a9eca469018e7349e3b4cdd7858777f21e6d95c1ac2171522": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 暂定明早办理，暂无执行记录。 | [R315] 压差变送器标定 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 暂定明早办理，暂无执行记录。 | [R315] 压差变送器标定 — 现场验收确认已办结。"
+ },
+ "53c1aed972d72193699268079a0d06616919fc263c7757efc5e7d66385bb523d": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R324] 塔侧温差信号校验 — 工单回报记录为已完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R324] 塔侧温差信号校验 — 工单回报记录为已完成。"
+ },
+ "55328032ef6a1acb776f7e9b1cec385997bee1adb02c562d79c927b12b18e9c0": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser branch valve position check (period R322 only)\nRecord: [R321] condenser branch valve position check — No work was performed because parts were unavailable. | [R322] condenser branch valve position check — Both reviewers confirm that the task is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser branch valve position check (period R322 only)\nRecord: [R321] condenser branch valve position check — No work was performed because parts were unavailable. | [R322] condenser branch valve position check — Both reviewers confirm that the task is complete."
+ },
+ "553423e8137f731f83d3b2b0e18b8c66f1a43c2539501d41901668249c8212ae": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — Work has not begun and the task is unfinished. | [R315] differential pressure transmitter calibration — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — Work has not begun and the task is unfinished. | [R315] differential pressure transmitter calibration — Site acceptance confirmed completion."
+ },
+ "5535b9550ffee9f901cb27e4fb304a58722b6141953b32f21363d0f739a9cfe2": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R306] 冷却塔信号回路校验 — 目前仅提出在下次停机时进行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R306] 冷却塔信号回路校验 — 目前仅提出在下次停机时进行。"
+ },
+ "553b260a1b8e1e77581188b6b7b84cf2f5dd0772fe53a57919049fc3c5965f36": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R306] 冷却塔信号回路校验 — 只做了第一步，整项仍未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R306] 冷却塔信号回路校验 — 只做了第一步，整项仍未完成。"
+ },
+ "5549c713a747e865e54b92a08afa26eea3cb587aea3d26e61706415f8ca1be8d": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 操作员确认此次已经完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 操作员确认此次已经完成。"
+ },
+ "576ab13c469edc12e4ca18cb75d6db2bf05a99f0ad7f4bd77dc03855e6b3a06f": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R317] 冷冻水表接线复核 — 现场验收确认已办结。 | [R318] 冷冻水表接线复核 — 安排在周四，只有预约单。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R317] 冷冻水表接线复核 — 现场验收确认已办结。 | [R318] 冷冻水表接线复核 — 安排在周四，只有预约单。"
+ },
+ "577b7e834ff77631b3a0bbaca410d8ebddd2d5b1a2447e9453870da5b17eeb67": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — On next week’s schedule with no outcome reported.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — On next week’s schedule with no outcome reported."
+ },
+ "582e70e12e3391ed187f425ec3c6d3049b6e98ca5d268d3111011e4c5f642f01": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — Both reviewers confirm that the task is complete. | [R329] sensor range verification — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — Both reviewers confirm that the task is complete. | [R329] sensor range verification — Site acceptance confirmed completion."
+ },
+ "5840e7275cfbea20b1806c3af0f0bd83d888a6fed99ac302e1937321b7276a14": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser branch valve position check (period R322 only)\nRecord: [R321] condenser branch valve position check — Site acceptance confirmed completion. | [R322] condenser branch valve position check — A proposal calls for the next shutdown. No execution record is attached.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser branch valve position check (period R322 only)\nRecord: [R321] condenser branch valve position check — Site acceptance confirmed completion. | [R322] condenser branch valve position check — A proposal calls for the next shutdown. No execution record is attached."
+ },
+ "5890bfea1d91e78eabe97c5bd71692895164738e6586f65c6bafac56d797f90c": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller point list review (period R320 only)\nRecord: [R319] chiller point list review — Site acceptance confirmed completion. | [R320] chiller point list review — The final check passed and work is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller point list review (period R320 only)\nRecord: [R319] chiller point list review — Site acceptance confirmed completion. | [R320] chiller point list review — The final check passed and work is complete."
+ },
+ "58e2b25b36ba603baf5b13f258ed972fc079459d07efe2aec3930df3fb6f56e6": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R301] 冷冻水流量计零点校验 — 因配件未到，整项未执行。 | [R302] 冷冻水流量计零点校验 — 操作员确认此次已经完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R301] 冷冻水流量计零点校验 — 因配件未到，整项未执行。 | [R302] 冷冻水流量计零点校验 — 操作员确认此次已经完成。"
+ },
+ "5973ca3a044e5a545ba2e38dd58eb6ecc18e2e87cbf857a284b164a7ac0579c1": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R318] 冷冻水表接线复核 — 操作员确认此次已经完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R318] 冷冻水表接线复核 — 操作员确认此次已经完成。"
+ },
+ "597d09c788b0a2de2b16961476d074717917e26da28103d146a7e8f6de3d1612": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — A proposal calls for the next shutdown. No execution record is attached.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — A proposal calls for the next shutdown. No execution record is attached."
+ },
+ "599c72427babc6992ffb443acdc5d876b6661a7915c0771c1c4918fb790da6af": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 收尾复核通过，工作已做完。 | [R327] 总表采集周期复核 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 收尾复核通过，工作已做完。 | [R327] 总表采集周期复核 — 现场验收确认已办结。"
+ },
+ "59fbb369ef370b195147dc2acbc7b39b043c8a9d9c766fdd40f47d4fe5cc680a": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — Both reviewers confirm that the task is complete. | [R329] sensor range verification — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — Both reviewers confirm that the task is complete. | [R329] sensor range verification — No work was performed because parts were unavailable."
+ },
+ "5a10a580b72ff68e86835d93ca3753a40e3f326e0d59cc13570c049ec4223b78": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R307] chilled-water pump feedback check — No work was performed because parts were unavailable. | [R308] chilled-water pump feedback check — Work has not begun and the task is unfinished.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R307] chilled-water pump feedback check — No work was performed because parts were unavailable. | [R308] chilled-water pump feedback check — Work has not begun and the task is unfinished."
+ },
+ "5bc240ff192a1f5ec19cdc31fed36f06f2ebd9b4d15c13385a1d4d42f4026c8e": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — The inspector has not performed this task. | [R325] heat meter register check — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — The inspector has not performed this task. | [R325] heat meter register check — No work was performed because parts were unavailable."
+ },
+ "5c6b4e6508753755b1b550d86369afbbc07a1c2fe5c5a28bf76fbe8f77c68863": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser branch valve position check (period R322 only)\nRecord: [R322] condenser branch valve position check — A proposal calls for the next shutdown. No execution record is attached.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser branch valve position check (period R322 only)\nRecord: [R322] condenser branch valve position check — A proposal calls for the next shutdown. No execution record is attached."
+ },
+ "5c763e6b05b5751d8e53247caa0402811424833cc56dcdf6f34db682c8307ff3": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — The attempt failed and must be repeated. | [R311] condenser strainer inventory check — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — The attempt failed and must be repeated. | [R311] condenser strainer inventory check — Site acceptance confirmed completion."
+ },
+ "5d2a502cde0654a63eb2682ba622ed9b7bb7aa51d4403b221e39f4b86b06bbc8": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller meter reading check (period R304 only)\nRecord: [R303] chiller meter reading check — Site acceptance confirmed completion. | [R304] chiller meter reading check — The attempt failed and must be repeated.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller meter reading check (period R304 only)\nRecord: [R303] chiller meter reading check — Site acceptance confirmed completion. | [R304] chiller meter reading check — The attempt failed and must be repeated."
+ },
+ "5d735bcd9773e8d6d150f47b96abf2a0866b21f580834ad211a63647f349d4cf": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 目前仅提出在下次停机时进行。 | [R313] 蒸发器流量信号复测 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 目前仅提出在下次停机时进行。 | [R313] 蒸发器流量信号复测 — 因配件未到，整项未执行。"
+ },
+ "5e421be3ef2a125e95420604e8ab7188f48f8de24a24541e0099f9b629f524f8": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — The service return records the task as completed. | [R315] differential pressure transmitter calibration — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — The service return records the task as completed. | [R315] differential pressure transmitter calibration — No work was performed because parts were unavailable."
+ },
+ "5ea5decab0d13e61201202380dc0dd3d932c64a8a1dbfaee90eae35843a456c3": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller point list review (period R320 only)\nRecord: [R320] chiller point list review — The attempt failed and must be repeated.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller point list review (period R320 only)\nRecord: [R320] chiller point list review — The attempt failed and must be repeated."
+ },
+ "5f5dc5cc2a4109888de4acc5fee51ce0de374e90b95aaded8384efd2303f28f2": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R323] 塔侧温差信号校验 — 因配件未到，整项未执行。 | [R324] 塔侧温差信号校验 — 没有开工，本次工作未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R323] 塔侧温差信号校验 — 因配件未到，整项未执行。 | [R324] 塔侧温差信号校验 — 没有开工，本次工作未完成。"
+ },
+ "5ff68fa0b51b5ebb14a4c6f7ae78eb596089f1e467661c96f17bba3ec6778c32": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser branch valve position check (period R322 only)\nRecord: [R322] condenser branch valve position check — Only step one is done. The job remains incomplete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser branch valve position check (period R322 only)\nRecord: [R322] condenser branch valve position check — Only step one is done. The job remains incomplete."
+ },
+ "609befc8e2c5af24d4082c4ec60979aeb1c8e9888cbf77c364f10ea3589ca1fa": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R317] 冷冻水表接线复核 — 现场验收确认已办结。 | [R318] 冷冻水表接线复核 — 操作员确认此次已经完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R317] 冷冻水表接线复核 — 现场验收确认已办结。 | [R318] 冷冻水表接线复核 — 操作员确认此次已经完成。"
+ },
+ "6150a4d48675e0e124e130d343ecb2a721ea5f102b0eb9613f037e5583bde5a9": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — The final check passed and work is complete. | [R311] condenser strainer inventory check — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — The final check passed and work is complete. | [R311] condenser strainer inventory check — Site acceptance confirmed completion."
+ },
+ "61b417f9b0807b1227f40550dabf57c33fc0730365ebcd488ad676f75cc0a192": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R307] 冷冻泵反馈点核对 — 因配件未到，整项未执行。 | [R308] 冷冻泵反馈点核对 — 暂定明早办理，暂无执行记录。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R307] 冷冻泵反馈点核对 — 因配件未到，整项未执行。 | [R308] 冷冻泵反馈点核对 — 暂定明早办理，暂无执行记录。"
+ },
+ "622e844a2194525286ce9720cc1e1061805987253ede4246fc8cc79eefdd936e": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 安排在周四，只有预约单。 | [R309] 水温采集卡巡检 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 安排在周四，只有预约单。 | [R309] 水温采集卡巡检 — 现场验收确认已办结。"
+ },
+ "62c9ecd7c4cab919de47db505f901d5b2ae14b8356f0d2b39b41afe62b252ddb": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — The attempt failed and must be repeated. | [R311] condenser strainer inventory check — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — The attempt failed and must be repeated. | [R311] condenser strainer inventory check — No work was performed because parts were unavailable."
+ },
+ "62de94b05d3c04e089e8022f3d51f2d5a5072b23ecb1de8a3aecef9bc7e3bef5": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 列入下周计划，未报实绩。 | [R311] 冷凝侧滤网清点 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 列入下周计划，未报实绩。 | [R311] 冷凝侧滤网清点 — 因配件未到，整项未执行。"
+ },
+ "64dfb3f21c66397054a92fc20bd9a4a7dce6323734d894263d4236b2cf4565b6": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R319] 冷机测点清单复核 — 因配件未到，整项未执行。 | [R320] 冷机测点清单复核 — 收尾复核通过，工作已做完。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R319] 冷机测点清单复核 — 因配件未到，整项未执行。 | [R320] 冷机测点清单复核 — 收尾复核通过，工作已做完。"
+ },
+ "65c356b6946baa8237951dd4137fedeff275ca965f000506471e0b7a8f41f7f6": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller point list review (period R320 only)\nRecord: [R320] chiller point list review — On next week’s schedule with no outcome reported.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller point list review (period R320 only)\nRecord: [R320] chiller point list review — On next week’s schedule with no outcome reported."
+ },
+ "663dc4bded70cdda24ddea82a984824c3ed1978b5a8221a7bca34dd3f5a03efc": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R319] 冷机测点清单复核 — 因配件未到，整项未执行。 | [R320] 冷机测点清单复核 — 本次作业失败，仍须重做。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R319] 冷机测点清单复核 — 因配件未到，整项未执行。 | [R320] 冷机测点清单复核 — 本次作业失败，仍须重做。"
+ },
+ "6723b0d767a6cea4748c8a583cf8f8924b5a6e747d2110fa976873021837ca4f": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — Both reviewers confirm that the task is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — Both reviewers confirm that the task is complete."
+ },
+ "67499fd27aa97d655037181d17d38beca6142e0bb69164dd23443f1afba56b70": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 两名复核员均证实任务办妥。 | [R329] 传感器量程核准 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 两名复核员均证实任务办妥。 | [R329] 传感器量程核准 — 因配件未到，整项未执行。"
+ },
+ "67d677e9ef8556943b87198e9aed12f79de062a6ec95152ba1b755bbb01550ea": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R323] 塔侧温差信号校验 — 因配件未到，整项未执行。 | [R324] 塔侧温差信号校验 — 工单回报记录为已完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R323] 塔侧温差信号校验 — 因配件未到，整项未执行。 | [R324] 塔侧温差信号校验 — 工单回报记录为已完成。"
+ },
+ "69130ab36e3a3ce92e3c21734da3b462ba55d409190638fd2de48031457b3a4c": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R317] 冷冻水表接线复核 — 因配件未到，整项未执行。 | [R318] 冷冻水表接线复核 — 检查员尚未执行该项。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R317] 冷冻水表接线复核 — 因配件未到，整项未执行。 | [R318] 冷冻水表接线复核 — 检查员尚未执行该项。"
+ },
+ "69e5f57ce9bc213bb1bda2798c2dcf85e8694f23f8bd1c758723f08dbc9f6b76": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R323] 塔侧温差信号校验 — 现场验收确认已办结。 | [R324] 塔侧温差信号校验 — 暂定明早办理，暂无执行记录。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R323] 塔侧温差信号校验 — 现场验收确认已办结。 | [R324] 塔侧温差信号校验 — 暂定明早办理，暂无执行记录。"
+ },
+ "69f0f7ad427f661aa3998d1f2d85162416db3bf533c25dae212271889746d5fe": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R305] 冷却塔信号回路校验 — 现场验收确认已办结。 | [R306] 冷却塔信号回路校验 — 目前仅提出在下次停机时进行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R305] 冷却塔信号回路校验 — 现场验收确认已办结。 | [R306] 冷却塔信号回路校验 — 目前仅提出在下次停机时进行。"
+ },
+ "6ada55885466f107f1be12c3521ac875e89f224e97a938b2440702bc000defda": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R308] 冷冻泵反馈点核对 — 没有开工，本次工作未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R308] 冷冻泵反馈点核对 — 没有开工，本次工作未完成。"
+ },
+ "6c147ca5a3c26c5836ce6ecbaeda9dbc14f6aade48d58f735d2f844a8fbe1dec": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — Tentatively scheduled for tomorrow morning. No outcome is recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — Tentatively scheduled for tomorrow morning. No outcome is recorded."
+ },
+ "6c68f17774f0ac1d700c9bae4b630676c827bc6b7372100a4c8cc3865bcee44f": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R304] 机组电表读数比对 — 列入下周计划，未报实绩。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R304] 机组电表读数比对 — 列入下周计划，未报实绩。"
+ },
+ "6f381f79fa25a275dd515d5db8d837c65dde7bf528c54650373c0a3d32798086": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 检查员尚未执行该项。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 检查员尚未执行该项。"
+ },
+ "71922a47ff3132bc3ed47c7a453977f8d873a1505f3b4c466610b5dc958530ef": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R323] 塔侧温差信号校验 — 现场验收确认已办结。 | [R324] 塔侧温差信号校验 — 没有开工，本次工作未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R323] 塔侧温差信号校验 — 现场验收确认已办结。 | [R324] 塔侧温差信号校验 — 没有开工，本次工作未完成。"
+ },
+ "73f3ab7f1207f895d69a92547b920e1727fda1f18dd0707d35414cfb8806a424": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R321] 冷凝器支路阀位比对 — 现场验收确认已办结。 | [R322] 冷凝器支路阀位比对 — 只做了第一步，整项仍未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R321] 冷凝器支路阀位比对 — 现场验收确认已办结。 | [R322] 冷凝器支路阀位比对 — 只做了第一步，整项仍未完成。"
+ },
+ "744a8e0187733d234f05ec618feab01b565d0744622253269236a9fefcf917c6": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — The inspector has not performed this task. | [R325] heat meter register check — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — The inspector has not performed this task. | [R325] heat meter register check — Site acceptance confirmed completion."
+ },
+ "748296e234f35354d058622c9c6db9e3c338887f93b5019d9fd1253532755e2f": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — The final check passed and work is complete. | [R327] main meter logging interval check — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — The final check passed and work is complete. | [R327] main meter logging interval check — No work was performed because parts were unavailable."
+ },
+ "74e599c9844f4e8b374976dba87d41bf1aaafd5906d1b94b8b8a4253460da809": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R302] chilled-water flowmeter zero check — The operator confirms completion for this visit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R302] chilled-water flowmeter zero check — The operator confirms completion for this visit."
+ },
+ "753ebdfa817adaa0d17cd2b5e133bc8fdd600597fd947178ac25e34fa971d515": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller point list review (period R320 only)\nRecord: [R319] chiller point list review — No work was performed because parts were unavailable. | [R320] chiller point list review — The final check passed and work is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller point list review (period R320 only)\nRecord: [R319] chiller point list review — No work was performed because parts were unavailable. | [R320] chiller point list review — The final check passed and work is complete."
+ },
+ "7655dd4043fda59a459da5d95c15415d6119f26e90be1cf3612a42cc96bb11d0": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R301] 冷冻水流量计零点校验 — 因配件未到，整项未执行。 | [R302] 冷冻水流量计零点校验 — 检查员尚未执行该项。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R301] 冷冻水流量计零点校验 — 因配件未到，整项未执行。 | [R302] 冷冻水流量计零点校验 — 检查员尚未执行该项。"
+ },
+ "77bbe7f3e38bf72f2eefd710260f9ff91497f7f74258ec0b21ed58d75c7608cd": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller point list review (period R320 only)\nRecord: [R319] chiller point list review — Site acceptance confirmed completion. | [R320] chiller point list review — The attempt failed and must be repeated.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller point list review (period R320 only)\nRecord: [R319] chiller point list review — Site acceptance confirmed completion. | [R320] chiller point list review — The attempt failed and must be repeated."
+ },
+ "77e3e9861ffa13258f234b22a7e33343bbdbe049132e81fc83c091c7694dc4c3": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser branch valve position check (period R322 only)\nRecord: [R322] condenser branch valve position check — Both reviewers confirm that the task is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser branch valve position check (period R322 only)\nRecord: [R322] condenser branch valve position check — Both reviewers confirm that the task is complete."
+ },
+ "78ac45ef09b0f7039299da7bfc4919d8ce9613ff427641e5f0768985b0e0d0ed": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — Work has not begun and the task is unfinished. | [R315] differential pressure transmitter calibration — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — Work has not begun and the task is unfinished. | [R315] differential pressure transmitter calibration — No work was performed because parts were unavailable."
+ },
+ "79236bb230d106752f09972a38b9f37ea18bfe408e660f17b78c26d297472745": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R304] 机组电表读数比对 — 收尾复核通过，工作已做完。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R304] 机组电表读数比对 — 收尾复核通过，工作已做完。"
+ },
+ "79796954f6447eb5b0a4b32aafece749865bbb292b6d6713f6d44928144c43ab": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R308] chilled-water pump feedback check — Tentatively scheduled for tomorrow morning. No outcome is recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R308] chilled-water pump feedback check — Tentatively scheduled for tomorrow morning. No outcome is recorded."
+ },
+ "79922d4cd0e2a2bb82f39e2db4c4ed9d8c461d8f84decd08520a6a372eaa7dbb": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R305] 冷却塔信号回路校验 — 因配件未到，整项未执行。 | [R306] 冷却塔信号回路校验 — 目前仅提出在下次停机时进行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R305] 冷却塔信号回路校验 — 因配件未到，整项未执行。 | [R306] 冷却塔信号回路校验 — 目前仅提出在下次停机时进行。"
+ },
+ "7d12e038e0a2aad99bf0f0006b3db6a4bd161f5d0ee5837e3ca97e0c58a66aa2": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller meter reading check (period R304 only)\nRecord: [R303] chiller meter reading check — Site acceptance confirmed completion. | [R304] chiller meter reading check — The final check passed and work is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller meter reading check (period R304 only)\nRecord: [R303] chiller meter reading check — Site acceptance confirmed completion. | [R304] chiller meter reading check — The final check passed and work is complete."
+ },
+ "7ea1e08ce66c5a1fe3e3ef16636ba85052d0f6bdcb1c2648dd989f3239eeb01c": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 操作员确认此次已经完成。 | [R325] 热量表寄存器核对 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 操作员确认此次已经完成。 | [R325] 热量表寄存器核对 — 现场验收确认已办结。"
+ },
+ "80178a4f10cbf999b75a70d9fe76776217b36dddc5490f7873f4419244712829": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller meter reading check (period R304 only)\nRecord: [R303] chiller meter reading check — No work was performed because parts were unavailable. | [R304] chiller meter reading check — On next week’s schedule with no outcome reported.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller meter reading check (period R304 only)\nRecord: [R303] chiller meter reading check — No work was performed because parts were unavailable. | [R304] chiller meter reading check — On next week’s schedule with no outcome reported."
+ },
+ "8021eee7ecc6f9a95f6680bbe2a7474544e3c4a5c376b82160a3b60bd3723016": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R320] 冷机测点清单复核 — 收尾复核通过，工作已做完。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R320] 冷机测点清单复核 — 收尾复核通过，工作已做完。"
+ },
+ "8239e0e8e79f11740e3f62aa5ee205269895d2e7543cefd74bd1402f491b048b": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser branch valve position check (period R322 only)\nRecord: [R321] condenser branch valve position check — No work was performed because parts were unavailable. | [R322] condenser branch valve position check — Only step one is done. The job remains incomplete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser branch valve position check (period R322 only)\nRecord: [R321] condenser branch valve position check — No work was performed because parts were unavailable. | [R322] condenser branch valve position check — Only step one is done. The job remains incomplete."
+ },
+ "849d20be539e42bfba264814fbe8dfd95aa9fa3f4eac5a2c6921c25a926d24cd": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — Only step one is done. The job remains incomplete. | [R313] evaporator flow signal retest — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — Only step one is done. The job remains incomplete. | [R313] evaporator flow signal retest — No work was performed because parts were unavailable."
+ },
+ "84b170c895fc992469e1fbb23ecd8a315b5989644597854f666a8a1819780785": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — Only step one is done. The job remains incomplete. | [R313] evaporator flow signal retest — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — Only step one is done. The job remains incomplete. | [R313] evaporator flow signal retest — Site acceptance confirmed completion."
+ },
+ "8545552c85db92f90f23b56e28904632b8d27bcab77e13e312817d15c5a546ae": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 检查员尚未执行该项。 | [R325] 热量表寄存器核对 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 检查员尚未执行该项。 | [R325] 热量表寄存器核对 — 现场验收确认已办结。"
+ },
+ "86ba5ab3d47282c96b22ffb24beab35452a823aff2c10c0db0aa775c30d9ad2f": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R323] tower-side temperature difference signal test — Site acceptance confirmed completion. | [R324] tower-side temperature difference signal test — The service return records the task as completed.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R323] tower-side temperature difference signal test — Site acceptance confirmed completion. | [R324] tower-side temperature difference signal test — The service return records the task as completed."
+ },
+ "8720df8f0a5ed207c394530e32dfdcb12e768fee8ba51a62b33eac5cb6192eb8": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R320] 冷机测点清单复核 — 本次作业失败，仍须重做。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R320] 冷机测点清单复核 — 本次作业失败，仍须重做。"
+ },
+ "874102f4b2748e148221684589954fdcacba15c9fdc68f11344e6c0b8d876e07": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — Work has not begun and the task is unfinished. | [R331] water-side instrument ID check — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — Work has not begun and the task is unfinished. | [R331] water-side instrument ID check — No work was performed because parts were unavailable."
+ },
+ "876bcdb7cf8ffc7bc8ff6ab96cf1977002ca25c6649d1d6b509970ad78555f5f": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R307] chilled-water pump feedback check — No work was performed because parts were unavailable. | [R308] chilled-water pump feedback check — Tentatively scheduled for tomorrow morning. No outcome is recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R307] chilled-water pump feedback check — No work was performed because parts were unavailable. | [R308] chilled-water pump feedback check — Tentatively scheduled for tomorrow morning. No outcome is recorded."
+ },
+ "8776f250701af39b3a1b3057cb05e7dc693ddd7a50c136c290b54a0974fe2d26": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — The inspector has not performed this task. | [R309] water temperature input card inspection — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — The inspector has not performed this task. | [R309] water temperature input card inspection — No work was performed because parts were unavailable."
+ },
+ "87a35713dc926db7a9c84d69bea7af50eedb30b2a71b553b0ab3d05c9cbeffd4": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — A proposal calls for the next shutdown. No execution record is attached. | [R329] sensor range verification — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — A proposal calls for the next shutdown. No execution record is attached. | [R329] sensor range verification — Site acceptance confirmed completion."
+ },
+ "87fe654eca6a6a4a64a4a096bc21cf20da77b4e8f4bb9e79e532c62f8c66ad57": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser branch valve position check (period R322 only)\nRecord: [R321] condenser branch valve position check — Site acceptance confirmed completion. | [R322] condenser branch valve position check — Both reviewers confirm that the task is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser branch valve position check (period R322 only)\nRecord: [R321] condenser branch valve position check — Site acceptance confirmed completion. | [R322] condenser branch valve position check — Both reviewers confirm that the task is complete."
+ },
+ "8c0b170f719c84f7803e0d672c8ad2736ae763812bc7831777630ec4499c4b31": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — The final check passed and work is complete. | [R327] main meter logging interval check — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — The final check passed and work is complete. | [R327] main meter logging interval check — Site acceptance confirmed completion."
+ },
+ "8caff04d0e6c0828d3c3af189c63636936363fcc3bfafe417b8a87a6aa5e2643": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R305] 冷却塔信号回路校验 — 因配件未到，整项未执行。 | [R306] 冷却塔信号回路校验 — 两名复核员均证实任务办妥。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R305] 冷却塔信号回路校验 — 因配件未到，整项未执行。 | [R306] 冷却塔信号回路校验 — 两名复核员均证实任务办妥。"
+ },
+ "8d594210e18c808f899dab5dab6e27f52aaf6744359efaff74d7ee2fb91b3c12": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R302] chilled-water flowmeter zero check — The inspector has not performed this task.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R302] chilled-water flowmeter zero check — The inspector has not performed this task."
+ },
+ "8dfd35501ddbf5f73fd62707a2c736147366f21c95e9a547c1b2f44a7dc4e1f1": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower signal loop test (period R306 only)\nRecord: [R305] tower signal loop test — No work was performed because parts were unavailable. | [R306] tower signal loop test — Only step one is done. The job remains incomplete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower signal loop test (period R306 only)\nRecord: [R305] tower signal loop test — No work was performed because parts were unavailable. | [R306] tower signal loop test — Only step one is done. The job remains incomplete."
+ },
+ "8eea11b9b520328acdb80c8570c178bd9481deb6f5831b55c45dffb93587366c": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R307] 冷冻泵反馈点核对 — 现场验收确认已办结。 | [R308] 冷冻泵反馈点核对 — 工单回报记录为已完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R307] 冷冻泵反馈点核对 — 现场验收确认已办结。 | [R308] 冷冻泵反馈点核对 — 工单回报记录为已完成。"
+ },
+ "8f33f5831e52bbee72d495e7a02ae824bc7af4d4480261b077f8953074efc19f": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R303] 机组电表读数比对 — 现场验收确认已办结。 | [R304] 机组电表读数比对 — 本次作业失败，仍须重做。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R303] 机组电表读数比对 — 现场验收确认已办结。 | [R304] 机组电表读数比对 — 本次作业失败，仍须重做。"
+ },
+ "912373f658891fcf387eac6092e8eba20f4fc515a1002b79c92fdf03ddf16f16": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 收尾复核通过，工作已做完。 | [R327] 总表采集周期复核 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 收尾复核通过，工作已做完。 | [R327] 总表采集周期复核 — 因配件未到，整项未执行。"
+ },
+ "912cff3638826bc99a4beb5b4b1097d52a56e6e51d86fe0265912840c8b75b66": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R317] chilled-water meter wiring check — Site acceptance confirmed completion. | [R318] chilled-water meter wiring check — Booked for Thursday. Only the appointment is on file.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R317] chilled-water meter wiring check — Site acceptance confirmed completion. | [R318] chilled-water meter wiring check — Booked for Thursday. Only the appointment is on file."
+ },
+ "93122e889d68e9deb6514e5d442223b824cd138a4238e2e657e673d106371904": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R323] tower-side temperature difference signal test — No work was performed because parts were unavailable. | [R324] tower-side temperature difference signal test — Tentatively scheduled for tomorrow morning. No outcome is recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R323] tower-side temperature difference signal test — No work was performed because parts were unavailable. | [R324] tower-side temperature difference signal test — Tentatively scheduled for tomorrow morning. No outcome is recorded."
+ },
+ "94385f39bb1c1eb2502f30e3c4e072301e51b171c51426f98d5b05c7b0e78c9f": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R318] 冷冻水表接线复核 — 检查员尚未执行该项。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R318] 冷冻水表接线复核 — 检查员尚未执行该项。"
+ },
+ "95aaf326a0c2d96d54ce8b39fbe2d39d274c944af32f08c410357a6d68bb2482": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R307] chilled-water pump feedback check — No work was performed because parts were unavailable. | [R308] chilled-water pump feedback check — The service return records the task as completed.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R307] chilled-water pump feedback check — No work was performed because parts were unavailable. | [R308] chilled-water pump feedback check — The service return records the task as completed."
+ },
+ "97ce6d974ad7a559cba53fa114ea27ede442a99cde514e137ee4d9c334828c42": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller meter reading check (period R304 only)\nRecord: [R304] chiller meter reading check — On next week’s schedule with no outcome reported.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller meter reading check (period R304 only)\nRecord: [R304] chiller meter reading check — On next week’s schedule with no outcome reported."
+ },
+ "98f09cd91d4a5fd3a61c0cbea1e854c843eea5f9b59a5f7dc2641a65a9e85ed5": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 暂定明早办理，暂无执行记录。 | [R331] 水侧仪表编号核实 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 暂定明早办理，暂无执行记录。 | [R331] 水侧仪表编号核实 — 现场验收确认已办结。"
+ },
+ "99cfc25de85aea33db1aad7ebbbf1be8d034a424c5c569982815ce2e5e4e039e": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — The service return records the task as completed.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — The service return records the task as completed."
+ },
+ "9a33f0fb1da7e115cc51dbc6b4fd931bb9083a4dedabc0c3bf9bf30e1ef32b89": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R317] chilled-water meter wiring check — Site acceptance confirmed completion. | [R318] chilled-water meter wiring check — The operator confirms completion for this visit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R317] chilled-water meter wiring check — Site acceptance confirmed completion. | [R318] chilled-water meter wiring check — The operator confirms completion for this visit."
+ },
+ "9c2bd878ee0e4897dc1ba9494f0b965897e1c4b300ddf4cb99f6762fd2e5cfff": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower signal loop test (period R306 only)\nRecord: [R305] tower signal loop test — Site acceptance confirmed completion. | [R306] tower signal loop test — A proposal calls for the next shutdown. No execution record is attached.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower signal loop test (period R306 only)\nRecord: [R305] tower signal loop test — Site acceptance confirmed completion. | [R306] tower signal loop test — A proposal calls for the next shutdown. No execution record is attached."
+ },
+ "9c41ad233a5cf3a22686c0408ddb63bb69584cd1e13c7117c09e2c33ee4a2608": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 列入下周计划，未报实绩。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 列入下周计划，未报实绩。"
+ },
+ "9c585a0998c7dc14f0e6fe9e2fb0b4bb0b193f7e1cbeb1d151b78f67de3542bd": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 没有开工，本次工作未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 没有开工，本次工作未完成。"
+ },
+ "9c882efd50390c6dba5e66945e16d1b75ac69c5ff6aa61c9735f0ce1dd42f03d": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R301] chilled-water flowmeter zero check — Site acceptance confirmed completion. | [R302] chilled-water flowmeter zero check — The inspector has not performed this task.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R301] chilled-water flowmeter zero check — Site acceptance confirmed completion. | [R302] chilled-water flowmeter zero check — The inspector has not performed this task."
+ },
+ "9d27b3aa48da77a54ab38508ac1c2505922aae7eb1a74d1e11bde233a4c7fc04": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — A proposal calls for the next shutdown. No execution record is attached. | [R313] evaporator flow signal retest — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — A proposal calls for the next shutdown. No execution record is attached. | [R313] evaporator flow signal retest — Site acceptance confirmed completion."
+ },
+ "9dbc9a3517998c8d29bfc5fd4e3b925da33cbee301225fcac37d6e8470e4eac7": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — On next week’s schedule with no outcome reported. | [R311] condenser strainer inventory check — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — On next week’s schedule with no outcome reported. | [R311] condenser strainer inventory check — Site acceptance confirmed completion."
+ },
+ "9e4c287129e0406fd08bd4a41d04e8d590643847700e7aea13a82b80cb2fa23b": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R301] 冷冻水流量计零点校验 — 因配件未到，整项未执行。 | [R302] 冷冻水流量计零点校验 — 安排在周四，只有预约单。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R301] 冷冻水流量计零点校验 — 因配件未到，整项未执行。 | [R302] 冷冻水流量计零点校验 — 安排在周四，只有预约单。"
+ },
+ "9f1d7898fbc1efb687f7d0160bf1b20ad9b50113125f82a3d1972c5321419a17": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R308] 冷冻泵反馈点核对 — 工单回报记录为已完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R308] 冷冻泵反馈点核对 — 工单回报记录为已完成。"
+ },
+ "9f5b57763124e9fd61f154fe1786a401308542bf38152fcafa279cdd62ee2ae2": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R301] chilled-water flowmeter zero check — Site acceptance confirmed completion. | [R302] chilled-water flowmeter zero check — Booked for Thursday. Only the appointment is on file.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R301] chilled-water flowmeter zero check — Site acceptance confirmed completion. | [R302] chilled-water flowmeter zero check — Booked for Thursday. Only the appointment is on file."
+ },
+ "a23c897f565df97b242c4925de56b3319fc1153ba1c077e759592ec10491219d": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 检查员尚未执行该项。 | [R309] 水温采集卡巡检 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 检查员尚未执行该项。 | [R309] 水温采集卡巡检 — 现场验收确认已办结。"
+ },
+ "a38ae7638fed1d13fe399964c9733f3d5a5d95c68199be724ac45c4707254bd0": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R324] 塔侧温差信号校验 — 没有开工，本次工作未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R324] 塔侧温差信号校验 — 没有开工，本次工作未完成。"
+ },
+ "a477c38f223b5ee3860613d9a8e9f7ab230bb4bb914584d3e2cca9109a3e0048": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 操作员确认此次已经完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 操作员确认此次已经完成。"
+ },
+ "a4fe241f78408654392de7134e655032976e2d7082e9304082a523b018b77b28": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R305] 冷却塔信号回路校验 — 现场验收确认已办结。 | [R306] 冷却塔信号回路校验 — 只做了第一步，整项仍未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R305] 冷却塔信号回路校验 — 现场验收确认已办结。 | [R306] 冷却塔信号回路校验 — 只做了第一步，整项仍未完成。"
+ },
+ "a5c71f61152a9cc6c00bf4cdd6f719e2915e979bc49560d03958e7811e53be21": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 本次作业失败，仍须重做。 | [R311] 冷凝侧滤网清点 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 本次作业失败，仍须重做。 | [R311] 冷凝侧滤网清点 — 因配件未到，整项未执行。"
+ },
+ "a6147123770cd89625db24780e5d05410c59908c2acee286dd2530e1c01764ae": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 检查员尚未执行该项。 | [R325] 热量表寄存器核对 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 检查员尚未执行该项。 | [R325] 热量表寄存器核对 — 因配件未到，整项未执行。"
+ },
+ "a63b0734f970f157f0a5b69fc9d08da006d60f36addd28adfb81336b52c8cde0": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 列入下周计划，未报实绩。 | [R327] 总表采集周期复核 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 列入下周计划，未报实绩。 | [R327] 总表采集周期复核 — 因配件未到，整项未执行。"
+ },
+ "a7711e1c1a93149c4141e42f20b302c4e40ec8efef097eecffe80b98721ac807": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 操作员确认此次已经完成。 | [R309] 水温采集卡巡检 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 操作员确认此次已经完成。 | [R309] 水温采集卡巡检 — 因配件未到，整项未执行。"
+ },
+ "a82e94f325dc2c47831c421b901ec51de897f8a31fd701ada654c041fc22a7db": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R302] 冷冻水流量计零点校验 — 操作员确认此次已经完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R302] 冷冻水流量计零点校验 — 操作员确认此次已经完成。"
+ },
+ "a82ece5d92e33921aa48db60f2067b359285e547e5fd9e7ee4c901c6c10d4a7d": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 没有开工，本次工作未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 没有开工，本次工作未完成。"
+ },
+ "a894614e749a4835f1e64eeb57e49af22c5a6492aaa6656ace275a014aee11ed": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — The service return records the task as completed.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — The service return records the task as completed."
+ },
+ "a8c98f973b6d4198128efe7e6708c05676c418d42ac0ca12e2532e00ead3c8ab": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R324] 塔侧温差信号校验 — 暂定明早办理，暂无执行记录。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R324] 塔侧温差信号校验 — 暂定明早办理，暂无执行记录。"
+ },
+ "a8ca9f0191088bad29039e87a765efb69bfbe828c8370cb995e52844884afc84": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — Both reviewers confirm that the task is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — Both reviewers confirm that the task is complete."
+ },
+ "a9580496fa7cead9d24459d5adb6310ad1430b5d0f6aef51cb62348f266ead60": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — The attempt failed and must be repeated.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — The attempt failed and must be repeated."
+ },
+ "a9abb07e4d59b5424dbfe8ca81694ede71d933d0d5281b7ab03b13ebd989cfbf": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — Booked for Thursday. Only the appointment is on file.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water temperature input card inspection (period R310 only)\nRecord: [R310] water temperature input card inspection — Booked for Thursday. Only the appointment is on file."
+ },
+ "aad7593ea4ec31a0725e2b10fbf22bbbc06fddf1e66bed9503c9f9fffef062c8": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 工单回报记录为已完成。 | [R331] 水侧仪表编号核实 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 工单回报记录为已完成。 | [R331] 水侧仪表编号核实 — 因配件未到，整项未执行。"
+ },
+ "ad3d07a8a58162c4f3d94060bca4f83abef2cc11060ce4a4799a63fbcdd4c67a": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R324] tower-side temperature difference signal test — Tentatively scheduled for tomorrow morning. No outcome is recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R324] tower-side temperature difference signal test — Tentatively scheduled for tomorrow morning. No outcome is recorded."
+ },
+ "ae5bc582a6ef2193bf63b848f55af3212642a99e7eb3d17f5aeddfca91e7f46b": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — A proposal calls for the next shutdown. No execution record is attached. | [R313] evaporator flow signal retest — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — A proposal calls for the next shutdown. No execution record is attached. | [R313] evaporator flow signal retest — No work was performed because parts were unavailable."
+ },
+ "b04e8293e7746e5496a00f09c8e85dd1223befc9c243d00cfbef56e9a4813d08": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R301] chilled-water flowmeter zero check — No work was performed because parts were unavailable. | [R302] chilled-water flowmeter zero check — The inspector has not performed this task.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R301] chilled-water flowmeter zero check — No work was performed because parts were unavailable. | [R302] chilled-water flowmeter zero check — The inspector has not performed this task."
+ },
+ "b144a3b6908c1b02d7d0dc753b08914805b7a8ffcc45298198c4bdd92b1d64cd": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R324] tower-side temperature difference signal test — The service return records the task as completed.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R324] tower-side temperature difference signal test — The service return records the task as completed."
+ },
+ "b2420401ea96197dd2223c61182e956cbfdb0737c472e10539b596b0dd1192a7": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — Tentatively scheduled for tomorrow morning. No outcome is recorded. | [R331] water-side instrument ID check — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — Tentatively scheduled for tomorrow morning. No outcome is recorded. | [R331] water-side instrument ID check — Site acceptance confirmed completion."
+ },
+ "b4caeeea09d80c1ba0977fdf7fb64e089b1586eb0c68668ee37110d5662a49bd": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R323] tower-side temperature difference signal test — Site acceptance confirmed completion. | [R324] tower-side temperature difference signal test — Tentatively scheduled for tomorrow morning. No outcome is recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R323] tower-side temperature difference signal test — Site acceptance confirmed completion. | [R324] tower-side temperature difference signal test — Tentatively scheduled for tomorrow morning. No outcome is recorded."
+ },
+ "b7c1d72ec5e2efc7e5f7f3dd58a81a0b6fef2acbde0f399294bad73858e01b21": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — The service return records the task as completed. | [R331] water-side instrument ID check — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — The service return records the task as completed. | [R331] water-side instrument ID check — Site acceptance confirmed completion."
+ },
+ "b7f8be06eb73e57b8acfa1e5aa2f76e542966b8218f51d3ce276e3aaad30a3ef": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 目前仅提出在下次停机时进行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 目前仅提出在下次停机时进行。"
+ },
+ "b822eb77e7d09905c437543dc753c6e90edd6349048bbdff68c703fc7a223490": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R321] 冷凝器支路阀位比对 — 现场验收确认已办结。 | [R322] 冷凝器支路阀位比对 — 目前仅提出在下次停机时进行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R321] 冷凝器支路阀位比对 — 现场验收确认已办结。 | [R322] 冷凝器支路阀位比对 — 目前仅提出在下次停机时进行。"
+ },
+ "b92b27bfc36f2e7ee2e7b438d6f551012ba6a7f0c1c62e4a48430a2b107f55a5": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R307] chilled-water pump feedback check — Site acceptance confirmed completion. | [R308] chilled-water pump feedback check — Tentatively scheduled for tomorrow morning. No outcome is recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R307] chilled-water pump feedback check — Site acceptance confirmed completion. | [R308] chilled-water pump feedback check — Tentatively scheduled for tomorrow morning. No outcome is recorded."
+ },
+ "bc0514f25881029bb351cf4b07b858e56ad1238e12a1e51c60f6648c1fb8ee70": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 操作员确认此次已经完成。 | [R309] 水温采集卡巡检 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 操作员确认此次已经完成。 | [R309] 水温采集卡巡检 — 现场验收确认已办结。"
+ },
+ "bcfd5bec2effabfe49e0244ddbd100bb02895d12866a17797b6d6b8435a31ecd": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R303] 机组电表读数比对 — 现场验收确认已办结。 | [R304] 机组电表读数比对 — 列入下周计划，未报实绩。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R303] 机组电表读数比对 — 现场验收确认已办结。 | [R304] 机组电表读数比对 — 列入下周计划，未报实绩。"
+ },
+ "bd04394ccf6ce84357e0fda9059fa1cd20e8ad21a9af696d5ca92b274f86eff7": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R324] tower-side temperature difference signal test — Work has not begun and the task is unfinished.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R324] tower-side temperature difference signal test — Work has not begun and the task is unfinished."
+ },
+ "bd72c8f014555b99ff3e8890cb8c7a0fc5f09550c4298ae65088dfec6f6844a8": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller point list review (period R320 only)\nRecord: [R319] chiller point list review — Site acceptance confirmed completion. | [R320] chiller point list review — On next week’s schedule with no outcome reported.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller point list review (period R320 only)\nRecord: [R319] chiller point list review — Site acceptance confirmed completion. | [R320] chiller point list review — On next week’s schedule with no outcome reported."
+ },
+ "bf617ecd3df425314d53b2f2bdb39a3b5d246b8650bda3d9f039621d9010fc80": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R321] 冷凝器支路阀位比对 — 因配件未到，整项未执行。 | [R322] 冷凝器支路阀位比对 — 两名复核员均证实任务办妥。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R321] 冷凝器支路阀位比对 — 因配件未到，整项未执行。 | [R322] 冷凝器支路阀位比对 — 两名复核员均证实任务办妥。"
+ },
+ "bf657ecb522b337d0d71e881fe73d01d370fef0555cc0c0a6087148ef1b809ca": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R308] 冷冻泵反馈点核对 — 暂定明早办理，暂无执行记录。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R308] 冷冻泵反馈点核对 — 暂定明早办理，暂无执行记录。"
+ },
+ "bfa27b9185a5b41954d21767e04fd99f5f883584ee118eecc375235ca9665962": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 目前仅提出在下次停机时进行。 | [R329] 传感器量程核准 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 目前仅提出在下次停机时进行。 | [R329] 传感器量程核准 — 因配件未到，整项未执行。"
+ },
+ "c002cdd5eefc3351552881112aef626807a0f91517d6cf58bbbb4ae5a2b071d6": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 安排在周四，只有预约单。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 安排在周四，只有预约单。"
+ },
+ "c107ff9c7e0be16828a302a9aba41dd9d5aedaeaa3dc4f67d5c5de00e870b7ff": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser branch valve position check (period R322 only)\nRecord: [R321] condenser branch valve position check — No work was performed because parts were unavailable. | [R322] condenser branch valve position check — A proposal calls for the next shutdown. No execution record is attached.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser branch valve position check (period R322 only)\nRecord: [R321] condenser branch valve position check — No work was performed because parts were unavailable. | [R322] condenser branch valve position check — A proposal calls for the next shutdown. No execution record is attached."
+ },
+ "c11146e73cbacb76294917290153e83a8bbdc17c8ca3528f3a08c39293fc5d59": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 安排在周四，只有预约单。 | [R325] 热量表寄存器核对 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 安排在周四，只有预约单。 | [R325] 热量表寄存器核对 — 现场验收确认已办结。"
+ },
+ "c22a469470c36b86219177155057da4019900c9800ea91e0fabe39c31be7a241": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R323] 塔侧温差信号校验 — 现场验收确认已办结。 | [R324] 塔侧温差信号校验 — 工单回报记录为已完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：塔侧温差信号校验（仅核实周期 R324）\n记录：[R323] 塔侧温差信号校验 — 现场验收确认已办结。 | [R324] 塔侧温差信号校验 — 工单回报记录为已完成。"
+ },
+ "c3071865090ad25a9b5a827f7144b37eb4a2229f9102b3b367f269a04aa2c134": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 暂定明早办理，暂无执行记录。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 暂定明早办理，暂无执行记录。"
+ },
+ "c3297f0fb6b21840813f899a0da4f67524d3b20a5e39bef63cf890b7317c33b7": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R321] 冷凝器支路阀位比对 — 因配件未到，整项未执行。 | [R322] 冷凝器支路阀位比对 — 目前仅提出在下次停机时进行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R321] 冷凝器支路阀位比对 — 因配件未到，整项未执行。 | [R322] 冷凝器支路阀位比对 — 目前仅提出在下次停机时进行。"
+ },
+ "c33d63341e40582554c2c9ae84902e79918999917de5f1d6c54d60c2fe28bb60": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 工单回报记录为已完成。 | [R315] 压差变送器标定 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 工单回报记录为已完成。 | [R315] 压差变送器标定 — 因配件未到，整项未执行。"
+ },
+ "c4f9394ce75b2586e00b32fa0944f28884b7eac1aa3a7db0d5042b24b938340a": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 暂定明早办理，暂无执行记录。 | [R331] 水侧仪表编号核实 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 暂定明早办理，暂无执行记录。 | [R331] 水侧仪表编号核实 — 因配件未到，整项未执行。"
+ },
+ "c8b3172e3f57ae7a11183a580f40917b511f4ee9495c514a739fbf252e1b497a": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R321] 冷凝器支路阀位比对 — 现场验收确认已办结。 | [R322] 冷凝器支路阀位比对 — 两名复核员均证实任务办妥。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R321] 冷凝器支路阀位比对 — 现场验收确认已办结。 | [R322] 冷凝器支路阀位比对 — 两名复核员均证实任务办妥。"
+ },
+ "cb8cf686fa7da4cf428292b00c06de44291d0b905b19784e3909f4a526200e49": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — Only step one is done. The job remains incomplete. | [R329] sensor range verification — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — Only step one is done. The job remains incomplete. | [R329] sensor range verification — No work was performed because parts were unavailable."
+ },
+ "cc903fa82706fa68f216a8827e6d6910bda4f76f16fd7dd76f3b5f407c6268ed": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 本次作业失败，仍须重做。 | [R327] 总表采集周期复核 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 本次作业失败，仍须重做。 | [R327] 总表采集周期复核 — 因配件未到，整项未执行。"
+ },
+ "cd0313e72dc1b175be41e7acaee865ee1e49c7e8998f935f93a6ac602eb47f26": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — Tentatively scheduled for tomorrow morning. No outcome is recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — Tentatively scheduled for tomorrow morning. No outcome is recorded."
+ },
+ "cd3d4910b9869d3e4392ebd09c41c03e5f291f28193069c01022a33e5fbadace": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 没有开工，本次工作未完成。 | [R331] 水侧仪表编号核实 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 没有开工，本次工作未完成。 | [R331] 水侧仪表编号核实 — 现场验收确认已办结。"
+ },
+ "cf52d804f889dd3f5934bb660b7d4489aa60321ea06fd2c54eb2b8644a4cbcd8": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R305] 冷却塔信号回路校验 — 现场验收确认已办结。 | [R306] 冷却塔信号回路校验 — 两名复核员均证实任务办妥。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R305] 冷却塔信号回路校验 — 现场验收确认已办结。 | [R306] 冷却塔信号回路校验 — 两名复核员均证实任务办妥。"
+ },
+ "cf5504c10a34b72162c7997d43c2d605df0cf0fb3ac27326b0bdd5ccd5ae3eff": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R323] tower-side temperature difference signal test — Site acceptance confirmed completion. | [R324] tower-side temperature difference signal test — Work has not begun and the task is unfinished.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R323] tower-side temperature difference signal test — Site acceptance confirmed completion. | [R324] tower-side temperature difference signal test — Work has not begun and the task is unfinished."
+ },
+ "cf78c79c9e9b14a061679678c6f42609426fe82056c45b26b40fbb904aeb6d8f": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower signal loop test (period R306 only)\nRecord: [R305] tower signal loop test — No work was performed because parts were unavailable. | [R306] tower signal loop test — A proposal calls for the next shutdown. No execution record is attached.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower signal loop test (period R306 only)\nRecord: [R305] tower signal loop test — No work was performed because parts were unavailable. | [R306] tower signal loop test — A proposal calls for the next shutdown. No execution record is attached."
+ },
+ "cfc16f7f71225dbd77ed76e02a60332cc6243df699159bd99e7c0274c6993852": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower signal loop test (period R306 only)\nRecord: [R306] tower signal loop test — A proposal calls for the next shutdown. No execution record is attached.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower signal loop test (period R306 only)\nRecord: [R306] tower signal loop test — A proposal calls for the next shutdown. No execution record is attached."
+ },
+ "d0309d2ce5d85b349a38360f7b43c50070adb4325ed30b82b8e5fdfad08d8fd0": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller meter reading check (period R304 only)\nRecord: [R303] chiller meter reading check — No work was performed because parts were unavailable. | [R304] chiller meter reading check — The final check passed and work is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller meter reading check (period R304 only)\nRecord: [R303] chiller meter reading check — No work was performed because parts were unavailable. | [R304] chiller meter reading check — The final check passed and work is complete."
+ },
+ "d18479185dfced848d1fdb63382f1208f7b48b7b73810bc054760e23728fbeb2": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — Booked for Thursday. Only the appointment is on file. | [R325] heat meter register check — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — Booked for Thursday. Only the appointment is on file. | [R325] heat meter register check — No work was performed because parts were unavailable."
+ },
+ "d2a487e78b699339312c42c53d307e5aaa5eed8b278e0264969216bcdbcfd0d6": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — Booked for Thursday. Only the appointment is on file.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — Booked for Thursday. Only the appointment is on file."
+ },
+ "d2f7a10c48af9d519ff236487cde16c78c025e6fa648c668e20946e2a07e10fe": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R302] 冷冻水流量计零点校验 — 安排在周四，只有预约单。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水流量计零点校验（仅核实周期 R302）\n记录：[R302] 冷冻水流量计零点校验 — 安排在周四，只有预约单。"
+ },
+ "d2fbac6f10d268a2e94facc677116e0fd60d7de1c099716363de6c20e4a179d2": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — Work has not begun and the task is unfinished. | [R331] water-side instrument ID check — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: water-side instrument ID check (period R332 only)\nRecord: [R332] water-side instrument ID check — Work has not begun and the task is unfinished. | [R331] water-side instrument ID check — Site acceptance confirmed completion."
+ },
+ "d3719a3d4bf0f360d82489f2fbaaec1a850882fa269a831d5631459e05d655ae": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — The attempt failed and must be repeated. | [R327] main meter logging interval check — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — The attempt failed and must be repeated. | [R327] main meter logging interval check — No work was performed because parts were unavailable."
+ },
+ "d3789ba90cb8c102a8c9b20e530f2d6a781826541eb24ec6616b2c4b739727f7": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R320] 冷机测点清单复核 — 列入下周计划，未报实绩。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R320] 冷机测点清单复核 — 列入下周计划，未报实绩。"
+ },
+ "d3d1cae3eea83e9735be810070b35c2e57487de10f73b4c9ba02faeef434a6c5": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R302] chilled-water flowmeter zero check — Booked for Thursday. Only the appointment is on file.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R302] chilled-water flowmeter zero check — Booked for Thursday. Only the appointment is on file."
+ },
+ "d5b78a1a2942e05dd7d85c9903f0a50a953ef0a270609dee7a58e9158ecb6eb4": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R317] chilled-water meter wiring check — No work was performed because parts were unavailable. | [R318] chilled-water meter wiring check — Booked for Thursday. Only the appointment is on file.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R317] chilled-water meter wiring check — No work was performed because parts were unavailable. | [R318] chilled-water meter wiring check — Booked for Thursday. Only the appointment is on file."
+ },
+ "d6f01833b7f6afa7aa624663a82f190d0914ec9d746a80cbe3ba38d9def3c1ef": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 工单回报记录为已完成。 | [R315] 压差变送器标定 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 工单回报记录为已完成。 | [R315] 压差变送器标定 — 现场验收确认已办结。"
+ },
+ "d7a402649a22bb3af98731ab977b5d153fd0e3500f36d591c008bb1f3be4d3bf": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R319] 冷机测点清单复核 — 因配件未到，整项未执行。 | [R320] 冷机测点清单复核 — 列入下周计划，未报实绩。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R319] 冷机测点清单复核 — 因配件未到，整项未执行。 | [R320] 冷机测点清单复核 — 列入下周计划，未报实绩。"
+ },
+ "d7c97fe3b42235513fd328036881d9f2f1385b712e8f2c71b8f83c17cdb8f50c": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 检查员尚未执行该项。 | [R309] 水温采集卡巡检 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 检查员尚未执行该项。 | [R309] 水温采集卡巡检 — 因配件未到，整项未执行。"
+ },
+ "d8b17bd8be728a577b78378f297c7b8c14e5663a1529c6c0aa34bb31f88f2e6c": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 检查员尚未执行该项。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水温采集卡巡检（仅核实周期 R310）\n记录：[R310] 水温采集卡巡检 — 检查员尚未执行该项。"
+ },
+ "d955ca485fa930a4602bb01d1f6e3b05fd5a9c4b811071bf6d587f8339e841e7": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — Only step one is done. The job remains incomplete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: evaporator flow signal retest (period R314 only)\nRecord: [R314] evaporator flow signal retest — Only step one is done. The job remains incomplete."
+ },
+ "d975fde0ef32095afefa513a4df48863e1577377d66a4aac58f0e1569090ecd6": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 没有开工，本次工作未完成。 | [R315] 压差变送器标定 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 没有开工，本次工作未完成。 | [R315] 压差变送器标定 — 因配件未到，整项未执行。"
+ },
+ "d97b286997d78c637914eca8d46b1ad1d11dff3c1fe76cc7166a49aef56ed9ee": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R317] chilled-water meter wiring check — No work was performed because parts were unavailable. | [R318] chilled-water meter wiring check — The inspector has not performed this task.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R317] chilled-water meter wiring check — No work was performed because parts were unavailable. | [R318] chilled-water meter wiring check — The inspector has not performed this task."
+ },
+ "d9a97952ad2c0bfefecad00343c1d32502aaf8963075c755f350648817abd86d": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R322] 冷凝器支路阀位比对 — 目前仅提出在下次停机时进行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R322] 冷凝器支路阀位比对 — 目前仅提出在下次停机时进行。"
+ },
+ "d9c9dd3136b52363b0be644c69633e044e0138ab04e918133ee834b0dd56a0d3": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller point list review (period R320 only)\nRecord: [R319] chiller point list review — No work was performed because parts were unavailable. | [R320] chiller point list review — On next week’s schedule with no outcome reported.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller point list review (period R320 only)\nRecord: [R319] chiller point list review — No work was performed because parts were unavailable. | [R320] chiller point list review — On next week’s schedule with no outcome reported."
+ },
+ "da6ef2041975d2386f8fa90792699802222a6eacfa9aac00eea15f3f4c9c2176": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R319] 冷机测点清单复核 — 现场验收确认已办结。 | [R320] 冷机测点清单复核 — 收尾复核通过，工作已做完。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷机测点清单复核（仅核实周期 R320）\n记录：[R319] 冷机测点清单复核 — 现场验收确认已办结。 | [R320] 冷机测点清单复核 — 收尾复核通过，工作已做完。"
+ },
+ "db0c71f8dcc584dbf0ea83016cca25b046718e1c83e9d629a055b104e0055eca": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 列入下周计划，未报实绩。 | [R311] 冷凝侧滤网清点 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 列入下周计划，未报实绩。 | [R311] 冷凝侧滤网清点 — 现场验收确认已办结。"
+ },
+ "db53609bb4360f67fe4b9c03bbe9e6c02c3fa81f9050bfa5c48beb24cfbee33d": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 本次作业失败，仍须重做。 | [R311] 冷凝侧滤网清点 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 本次作业失败，仍须重做。 | [R311] 冷凝侧滤网清点 — 现场验收确认已办结。"
+ },
+ "dc8e71ca65d018043baa928ad72f558e827a806a9f451e0bfcff7ad58b7f7ae9": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R304] 机组电表读数比对 — 本次作业失败，仍须重做。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R304] 机组电表读数比对 — 本次作业失败，仍须重做。"
+ },
+ "dc97e4b3bf48ef6797519db02a500ed1f24f5ab5f5a2f93f800eb5725b128757": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower signal loop test (period R306 only)\nRecord: [R305] tower signal loop test — Site acceptance confirmed completion. | [R306] tower signal loop test — Only step one is done. The job remains incomplete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower signal loop test (period R306 only)\nRecord: [R305] tower signal loop test — Site acceptance confirmed completion. | [R306] tower signal loop test — Only step one is done. The job remains incomplete."
+ },
+ "dcdc10db97332dc00aa5c05c8eea828aa1150da9cba2771994b83f25143a15eb": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — On next week’s schedule with no outcome reported. | [R327] main meter logging interval check — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — On next week’s schedule with no outcome reported. | [R327] main meter logging interval check — No work was performed because parts were unavailable."
+ },
+ "dcf49f8fb980736d55e1b1552d82177384c039933fa54476392170c79959d7e9": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller point list review (period R320 only)\nRecord: [R320] chiller point list review — The final check passed and work is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller point list review (period R320 only)\nRecord: [R320] chiller point list review — The final check passed and work is complete."
+ },
+ "dd030aa055b125306099f96f7ecbaf570c93abad5c6f6f7686be8c952d7acd02": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower signal loop test (period R306 only)\nRecord: [R305] tower signal loop test — No work was performed because parts were unavailable. | [R306] tower signal loop test — Both reviewers confirm that the task is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower signal loop test (period R306 only)\nRecord: [R305] tower signal loop test — No work was performed because parts were unavailable. | [R306] tower signal loop test — Both reviewers confirm that the task is complete."
+ },
+ "df02fb5d258da826a8381b94251fdea9a1c5c1d5dd8cf50491a7e5ac14943192": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R303] 机组电表读数比对 — 现场验收确认已办结。 | [R304] 机组电表读数比对 — 收尾复核通过，工作已做完。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：机组电表读数比对（仅核实周期 R304）\n记录：[R303] 机组电表读数比对 — 现场验收确认已办结。 | [R304] 机组电表读数比对 — 收尾复核通过，工作已做完。"
+ },
+ "e0db9be459bdfc8480050d871aad5ccd1cfab41b932333105901c8a73bf2c004": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — A proposal calls for the next shutdown. No execution record is attached. | [R329] sensor range verification — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — A proposal calls for the next shutdown. No execution record is attached. | [R329] sensor range verification — No work was performed because parts were unavailable."
+ },
+ "e19ace03226d1215732151bc353589f9b88cb400c42a95ff3b064ee742d4dd29": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R307] chilled-water pump feedback check — Site acceptance confirmed completion. | [R308] chilled-water pump feedback check — Work has not begun and the task is unfinished.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R307] chilled-water pump feedback check — Site acceptance confirmed completion. | [R308] chilled-water pump feedback check — Work has not begun and the task is unfinished."
+ },
+ "e2a2518efe34e79c32ed4dcd78ce85c2993d71c5060d1f1122c674bd6d7025b6": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R322] 冷凝器支路阀位比对 — 两名复核员均证实任务办妥。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝器支路阀位比对（仅核实周期 R322）\n记录：[R322] 冷凝器支路阀位比对 — 两名复核员均证实任务办妥。"
+ },
+ "e368982b035892b71f04fc4c10725833a20e035e3382f4145a6836f9954599a7": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R317] chilled-water meter wiring check — No work was performed because parts were unavailable. | [R318] chilled-water meter wiring check — The operator confirms completion for this visit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R317] chilled-water meter wiring check — No work was performed because parts were unavailable. | [R318] chilled-water meter wiring check — The operator confirms completion for this visit."
+ },
+ "e40451191eaea5bc5b04172311d7a6969f14b6fe2b5bb0c2666e9a9e7b101e45": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — On next week’s schedule with no outcome reported. | [R311] condenser strainer inventory check — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — On next week’s schedule with no outcome reported. | [R311] condenser strainer inventory check — No work was performed because parts were unavailable."
+ },
+ "e44c82b9047e9e41e340746855372ad45e0083980f6f1f3d915e812c0f99f452": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 没有开工，本次工作未完成。 | [R315] 压差变送器标定 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：压差变送器标定（仅核实周期 R316）\n记录：[R316] 压差变送器标定 — 没有开工，本次工作未完成。 | [R315] 压差变送器标定 — 现场验收确认已办结。"
+ },
+ "e465c63e1075a52300be69e031530ab827459bd579628b5f106bbf5a5be1ee57": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 工单回报记录为已完成。 | [R331] 水侧仪表编号核实 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 工单回报记录为已完成。 | [R331] 水侧仪表编号核实 — 现场验收确认已办结。"
+ },
+ "e496f3d3aaa2ceb2309bc3cb13cf83b0f9deedb59a2398d808cf4a4aaa40abc4": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R306] 冷却塔信号回路校验 — 两名复核员均证实任务办妥。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R306] 冷却塔信号回路校验 — 两名复核员均证实任务办妥。"
+ },
+ "e4d968d6f450673d5796ca57406f3872535642a07d5a30aab557c20bd9d25e0f": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller meter reading check (period R304 only)\nRecord: [R303] chiller meter reading check — No work was performed because parts were unavailable. | [R304] chiller meter reading check — The attempt failed and must be repeated.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller meter reading check (period R304 only)\nRecord: [R303] chiller meter reading check — No work was performed because parts were unavailable. | [R304] chiller meter reading check — The attempt failed and must be repeated."
+ },
+ "e555d732c389a2867b4a230ca61e52aa77e3dbea9b7a17c9a4c5c2f60e132aaa": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — The operator confirms completion for this visit. | [R325] heat meter register check — Site acceptance confirmed completion.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: heat meter register check (period R326 only)\nRecord: [R326] heat meter register check — The operator confirms completion for this visit. | [R325] heat meter register check — Site acceptance confirmed completion."
+ },
+ "e582acd597f4bd7cbf3fc6cd41b42ad4b02721716751bb200afd768538b06b52": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R305] 冷却塔信号回路校验 — 因配件未到，整项未执行。 | [R306] 冷却塔信号回路校验 — 只做了第一步，整项仍未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷却塔信号回路校验（仅核实周期 R306）\n记录：[R305] 冷却塔信号回路校验 — 因配件未到，整项未执行。 | [R306] 冷却塔信号回路校验 — 只做了第一步，整项仍未完成。"
+ },
+ "e861e4ccf326d6ee29861829c9250d5e2499e57698faad5257187e97ee5cd0e3": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller meter reading check (period R304 only)\nRecord: [R303] chiller meter reading check — Site acceptance confirmed completion. | [R304] chiller meter reading check — On next week’s schedule with no outcome reported.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller meter reading check (period R304 only)\nRecord: [R303] chiller meter reading check — Site acceptance confirmed completion. | [R304] chiller meter reading check — On next week’s schedule with no outcome reported."
+ },
+ "e8e01f38fd72d4be8cd1bbe9a1060ace4172d20f7283c79513cd3a58bbafc3a4": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — The final check passed and work is complete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: main meter logging interval check (period R328 only)\nRecord: [R328] main meter logging interval check — The final check passed and work is complete."
+ },
+ "e92f00805a1bbaccf3da1cd972ac6ac600980a9b79ca62ea427f9065405a041b": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 只做了第一步，整项仍未完成。 | [R313] 蒸发器流量信号复测 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 只做了第一步，整项仍未完成。 | [R313] 蒸发器流量信号复测 — 现场验收确认已办结。"
+ },
+ "e98511540a91b9da2739bea666da8701856c3eb4e31ebb70f4074e9f90e298bf": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R307] chilled-water pump feedback check — Site acceptance confirmed completion. | [R308] chilled-water pump feedback check — The service return records the task as completed.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water pump feedback check (period R308 only)\nRecord: [R307] chilled-water pump feedback check — Site acceptance confirmed completion. | [R308] chilled-water pump feedback check — The service return records the task as completed."
+ },
+ "eaf936f8036a3719c1310e03aa05f6c2784c76f260d83409aa454bdb1044eca9": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R318] chilled-water meter wiring check — Booked for Thursday. Only the appointment is on file.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water meter wiring check (period R318 only)\nRecord: [R318] chilled-water meter wiring check — Booked for Thursday. Only the appointment is on file."
+ },
+ "eb4fdbb58f4d701c757d7402801cef7d0aff19904daf7b4a0bf2e3b29563df38": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 安排在周四，只有预约单。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：热量表寄存器核对（仅核实周期 R326）\n记录：[R326] 热量表寄存器核对 — 安排在周四，只有预约单。"
+ },
+ "eb8835176183715c740c677a316d65142d8e71f8af54cd1c05894ed6962938f7": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R307] 冷冻泵反馈点核对 — 因配件未到，整项未执行。 | [R308] 冷冻泵反馈点核对 — 没有开工，本次工作未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻泵反馈点核对（仅核实周期 R308）\n记录：[R307] 冷冻泵反馈点核对 — 因配件未到，整项未执行。 | [R308] 冷冻泵反馈点核对 — 没有开工，本次工作未完成。"
+ },
+ "ec9aa21fc8818e243599ea6b1f3505191ff0c49cb665b745897cef69b09645bc": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R301] chilled-water flowmeter zero check — Site acceptance confirmed completion. | [R302] chilled-water flowmeter zero check — The operator confirms completion for this visit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chilled-water flowmeter zero check (period R302 only)\nRecord: [R301] chilled-water flowmeter zero check — Site acceptance confirmed completion. | [R302] chilled-water flowmeter zero check — The operator confirms completion for this visit."
+ },
+ "ee8c134ed4a326fc2cb6de96ad59e4f270aaedecb7040e7ede55aa1494a963b3": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — The final check passed and work is complete. | [R311] condenser strainer inventory check — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: condenser strainer inventory check (period R312 only)\nRecord: [R312] condenser strainer inventory check — The final check passed and work is complete. | [R311] condenser strainer inventory check — No work was performed because parts were unavailable."
+ },
+ "ef449c9264c1277aeed5e771da9d88f1ac1403ef18102c3606714e3a45d0e9d2": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R323] tower-side temperature difference signal test — No work was performed because parts were unavailable. | [R324] tower-side temperature difference signal test — The service return records the task as completed.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: tower-side temperature difference signal test (period R324 only)\nRecord: [R323] tower-side temperature difference signal test — No work was performed because parts were unavailable. | [R324] tower-side temperature difference signal test — The service return records the task as completed."
+ },
+ "efef0c29efa39312f24e8c190442f3f8fed2ca2f011d6d077b34f9beb5919517": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 收尾复核通过，工作已做完。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 收尾复核通过，工作已做完。"
+ },
+ "f01f4674e208d38437dedac8877d701320ae3b2540fd6ac3cc048e843b1a9d2d": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — A proposal calls for the next shutdown. No execution record is attached.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — A proposal calls for the next shutdown. No execution record is attached."
+ },
+ "f0b62c386fcd456f19d9452911eaac9059b13ee7fe81c2abe887252e54e34567": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — Work has not begun and the task is unfinished.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — Work has not begun and the task is unfinished."
+ },
+ "f168cc0fd7d1cae48c3b2dd3896deb4597972a22539514d7acfd3a4d37007fac": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — Only step one is done. The job remains incomplete.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: sensor range verification (period R330 only)\nRecord: [R330] sensor range verification — Only step one is done. The job remains incomplete."
+ },
+ "f1784b2c03d1cf8448cdd7944b485ac49c5895e539846c95a0ba5858f5cfd431": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 只做了第一步，整项仍未完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 只做了第一步，整项仍未完成。"
+ },
+ "f29b35908fde48d3584e301f9a01c755d331e3dd1fa0bcab2c18efdb89baa42a": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 只做了第一步，整项仍未完成。 | [R313] 蒸发器流量信号复测 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：蒸发器流量信号复测（仅核实周期 R314）\n记录：[R314] 蒸发器流量信号复测 — 只做了第一步，整项仍未完成。 | [R313] 蒸发器流量信号复测 — 因配件未到，整项未执行。"
+ },
+ "f4e3afc3fdbc49e1688a3d650f1b9c17dab32a6011fc328d1a4bee1ec20b83d2": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R317] 冷冻水表接线复核 — 现场验收确认已办结。 | [R318] 冷冻水表接线复核 — 检查员尚未执行该项。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷冻水表接线复核（仅核实周期 R318）\n记录：[R317] 冷冻水表接线复核 — 现场验收确认已办结。 | [R318] 冷冻水表接线复核 — 检查员尚未执行该项。"
+ },
+ "f564da5957ab5a4d83232010c6394ef3338c2457d7b4fcb2fba0d77732d64862": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller point list review (period R320 only)\nRecord: [R319] chiller point list review — No work was performed because parts were unavailable. | [R320] chiller point list review — The attempt failed and must be repeated.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller point list review (period R320 only)\nRecord: [R319] chiller point list review — No work was performed because parts were unavailable. | [R320] chiller point list review — The attempt failed and must be repeated."
+ },
+ "f573a82e0f275cd7e401b17815bfe460aa19221ff6c3d9bb05b716aea8937617": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 只做了第一步，整项仍未完成。 | [R329] 传感器量程核准 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：传感器量程核准（仅核实周期 R330）\n记录：[R330] 传感器量程核准 — 只做了第一步，整项仍未完成。 | [R329] 传感器量程核准 — 因配件未到，整项未执行。"
+ },
+ "f7d0cef9e7cc129360ada72637238e104a71d7b2cfd1ed135630baeab30e9b84": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 工单回报记录为已完成。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 工单回报记录为已完成。"
+ },
+ "f9d78f8af0c45559cc1cd8492d2ced100a0a9a7640dc5a64e1ba9e99c7e820e7": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: chiller meter reading check (period R304 only)\nRecord: [R304] chiller meter reading check — The attempt failed and must be repeated.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: chiller meter reading check (period R304 only)\nRecord: [R304] chiller meter reading check — The attempt failed and must be repeated."
+ },
+ "fa60923808497e975e08334c11920e4b6966f4bd391cca42babe26264ea3899c": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 本次作业失败，仍须重做。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：冷凝侧滤网清点（仅核实周期 R312）\n记录：[R312] 冷凝侧滤网清点 — 本次作业失败，仍须重做。"
+ },
+ "fa6c93c888bbaa7a4dac814d808fafddec9e83b7553d88389a2826be409d56e2": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 没有开工，本次工作未完成。 | [R331] 水侧仪表编号核实 — 因配件未到，整项未执行。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：水侧仪表编号核实（仅核实周期 R332）\n记录：[R332] 水侧仪表编号核实 — 没有开工，本次工作未完成。 | [R331] 水侧仪表编号核实 — 因配件未到，整项未执行。"
+ },
+ "fb9616d5eb3a9d24422b5748bdffbe14823fab464adaadaabe359b5b86446ae3": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\nEvent to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — Tentatively scheduled for tomorrow morning. No outcome is recorded. | [R315] differential pressure transmitter calibration — No work was performed because parts were unavailable.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "Event to verify: differential pressure transmitter calibration (period R316 only)\nRecord: [R316] differential pressure transmitter calibration — Tentatively scheduled for tomorrow morning. No outcome is recorded. | [R315] differential pressure transmitter calibration — No work was performed because parts were unavailable."
+ },
+ "fbc3906f662fba1ffc843747495786d0e935b841e8d7f501f97d65fdb1ce6243": {
+  "prompt": "<|im_start|>system\n核实冷机运维事件是否已经发生或完成。只答字母。A=记录确认完成；B=明确尚未完成或失败；C=证据不足。仅有计划或预测选C，不推断已执行。<|im_end|>\n<|im_start|>user\n核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 本次作业失败，仍须重做。 | [R327] 总表采集周期复核 — 现场验收确认已办结。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "task": "status",
+  "text": "核实事项：总表采集周期复核（仅核实周期 R328）\n记录：[R328] 总表采集周期复核 — 本次作业失败，仍须重做。 | [R327] 总表采集周期复核 — 现场验收确认已办结。"
+ }
+}

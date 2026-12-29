@@ -1,0 +1,6 @@
+perturbations,cases,joint,seq_reads,batch_reads,batch_waves
+0,64,64,112,112,64
+1,384,384,688,816,528
+2,704,704,1152,1552,1024
+3,384,384,528,816,528
+zero_K,16,16,16,32,16

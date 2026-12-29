@@ -1,5 +1,11 @@
 # PEC-ChillerAgent
 
+## PEC-ChillerAgent 研究数据与复算代码 · Work order study
+
+**[Data, instructions and code for the work order study](aes-replay/README.md)** · [Methods and file dictionary](aes-replay/METHODS.md)
+
+新版研究使用两套中英文构造工单检验目标选择、执行前置条件、物理取证和蒸馏效果。进入 [aes-replay](aes-replay/) 后，可用 Python 3.13 运行 `python -B -E -s -S -X utf8 verify.py`，从已保存的决策与取证记录复算结果。该过程不调用外部服务，无需模型权重。下方原应用仍基于单条工况解释，两个入口独立使用。
+
 **面向冷水机组运行分析的物理证据约束智能体**
 
 *Physical-evidence-constrained analysis for water-cooled chillers.*
@@ -90,6 +96,7 @@ PEC-ChillerAgent/
 │   └── ...                                # 类型化事实和历史兼容检查模块
 ├── deployment/focused1186.json            # 模型、tokenizer及适配器SHA-256
 ├── scripts/                               # 应用、GPU服务与SSH隧道启动
+├── aes-replay/                            # 中英文工单、策略回放、蒸馏对照、图表复算
 ├── research/                              # 与应用隔离的训练源码快照
 │   └── focused1186_sft/                   # 最终SFT代码与配置，不含训练样本
 ├── docs/                                  # 仅保留部署与训练准备说明
@@ -317,7 +324,7 @@ with httpx.Client(base_url='http://127.0.0.1:8001', timeout=70, trust_env=False)
 
 `1186`指最终一轮更新数，不是全部历史训练成本。保留谱系还包含之前阶段，最终推理加载一个继承训练的适配器，不叠加多个历史LoRA。最终训练源码和固定计划见 [research/focused1186_sft](research/focused1186_sft/PUBLICATION.md)。
 
-训练样本和参考答案不随代码发布。训练入口保留原有完整性检查，使用时需要在私有目录补齐对应材料，详见[训练源码与数据准备](docs/research_reproduction.md)。日常使用已训练模型无需重新训练。
+原 focused1186 的训练样本和参考答案不随应用代码发布。训练入口保留原有完整性检查，使用时需要在私有目录补齐对应材料，详见[训练源码与数据准备](docs/research_reproduction.md)。日常使用已训练模型无需重新训练。
 
 ## 验证与开发
 
@@ -347,6 +354,6 @@ CI只运行软件测试；研究目录不自动触发训练或外部API采集。
 
 ## 发布内容与许可
 
-本仓库发布应用代码、推理代码、最终SFT源码快照、软件回归检查和配套文档。图稿、独立示例数据、模型权重、真实测量原表、训练集、测试题库、参考答案、模型比较结果、API密钥、SQLite数据库及私人论文工作目录不包含在当前发布中。
+本仓库保留原应用、推理代码、最终 SFT 源码快照、软件回归检查和配套文档。aes-replay 另行提供构造题目、编码决策、派生量和分析代码。未提供模型权重、第三方原始测量表、训练集、API 密钥、会话数据库或私人工作目录。
 
 Buildings相关来源和许可保留在[BUILDINGS_LICENSE.txt](chiller_app/model/BUILDINGS_LICENSE.txt)。基础模型、第三方数据与其他依赖遵循各自许可；仓库目前未添加项目整体LICENSE，公开可读不自动代表对所有材料授予再分发许可。完整数据和权重的公开地址另行确定。
