@@ -1,0 +1,83 @@
+{
+  "reference": 26,
+  "checked": "2026-12-29",
+  "title": "臺北市工商業節能評估輔導技術服務說明",
+  "presenter": "王仁忠",
+  "date": "2013-04-12",
+  "locator": "Slide 43, 壓縮式冰水主機檢測資料, CH-1 and CH-2. Test dates 2008-06-10 to 2008-06-11.",
+  "original_url": "https://www.tgpf.org.tw/event/file/20130412/1.%E7%AF%80%E8%83%BD%E8%A9%95%E4%BC%B0%E8%BC%94%E5%B0%8E%E6%8A%80%E8%A1%93%E6%9C%8D%E5%8B%99%E5%85%A7%E5%AE%B9%E8%AA%AA%E6%98%8E.pdf#page=43",
+  "live_status": "Original TGPF host returned HTTP 404. Indexed text of slides 1 and 43 was available. The same observations appear in a second presentation listed below.",
+  "queries": [
+    "\"臺北市工商業節能評估輔導\" \"王仁忠\" \"技術服務說明\"",
+    "\"441.7\" \"455.13\" \"冰水\" CH-1"
+  ],
+  "event_record": {
+    "url": "https://www-ws.gov.taipei/001/Upload/301/relfile/40884/7567516/351514292871.pdf#page=4",
+    "name": "臺北市政府產業發展局施政報告",
+    "page": 4,
+    "status": "200, confirmed by reading the official PDF. Confirms the event date, venue and subject only. Does not contain the chiller measurements."
+  },
+  "alternate_publication": {
+    "title": "能源管理系統應用實務簡介",
+    "presenter": "林文祥",
+    "institution": "財團法人台灣綠色生產力基金會",
+    "event": "能源管理暨溫室氣體減量實務研討會",
+    "url": "https://www.slideshare.net/slideshow/04-7953701/7953701",
+    "posted": "2011-05-13",
+    "locator": "Slide 38 on the lower half of handout p. 19 of 47. The upper half, slide 37, lists equipment ratings and is excluded.",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "data_check": "14/14 values match. The recorded fields for CH-1 (TG1) and CH-2 (TG2) are chilled-water flow and inlet/outlet temperatures, condenser-water flow and inlet/outlet temperatures, and compressor power. The date range is 10–11 June 2008.",
+    "method": "Read the online slide transcript, find the inspection date and select CH-1 and CH-2. Compare each of the seven fields per unit with the archived transcript data before converting units. The online description identifies the two powers in the compressor subsection.",
+    "interpretation": "This is a second publication of the same inspection rows. It adds no site, operating state or independent observation. Whole-unit input power and clock alignment remain unverified.",
+    "limitations": "SlideShare is a public hosting platform without a guaranteed retention policy. The upload date is not an inspection or presentation date. No third-party slides are redistributed."
+  },
+  "calculation": {
+    "input_units": [
+      "m3/h",
+      "m3/h",
+      "K",
+      "K",
+      "kW"
+    ],
+    "variables": [
+      "evaporator_flow",
+      "condenser_flow",
+      "evaporator_delta_T",
+      "condenser_delta_T",
+      "compressor_power"
+    ],
+    "evaporator_delta_T": "inlet minus outlet",
+    "condenser_delta_T": "outlet minus inlet",
+    "TG1": [
+      "466.80",
+      "538.98",
+      "3.25",
+      "3.53",
+      "441.70"
+    ],
+    "TG2": [
+      "458.40",
+      "559.20",
+      "4.95",
+      "4.77",
+      "455.13"
+    ],
+    "constants": {
+      "rho_kg_m3": "995.586",
+      "cp_kJ_kg_K": "4.184",
+      "flow_m3_h_per_L_min": "0.06"
+    },
+    "formula": "rho * cp * flow * delta_T / 3600. Round each heat rate to 0.01 kW for Table 3 only.",
+    "outputs_Q_H_kW": {
+      "TG1": [
+        "1755.42",
+        "2201.48"
+      ],
+      "TG2": [
+        "2625.53",
+        "3086.41"
+      ]
+    }
+  }
+}

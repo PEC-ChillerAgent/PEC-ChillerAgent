@@ -1,0 +1,176 @@
+{
+  "all": {
+    "n": 10,
+    "Q_kW": {
+      "mean": 1083.574239,
+      "median": 1083.256965,
+      "min": 1049.71402,
+      "max": 1110.697406
+    },
+    "H_kW": {
+      "mean": 1408.789805,
+      "median": 1408.296884,
+      "min": 1383.872983,
+      "max": 1427.611067
+    },
+    "conditional_Q_over_P": {
+      "mean": 5.912746,
+      "median": 5.939213,
+      "min": 5.70807,
+      "max": 6.045841
+    },
+    "conditional_H_minus_Q_minus_P_kW": {
+      "mean": 141.945566,
+      "median": 136.654499,
+      "min": 96.942687,
+      "max": 193.997047
+    },
+    "conditional_residual_over_H_percent": {
+      "mean": 10.063984,
+      "median": 9.685836,
+      "min": 6.974313,
+      "max": 13.588928
+    },
+    "Q_absolute_pct_difference": {
+      "mean": 0.50088,
+      "median": 0.497183,
+      "min": 0.495551,
+      "max": 0.519681
+    },
+    "conditional_COP_absolute_pct_difference": {
+      "mean": 0.475875,
+      "median": 0.480534,
+      "min": 0.335737,
+      "max": 0.561818
+    },
+    "source_arithmetic_COP_absolute_pct_difference": {
+      "mean": 0.067677,
+      "median": 0.051244,
+      "min": 0.009524,
+      "max": 0.166811
+    },
+    "conditional_residual_min_stress_kW": {
+      "mean": 86.209001,
+      "median": 80.951259,
+      "min": 43.015005,
+      "max": 136.493949
+    },
+    "positive_conditional_residuals": 10
+  },
+  "before_flow_adjustment": {
+    "n": 5,
+    "Q_kW": {
+      "mean": 1068.742169,
+      "median": 1078.872742,
+      "min": 1049.71402,
+      "max": 1081.955236
+    },
+    "H_kW": {
+      "mean": 1411.648749,
+      "median": 1403.784225,
+      "min": 1397.535927,
+      "max": 1427.611067
+    },
+    "conditional_Q_over_P": {
+      "mean": 5.81217,
+      "median": 5.860254,
+      "min": 5.70807,
+      "max": 5.893002
+    },
+    "conditional_H_minus_Q_minus_P_kW": {
+      "mean": 159.02658,
+      "median": 161.655831,
+      "min": 131.980691,
+      "max": 193.997047
+    },
+    "conditional_residual_over_H_percent": {
+      "mean": 11.255195,
+      "median": 11.32352,
+      "min": 9.443814,
+      "max": 13.588928
+    },
+    "Q_absolute_pct_difference": {
+      "mean": 0.500425,
+      "median": 0.501711,
+      "min": 0.495551,
+      "max": 0.506308
+    },
+    "conditional_COP_absolute_pct_difference": {
+      "mean": 0.47728,
+      "median": 0.505027,
+      "min": 0.335737,
+      "max": 0.556277
+    },
+    "source_arithmetic_COP_absolute_pct_difference": {
+      "mean": 0.061823,
+      "median": 0.045901,
+      "min": 0.009524,
+      "max": 0.166811
+    },
+    "conditional_residual_min_stress_kW": {
+      "mean": 101.465165,
+      "median": 104.065951,
+      "min": 74.435938,
+      "max": 136.493949
+    },
+    "positive_conditional_residuals": 5
+  },
+  "after_flow_adjustment": {
+    "n": 5,
+    "Q_kW": {
+      "mean": 1098.40631,
+      "median": 1103.36607,
+      "min": 1084.558693,
+      "max": 1110.697406
+    },
+    "H_kW": {
+      "mean": 1405.930862,
+      "median": 1412.809544,
+      "min": 1383.872983,
+      "max": 1422.529118
+    },
+    "conditional_Q_over_P": {
+      "mean": 6.013322,
+      "median": 5.997043,
+      "min": 5.985423,
+      "max": 6.045841
+    },
+    "conditional_H_minus_Q_minus_P_kW": {
+      "mean": 124.864552,
+      "median": 128.031712,
+      "min": 96.942687,
+      "max": 147.05085
+    },
+    "conditional_residual_over_H_percent": {
+      "mean": 8.872773,
+      "median": 9.000288,
+      "min": 6.974313,
+      "max": 10.408399
+    },
+    "Q_absolute_pct_difference": {
+      "mean": 0.501334,
+      "median": 0.497014,
+      "min": 0.49579,
+      "max": 0.519681
+    },
+    "conditional_COP_absolute_pct_difference": {
+      "mean": 0.474469,
+      "median": 0.445348,
+      "min": 0.408931,
+      "max": 0.561818
+    },
+    "source_arithmetic_COP_absolute_pct_difference": {
+      "mean": 0.07353,
+      "median": 0.066357,
+      "min": 0.049958,
+      "max": 0.111328
+    },
+    "conditional_residual_min_stress_kW": {
+      "mean": 70.952837,
+      "median": 73.961707,
+      "min": 43.015005,
+      "max": 93.199536
+    },
+    "positive_conditional_residuals": 5
+  }
+}

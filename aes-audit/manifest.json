@@ -1,0 +1,23 @@
+{
+  ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+  "CITATION.cff": "65ffeb79590ae7ad8c831f16869904b86a0399b06ade7a8bae9c021881afabc2",
+  "controller.py": "d988f9a7ece6c6285450a4898e35abb5297324b56019ab463159cb1b815c6af7",
+  "expected/crossed.csv": "3b55bc3ed3a6103b26df2c074e840ad62888d3b56698ed6cd07a597dfce200e9",
+  "expected/routes.csv": "3f7fe928121abd342222924d93edb240e59caf5ed86c2784f31e634424bcb712",
+  "hospital/extract_abri.py": "86684138509db5723d0cf841dec1c570acae8271860ad4a41ff58037f74b7ea9",
+  "hospital/hospital_check.py": "b286b9dc24f4030770a72ade9929fcdf13d8770c7513a5ae632b512d0e68b27c",
+  "hospital/hospital_summary.json": "ee4f883f3c0cfb07575a17160324c48736c1b8b9a1d63879c58892ec7dc44ef1",
+  "hospital/README.md": "3e2bce484b2e955bc336ccff6ab66fb4429eb63b816180ba78d60cacc5b92f18",
+  "README.md": "e3f937474b9082ceb56b853d96d469d2d4fbd6b70db4c55bc1ec01fca9992daa",
+  "ref26/README.md": "fd8d47c6ad87366482c35e61da3a4f53cb745a25452d2c8bfac6132c8c39e70b",
+  "ref26/Source_26.json": "5e3e340e9032a7348274fe917c8a426ec6489eed37838e233077c6bf8953f104",
+  "ref26/verify_ref26.py": "d22f55e9a16b5a3afd58ce7c6f5bb787e976a531a6d48e46cddfe6eb7877d305",
+  "site_replay.py": "d21ee510ec1e6361f6d1d21bd04d52a7da3deb548da2ae80f50f6e8c24db3db6",
+  "stress/README.md": "0e313b7c0b782efefde14a331b5fd40518948de2468d0ba1cc3b5b856d120327",
+  "stress/results/archive_third.csv": "2c3aa2f34172773bb372affa5716237dc1655a46f331c1859e044d080d04f55e",
+  "stress/results/source_contrasts.csv": "81957a4d9ffbde42160f5b78d1fd6d69c7c6b127bb0b65a0b282dbdbb68da569",
+  "stress/results/source_counts.csv": "4738d074fbced865da6692c1c12dc5a22c1b616b4402f7eb36975ce655f2e5f9",
+  "stress/results/source_map.csv": "4c6ac87d2678f000e5138e3c5f39038620d4505d22729abe9ea9961e5e4a3880",
+  "stress/source_check.py": "89e3340033d7fc719e3efa5556e4b49a4f677382e55af52cddb0bc08cd449918",
+  "verify_audit.py": "8c965fa76406744c23ddd9c23c4d0699f6d0e2b9ce2e6277f7cc7568b8167d24"
+}
