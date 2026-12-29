@@ -1,0 +1,7 @@
+lang,first,second,cc,kc,ck,kk,selector,gate
+zh,CE,KD,162,168,169,176,6.5,7.5
+zh,hardCE,hardKD,152,157,177,182,5.0,25.0
+zh,hardCE,hardOK,152,151,175,173,-1.5,22.5
+en,CE,KD,157,168,157,168,11.0,0.0
+en,hardCE,hardKD,156,168,156,168,12.0,0.0
+en,hardCE,hardOK,156,160,156,160,4.0,0.0

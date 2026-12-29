@@ -1,0 +1,9 @@
+lang,comparator,total_difference,pp,seed_win,seed_tie,seed_loss,blocks_win,blocks_tie,blocks_loss,p,holm
+zh,hardCE,21,8.75,5,0,0,5,5,2,0.0625,0.25
+zh,hardKD,-9,-3.75,2,0,3,3,3,6,0.1953125,0.375
+zh,hardRotate,-10,-4.166667,1,0,4,1,5,6,0.078125,0.25
+zh,hardPool,-6,-2.5,0,2,3,1,6,5,0.1875,0.375
+en,hardCE,4,1.666667,3,1,1,3,7,2,0.5,1
+en,hardKD,-8,-3.333333,1,0,4,2,6,4,0.25,1
+en,hardRotate,2,0.833333,3,1,1,2,9,1,0.75,1
+en,hardPool,3,1.25,3,0,2,2,9,1,0.75,1

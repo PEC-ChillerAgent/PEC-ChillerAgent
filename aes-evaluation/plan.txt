@@ -1,0 +1,10 @@
+Exploratory external test. Locally fixed before looking at the new test scores. Not registered.
+Reuse the 192 pairs of bilingual training observations, the frozen Qwen3-8B and focused1186, the Qwen3-14B teacher and v25 hard-case weights.
+Fit rank 16 with the original five seeds and 240 updates per seed. Replicate hardCE and hardKD and test one alternative (hardOK).
+When the 14B model's top valid letter agrees with the training label, train at T=2, lambda=.35, otherwise lambda=0.
+Compare within-correct stratum one-step rotation in training order, and within-correct stratum mean, separately by source/task/language/label. Singletons unchanged.
+No evaluation labels enter these gates. Report all conditions, even on deterioration. No search over weights. Reuse standard CE, KD, prior and logistic/rule baselines.
+New bilingual wording test, 12 template blocks with four targets per block, both languages and both orders.
+Unit is a family indexed by block and target. Require correct target with completed prerequisite on A, B and reversed B, and no release on plan, no or full withdrawal. Chinese first, English parallel.
+Compare hardOK vs hardCE, hardKD, hardRotate, hardPool with exact sign flips of 12 block sums (two-sided, include ties, Holm correction within language).
+Report wins and losses per seed, any cross-seed instability, always correct and always wrong. Distinguish sensor evidence and constructed requests.

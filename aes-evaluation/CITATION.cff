@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the version and the Git commit used for your analysis."
+type: dataset
+title: "Five-site checks and matched distillation tests"
+version: "1.4"
+authors:
+  - family-names: Liu
+    given-names: Zexu
+  - family-names: Wang
+    given-names: Jia
+  - family-names: Yang
+    given-names: Yalong
+  - family-names: Zhang
+    given-names: Chi
+repository-code: "https://github.com/PEC-ChillerAgent/PEC-ChillerAgent"
+url: "https://github.com/PEC-ChillerAgent/PEC-ChillerAgent/tree/aes-replay-v1.4/aes-evaluation"

@@ -1,0 +1,107 @@
+{
+  "dual_water": {
+    "n": 19,
+    "Q_n": 19,
+    "Q_MAPD_pct": 0.503632,
+    "H_n": 19,
+    "H_MAPD_pct": 0.509349,
+    "conditional_COP_n": 19,
+    "conditional_COP_MAPD_pct": 0.664048
+  },
+  "all": {
+    "n": 24,
+    "Q_n": 19,
+    "Q_MAPD_pct": 0.503632,
+    "H_n": 24,
+    "H_MAPD_pct": 0.484924,
+    "conditional_COP_n": 19,
+    "conditional_COP_MAPD_pct": 0.664048
+  },
+  "Chaojing": {
+    "n": 6,
+    "Q_n": 6,
+    "Q_MAPD_pct": 0.477365,
+    "H_n": 6,
+    "H_MAPD_pct": 0.501892,
+    "conditional_COP_n": 6,
+    "conditional_COP_MAPD_pct": 0.759729
+  },
+  "Hsinchu": {
+    "n": 4,
+    "Q_n": 4,
+    "Q_MAPD_pct": 0.503065,
+    "H_n": 4,
+    "H_MAPD_pct": 0.494681,
+    "conditional_COP_n": 4,
+    "conditional_COP_MAPD_pct": 0.428921
+  },
+  "Prehistory": {
+    "n": 5,
+    "Q_n": 0,
+    "Q_MAPD_pct": null,
+    "H_n": 5,
+    "H_MAPD_pct": 0.392113,
+    "conditional_COP_n": 0,
+    "conditional_COP_MAPD_pct": null,
+    "reported_H_minus_Q_minus_P_kW": [
+      15.4,
+      -50.8,
+      29.7,
+      0.0,
+      0.0
+    ]
+  },
+  "Central": {
+    "n": 5,
+    "Q_n": 5,
+    "Q_MAPD_pct": 0.525052,
+    "H_n": 5,
+    "H_MAPD_pct": 0.524315,
+    "conditional_COP_n": 5,
+    "conditional_COP_MAPD_pct": 0.824386
+  },
+  "Chiayi": {
+    "n": 4,
+    "Q_n": 4,
+    "Q_MAPD_pct": 0.516827,
+    "H_n": 4,
+    "H_MAPD_pct": 0.516493,
+    "conditional_COP_n": 4,
+    "conditional_COP_MAPD_pct": 0.55523
+  },
+  "sequential": {
+    "number": 43,
+    "deferred": 53,
+    "reads": 168,
+    "power_dependent_values": 0
+  },
+  "fixed": {
+    "number": 43,
+    "rejected": 48,
+    "deferred": 5,
+    "reads": 168,
+    "power_dependent_values": 0
+  },
+  "assume_unit": {
+    "number": 81,
+    "deferred": 15,
+    "reads": 168,
+    "power_dependent_values": 38
+  },
+  "density_sensitivity": {
+    "Q": {
+      "n": 19,
+      "frozen_below_reference": 19,
+      "frozen_min_kW": 48.505535,
+      "frozen_max_kW": 1414.864539,
+      "MAPD_pct_at_1000_kg_per_m3": 0.066958
+    },
+    "H": {
+      "n": 24,
+      "frozen_below_reference": 24,
+      "frozen_min_kW": 64.336639,
+      "frozen_max_kW": 1646.509764,
+      "MAPD_pct_at_1000_kg_per_m3": 0.064345
+    }
+  }
+}
