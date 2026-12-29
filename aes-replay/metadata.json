@@ -5,7 +5,7 @@
   "Yalong Yang",
   "Chi Zhang"
  ],
- "description": "Coded decisions on two panels of 32 authored work order families with shared operating states, a separate diagnostic of period selection, and scripts to reproduce the statistical comparisons and illustrations. Includes training budgets, derived physical summaries and timing records. Excludes third-party source reports, original instrument records, training examples and model parameters.",
+ "description": "Coded decisions on two panels of 32 authored work order families with shared operating states, a separate diagnostic of period selection, and scripts to reproduce the statistical comparisons and illustrations. Includes training budgets, derived physical summaries and timing records. Excludes third-party source reports, original instrument records, training examples and model parameters. Version 1.1 includes order sensitivity scores, paired analyses, supplementary validation and scripts for the revised figures.",
  "keywords": [
   "chiller",
   "engineering software",
@@ -18,7 +18,7 @@
   "Chinese",
   "English"
  ],
- "related_manuscript": "Tracing work order errors and testing knowledge distillation in PEC-ChillerAgent",
+ "related_manuscript": "Tracing errors in chiller work orders through decision replay with PEC-ChillerAgent",
  "related_sources": [
   {
    "Number": "25",
@@ -41,5 +41,6 @@
  "status": "Public research companion",
  "subdirectory": "aes-replay",
  "title": "Decision records and replay code for PEC-ChillerAgent",
- "version": "1.0"
+ "version": "1.1",
+ "worked_example": "EEWH-GF, 2015 ed., Appendix 4, pp. 48, 53–55. See addendum/ENGINEERING.md."
 }

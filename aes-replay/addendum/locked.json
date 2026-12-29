@@ -1,0 +1,13 @@
+{
+ "inputs": {
+  "dedup.json": "5cb2d8fc49ce4d2841ba1fa180265c602170e388753d356778dd04713cafff3a",
+  "freeze.py": "2bb22d331b632db3a568d03bed047882b2ac284f395cd0e0842a0d39e49419ab",
+  "paired_inputs.json": "c76c8cde328151cb94aff52931f793c1f6e9b32d46d9ff35dc4728d4c0da5306",
+  "paired_tokens.json": "b4e268c533ada4af9c4679409442e63379d1344670254d6b30725ce533265f0d",
+  "predict.py": "f3011ad23e6ae791618a96a3107591e3e6ed38428e347398b790bfea82c57290"
+ },
+ "plan": "Exploratory order intervention after seeing earlier results. Use all 32 transfer families and both input languages. Reverse the two role-bound clauses of B only. Score original and reversed B with all 90 frozen adapters plus prior and teacher. Refit character and feature LR from the same development data, rerun original rules, use stored A, gate and cancellation decisions. Primary descriptive comparison for this add-on is Chinese hardKD vs hardCE on joint A, B-original and B-reversed success. Report B accuracy, changes across position, each dual rate and all-five validity in both versions. Also show standard, teacher, original, rule and LR controls. Average within family over five matched seeds. No new confirmatory test, independent units or model selection. No claim of operator-adjudicated equivalence.",
+ "upstream": "d3b2823b1f35f53334a300602a24c944d93d897f36b70f3234a858f72e8e328d",
+ "weights": "d3f2f4aa5bec0bc6ef747eb69c58e7396b54d8ffad1201ddfc3f87305fb229c4",
+ "when": "2026-12-29T11:08:00+08:00"
+}

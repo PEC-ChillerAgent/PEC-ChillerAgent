@@ -1,0 +1,10 @@
+{
+ "classes": {
+  "explanation": 748,
+  "selection": 67
+ },
+ "epoch_manifest_sha256": "83415ea9ac24468d1ea4a33462873f45738b926d9fceb48878367acd9602231d",
+ "source_adapter_sha256": "136eeeb15c1751b8a32628fc525ba680e783e3bf1cbbc546e54a64ab00eca8ab",
+ "training_jsonl_sha256": "90e5937894f965e137e69250b530d84f0b76b99916e157cde516de874d003061",
+ "updates": 1186
+}

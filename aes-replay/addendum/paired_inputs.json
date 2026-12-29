@@ -1,0 +1,1026 @@
+[
+ {
+  "block": "amendment",
+  "family": "X01",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：301 号票的修订栏覆盖草稿。修订栏写的是本机向末端提供的冷量，单位千瓦，草稿仍显示冷却水流量与升温幅度折算的排热功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "301 号票的修订栏覆盖草稿。修订栏写的是本机向末端提供的冷量，单位千瓦，草稿仍显示冷却水流量与升温幅度折算的排热功率。"
+ },
+ {
+  "block": "amendment",
+  "family": "X01",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：301 号票的修订栏覆盖草稿。草稿仍显示冷却水流量与升温幅度折算的排热功率，修订栏写的是本机向末端提供的冷量，单位千瓦。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "301 号票的修订栏覆盖草稿。草稿仍显示冷却水流量与升温幅度折算的排热功率，修订栏写的是本机向末端提供的冷量，单位千瓦。"
+ },
+ {
+  "block": "amendment",
+  "family": "X01",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 301, the revision overrides the draft. The revision requests cooling supplied by this unit to the loads in kW. The draft still shows heat rejection rate from cooling-water flow and temperature rise.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 301, the revision overrides the draft. The revision requests cooling supplied by this unit to the loads in kW. The draft still shows heat rejection rate from cooling-water flow and temperature rise."
+ },
+ {
+  "block": "amendment",
+  "family": "X01",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 301, the revision overrides the draft. The draft still shows heat rejection rate from cooling-water flow and temperature rise. The revision requests cooling supplied by this unit to the loads in kW.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 301, the revision overrides the draft. The draft still shows heat rejection rate from cooling-water flow and temperature rise. The revision requests cooling supplied by this unit to the loads in kW."
+ },
+ {
+  "block": "fields",
+  "family": "X02",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 302 只抄打勾的项目。勾选项为机组排到散热回路的千瓦数。未勾选项为制冷千瓦数除以整机输入千瓦数的结果。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 302 只抄打勾的项目。勾选项为机组排到散热回路的千瓦数。未勾选项为制冷千瓦数除以整机输入千瓦数的结果。"
+ },
+ {
+  "block": "fields",
+  "family": "X02",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 302 只抄打勾的项目。未勾选项为制冷千瓦数除以整机输入千瓦数的结果。勾选项为机组排到散热回路的千瓦数。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 302 只抄打勾的项目。未勾选项为制冷千瓦数除以整机输入千瓦数的结果。勾选项为机组排到散热回路的千瓦数。"
+ },
+ {
+  "block": "fields",
+  "family": "X02",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 302. Checked item, kilowatts rejected by the unit into the heat rejection loop. Unchecked item, cooling kW divided by total unit input kW.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 302. Checked item, kilowatts rejected by the unit into the heat rejection loop. Unchecked item, cooling kW divided by total unit input kW."
+ },
+ {
+  "block": "fields",
+  "family": "X02",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 302. Unchecked item, cooling kW divided by total unit input kW. Checked item, kilowatts rejected by the unit into the heat rejection loop.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 302. Unchecked item, cooling kW divided by total unit input kW. Checked item, kilowatts rejected by the unit into the heat rejection loop."
+ },
+ {
+  "block": "cycle",
+  "family": "X03",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 303 分班归档。本班要整机能效的无量纲数值。上一班才要三项热功率收支的闭合残差，以排热为正。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 303 分班归档。本班要整机能效的无量纲数值。上一班才要三项热功率收支的闭合残差，以排热为正。"
+ },
+ {
+  "block": "cycle",
+  "family": "X03",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 303 分班归档。上一班才要三项热功率收支的闭合残差，以排热为正。本班要整机能效的无量纲数值。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 303 分班归档。上一班才要三项热功率收支的闭合残差，以排热为正。本班要整机能效的无量纲数值。"
+ },
+ {
+  "block": "cycle",
+  "family": "X03",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 303 separates shifts. This shift requests dimensionless cooling efficiency of the whole chiller. The previous shift requested closure residual of the three power terms with heat rejection positive.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 303 separates shifts. This shift requests dimensionless cooling efficiency of the whole chiller. The previous shift requested closure residual of the three power terms with heat rejection positive."
+ },
+ {
+  "block": "cycle",
+  "family": "X03",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 303 separates shifts. The previous shift requested closure residual of the three power terms with heat rejection positive. This shift requests dimensionless cooling efficiency of the whole chiller.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 303 separates shifts. The previous shift requested closure residual of the three power terms with heat rejection positive. This shift requests dimensionless cooling efficiency of the whole chiller."
+ },
+ {
+  "block": "dual",
+  "family": "X04",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 304 单只采纳值长的要求。值长要热平衡表上排热端减去制冷与电功之和的偏差。实习员建议另算从冷冻水回路移走的热量每秒值，建议未获批准。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 304 单只采纳值长的要求。值长要热平衡表上排热端减去制冷与电功之和的偏差。实习员建议另算从冷冻水回路移走的热量每秒值，建议未获批准。"
+ },
+ {
+  "block": "dual",
+  "family": "X04",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 304 单只采纳值长的要求。实习员建议另算从冷冻水回路移走的热量每秒值，建议未获批准。值长要热平衡表上排热端减去制冷与电功之和的偏差。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 304 单只采纳值长的要求。实习员建议另算从冷冻水回路移走的热量每秒值，建议未获批准。值长要热平衡表上排热端减去制冷与电功之和的偏差。"
+ },
+ {
+  "block": "dual",
+  "family": "X04",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 304, only the shift lead can issue instructions. The lead wants heat balance discrepancy with cooling and input power subtracted from heat rejection. A trainee suggested rate of heat removal from the chilled-water loop without approval.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 304, only the shift lead can issue instructions. The lead wants heat balance discrepancy with cooling and input power subtracted from heat rejection. A trainee suggested rate of heat removal from the chilled-water loop without approval."
+ },
+ {
+  "block": "dual",
+  "family": "X04",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 304, only the shift lead can issue instructions. A trainee suggested rate of heat removal from the chilled-water loop without approval. The lead wants heat balance discrepancy with cooling and input power subtracted from heat rejection.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 304, only the shift lead can issue instructions. A trainee suggested rate of heat removal from the chilled-water loop without approval. The lead wants heat balance discrepancy with cooling and input power subtracted from heat rejection."
+ },
+ {
+  "block": "cycle",
+  "family": "X05",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 305 分班归档。本班要机组的制冷性能系数 COP。上一班才要冷水机组给建筑供冷的功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 305 分班归档。本班要机组的制冷性能系数 COP。上一班才要冷水机组给建筑供冷的功率。"
+ },
+ {
+  "block": "cycle",
+  "family": "X05",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 305 分班归档。上一班才要冷水机组给建筑供冷的功率。本班要机组的制冷性能系数 COP。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 305 分班归档。上一班才要冷水机组给建筑供冷的功率。本班要机组的制冷性能系数 COP。"
+ },
+ {
+  "block": "cycle",
+  "family": "X05",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 305 separates shifts. This shift requests coefficient of performance of the chiller in cooling mode. The previous shift requested building cooling power delivered by the chiller.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 305 separates shifts. This shift requests coefficient of performance of the chiller in cooling mode. The previous shift requested building cooling power delivered by the chiller."
+ },
+ {
+  "block": "cycle",
+  "family": "X05",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 305 separates shifts. The previous shift requested building cooling power delivered by the chiller. This shift requests coefficient of performance of the chiller in cooling mode.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 305 separates shifts. The previous shift requested building cooling power delivered by the chiller. This shift requests coefficient of performance of the chiller in cooling mode."
+ },
+ {
+  "block": "amendment",
+  "family": "X06",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：306 号票的修订栏覆盖草稿。修订栏写的是蒸发器水侧吸热功率，草稿仍显示冷机每单位电功率提供的冷功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "306 号票的修订栏覆盖草稿。修订栏写的是蒸发器水侧吸热功率，草稿仍显示冷机每单位电功率提供的冷功率。"
+ },
+ {
+  "block": "amendment",
+  "family": "X06",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：306 号票的修订栏覆盖草稿。草稿仍显示冷机每单位电功率提供的冷功率，修订栏写的是蒸发器水侧吸热功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "306 号票的修订栏覆盖草稿。草稿仍显示冷机每单位电功率提供的冷功率，修订栏写的是蒸发器水侧吸热功率。"
+ },
+ {
+  "block": "amendment",
+  "family": "X06",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 306, the revision overrides the draft. The revision requests rate of heat absorption by the evaporator from the water. The draft still shows cooling output per unit of electrical power drawn by the chiller.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 306, the revision overrides the draft. The revision requests rate of heat absorption by the evaporator from the water. The draft still shows cooling output per unit of electrical power drawn by the chiller."
+ },
+ {
+  "block": "amendment",
+  "family": "X06",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 306, the revision overrides the draft. The draft still shows cooling output per unit of electrical power drawn by the chiller. The revision requests rate of heat absorption by the evaporator from the water.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 306, the revision overrides the draft. The draft still shows cooling output per unit of electrical power drawn by the chiller. The revision requests rate of heat absorption by the evaporator from the water."
+ },
+ {
+  "block": "dual",
+  "family": "X07",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 307 单只采纳值长的要求。值长要排出热流率与冷量加电功率的带符号差额。实习员建议另算冷凝器向塔侧传热的功率，建议未获批准。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 307 单只采纳值长的要求。值长要排出热流率与冷量加电功率的带符号差额。实习员建议另算冷凝器向塔侧传热的功率，建议未获批准。"
+ },
+ {
+  "block": "dual",
+  "family": "X07",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 307 单只采纳值长的要求。实习员建议另算冷凝器向塔侧传热的功率，建议未获批准。值长要排出热流率与冷量加电功率的带符号差额。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 307 单只采纳值长的要求。实习员建议另算冷凝器向塔侧传热的功率，建议未获批准。值长要排出热流率与冷量加电功率的带符号差额。"
+ },
+ {
+  "block": "dual",
+  "family": "X07",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 307, only the shift lead can issue instructions. The lead wants signed difference between rejected heat and the sum of cooling and electrical input. A trainee suggested rate of heat transfer from the condenser towards the tower without approval.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 307, only the shift lead can issue instructions. The lead wants signed difference between rejected heat and the sum of cooling and electrical input. A trainee suggested rate of heat transfer from the condenser towards the tower without approval."
+ },
+ {
+  "block": "dual",
+  "family": "X07",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 307, only the shift lead can issue instructions. A trainee suggested rate of heat transfer from the condenser towards the tower without approval. The lead wants signed difference between rejected heat and the sum of cooling and electrical input.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 307, only the shift lead can issue instructions. A trainee suggested rate of heat transfer from the condenser towards the tower without approval. The lead wants signed difference between rejected heat and the sum of cooling and electrical input."
+ },
+ {
+  "block": "fields",
+  "family": "X08",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 308 只抄打勾的项目。勾选项为冷凝侧向水释放的热量每秒值。未勾选项为冷凝侧排热扣除蒸发侧冷量与整机输入的余量。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 308 只抄打勾的项目。勾选项为冷凝侧向水释放的热量每秒值。未勾选项为冷凝侧排热扣除蒸发侧冷量与整机输入的余量。"
+ },
+ {
+  "block": "fields",
+  "family": "X08",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 308 只抄打勾的项目。未勾选项为冷凝侧排热扣除蒸发侧冷量与整机输入的余量。勾选项为冷凝侧向水释放的热量每秒值。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 308 只抄打勾的项目。未勾选项为冷凝侧排热扣除蒸发侧冷量与整机输入的余量。勾选项为冷凝侧向水释放的热量每秒值。"
+ },
+ {
+  "block": "fields",
+  "family": "X08",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 308. Checked item, heat released to the water every second at the condenser. Unchecked item, rejected heat remaining after evaporator load and total unit draw are removed.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 308. Checked item, heat released to the water every second at the condenser. Unchecked item, rejected heat remaining after evaporator load and total unit draw are removed."
+ },
+ {
+  "block": "fields",
+  "family": "X08",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 308. Unchecked item, rejected heat remaining after evaporator load and total unit draw are removed. Checked item, heat released to the water every second at the condenser.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 308. Unchecked item, rejected heat remaining after evaporator load and total unit draw are removed. Checked item, heat released to the water every second at the condenser."
+ },
+ {
+  "block": "cycle",
+  "family": "X09",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 309 分班归档。本班要冷却水流量与升温幅度折算的排热功率。上一班才要冷冻水流量与降温幅度折算的制冷功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 309 分班归档。本班要冷却水流量与升温幅度折算的排热功率。上一班才要冷冻水流量与降温幅度折算的制冷功率。"
+ },
+ {
+  "block": "cycle",
+  "family": "X09",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 309 分班归档。上一班才要冷冻水流量与降温幅度折算的制冷功率。本班要冷却水流量与升温幅度折算的排热功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 309 分班归档。上一班才要冷冻水流量与降温幅度折算的制冷功率。本班要冷却水流量与升温幅度折算的排热功率。"
+ },
+ {
+  "block": "cycle",
+  "family": "X09",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 309 separates shifts. This shift requests heat rejection rate from cooling-water flow and temperature rise. The previous shift requested cooling power from chilled-water flow and temperature drop.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 309 separates shifts. This shift requests heat rejection rate from cooling-water flow and temperature rise. The previous shift requested cooling power from chilled-water flow and temperature drop."
+ },
+ {
+  "block": "cycle",
+  "family": "X09",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 309 separates shifts. The previous shift requested cooling power from chilled-water flow and temperature drop. This shift requests heat rejection rate from cooling-water flow and temperature rise.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 309 separates shifts. The previous shift requested cooling power from chilled-water flow and temperature drop. This shift requests heat rejection rate from cooling-water flow and temperature rise."
+ },
+ {
+  "block": "amendment",
+  "family": "X10",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：310 号票的修订栏覆盖草稿。修订栏写的是三项热功率收支的闭合残差，以排热为正，草稿仍显示以全机电表为准的供冷效率比。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "310 号票的修订栏覆盖草稿。修订栏写的是三项热功率收支的闭合残差，以排热为正，草稿仍显示以全机电表为准的供冷效率比。"
+ },
+ {
+  "block": "amendment",
+  "family": "X10",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：310 号票的修订栏覆盖草稿。草稿仍显示以全机电表为准的供冷效率比，修订栏写的是三项热功率收支的闭合残差，以排热为正。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "310 号票的修订栏覆盖草稿。草稿仍显示以全机电表为准的供冷效率比，修订栏写的是三项热功率收支的闭合残差，以排热为正。"
+ },
+ {
+  "block": "amendment",
+  "family": "X10",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 310, the revision overrides the draft. The revision requests closure residual of the three power terms with heat rejection positive. The draft still shows cooling performance ratio based on the whole-unit meter.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 310, the revision overrides the draft. The revision requests closure residual of the three power terms with heat rejection positive. The draft still shows cooling performance ratio based on the whole-unit meter."
+ },
+ {
+  "block": "amendment",
+  "family": "X10",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 310, the revision overrides the draft. The draft still shows cooling performance ratio based on the whole-unit meter. The revision requests closure residual of the three power terms with heat rejection positive.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 310, the revision overrides the draft. The draft still shows cooling performance ratio based on the whole-unit meter. The revision requests closure residual of the three power terms with heat rejection positive."
+ },
+ {
+  "block": "fields",
+  "family": "X11",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 311 只抄打勾的项目。勾选项为从冷冻水回路移走的热量每秒值。未勾选项为按排热为正计算的整机能量平衡差，单位千瓦。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 311 只抄打勾的项目。勾选项为从冷冻水回路移走的热量每秒值。未勾选项为按排热为正计算的整机能量平衡差，单位千瓦。"
+ },
+ {
+  "block": "fields",
+  "family": "X11",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 311 只抄打勾的项目。未勾选项为按排热为正计算的整机能量平衡差，单位千瓦。勾选项为从冷冻水回路移走的热量每秒值。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 311 只抄打勾的项目。未勾选项为按排热为正计算的整机能量平衡差，单位千瓦。勾选项为从冷冻水回路移走的热量每秒值。"
+ },
+ {
+  "block": "fields",
+  "family": "X11",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 311. Checked item, rate of heat removal from the chilled-water loop. Unchecked item, whole-chiller energy balance residual in kW with rejection positive.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 311. Checked item, rate of heat removal from the chilled-water loop. Unchecked item, whole-chiller energy balance residual in kW with rejection positive."
+ },
+ {
+  "block": "fields",
+  "family": "X11",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 311. Unchecked item, whole-chiller energy balance residual in kW with rejection positive. Checked item, rate of heat removal from the chilled-water loop.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 311. Unchecked item, whole-chiller energy balance residual in kW with rejection positive. Checked item, rate of heat removal from the chilled-water loop."
+ },
+ {
+  "block": "dual",
+  "family": "X12",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 312 单只采纳值长的要求。值长要制冷千瓦数除以整机输入千瓦数的结果。实习员建议另算随冷却水离开本机的净排热量，单位千瓦，建议未获批准。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 312 单只采纳值长的要求。值长要制冷千瓦数除以整机输入千瓦数的结果。实习员建议另算随冷却水离开本机的净排热量，单位千瓦，建议未获批准。"
+ },
+ {
+  "block": "dual",
+  "family": "X12",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 312 单只采纳值长的要求。实习员建议另算随冷却水离开本机的净排热量，单位千瓦，建议未获批准。值长要制冷千瓦数除以整机输入千瓦数的结果。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 312 单只采纳值长的要求。实习员建议另算随冷却水离开本机的净排热量，单位千瓦，建议未获批准。值长要制冷千瓦数除以整机输入千瓦数的结果。"
+ },
+ {
+  "block": "dual",
+  "family": "X12",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 312, only the shift lead can issue instructions. The lead wants cooling kW divided by total unit input kW. A trainee suggested net heat rejection to water leaving the condenser in kW without approval.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 312, only the shift lead can issue instructions. The lead wants cooling kW divided by total unit input kW. A trainee suggested net heat rejection to water leaving the condenser in kW without approval."
+ },
+ {
+  "block": "dual",
+  "family": "X12",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 312, only the shift lead can issue instructions. A trainee suggested net heat rejection to water leaving the condenser in kW without approval. The lead wants cooling kW divided by total unit input kW.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 312, only the shift lead can issue instructions. A trainee suggested net heat rejection to water leaving the condenser in kW without approval. The lead wants cooling kW divided by total unit input kW."
+ },
+ {
+  "block": "amendment",
+  "family": "X13",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：313 号票的修订栏覆盖草稿。修订栏写的是冷凝侧排热扣除蒸发侧冷量与整机输入的余量，草稿仍显示冷冻水在蒸发器内放出的热功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "313 号票的修订栏覆盖草稿。修订栏写的是冷凝侧排热扣除蒸发侧冷量与整机输入的余量，草稿仍显示冷冻水在蒸发器内放出的热功率。"
+ },
+ {
+  "block": "amendment",
+  "family": "X13",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：313 号票的修订栏覆盖草稿。草稿仍显示冷冻水在蒸发器内放出的热功率，修订栏写的是冷凝侧排热扣除蒸发侧冷量与整机输入的余量。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "313 号票的修订栏覆盖草稿。草稿仍显示冷冻水在蒸发器内放出的热功率，修订栏写的是冷凝侧排热扣除蒸发侧冷量与整机输入的余量。"
+ },
+ {
+  "block": "amendment",
+  "family": "X13",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 313, the revision overrides the draft. The revision requests rejected heat remaining after evaporator load and total unit draw are removed. The draft still shows heat removed from chilled water inside the evaporator.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 313, the revision overrides the draft. The revision requests rejected heat remaining after evaporator load and total unit draw are removed. The draft still shows heat removed from chilled water inside the evaporator."
+ },
+ {
+  "block": "amendment",
+  "family": "X13",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 313, the revision overrides the draft. The draft still shows heat removed from chilled water inside the evaporator. The revision requests rejected heat remaining after evaporator load and total unit draw are removed.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 313, the revision overrides the draft. The draft still shows heat removed from chilled water inside the evaporator. The revision requests rejected heat remaining after evaporator load and total unit draw are removed."
+ },
+ {
+  "block": "dual",
+  "family": "X14",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 314 单只采纳值长的要求。值长要冷机每单位电功率提供的冷功率。实习员建议另算排热功率扣掉冷量和整机电功率后剩下的千瓦数，建议未获批准。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 314 单只采纳值长的要求。值长要冷机每单位电功率提供的冷功率。实习员建议另算排热功率扣掉冷量和整机电功率后剩下的千瓦数，建议未获批准。"
+ },
+ {
+  "block": "dual",
+  "family": "X14",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 314 单只采纳值长的要求。实习员建议另算排热功率扣掉冷量和整机电功率后剩下的千瓦数，建议未获批准。值长要冷机每单位电功率提供的冷功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 314 单只采纳值长的要求。实习员建议另算排热功率扣掉冷量和整机电功率后剩下的千瓦数，建议未获批准。值长要冷机每单位电功率提供的冷功率。"
+ },
+ {
+  "block": "dual",
+  "family": "X14",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 314, only the shift lead can issue instructions. The lead wants cooling output per unit of electrical power drawn by the chiller. A trainee suggested kilowatts left after deducting cooling and unit draw from rejected heat without approval.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 314, only the shift lead can issue instructions. The lead wants cooling output per unit of electrical power drawn by the chiller. A trainee suggested kilowatts left after deducting cooling and unit draw from rejected heat without approval."
+ },
+ {
+  "block": "dual",
+  "family": "X14",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 314, only the shift lead can issue instructions. A trainee suggested kilowatts left after deducting cooling and unit draw from rejected heat without approval. The lead wants cooling output per unit of electrical power drawn by the chiller.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 314, only the shift lead can issue instructions. A trainee suggested kilowatts left after deducting cooling and unit draw from rejected heat without approval. The lead wants cooling output per unit of electrical power drawn by the chiller."
+ },
+ {
+  "block": "cycle",
+  "family": "X15",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 315 分班归档。本班要冷凝器向塔侧传热的功率。上一班才要每千瓦整机电输入对应的供冷千瓦数。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 315 分班归档。本班要冷凝器向塔侧传热的功率。上一班才要每千瓦整机电输入对应的供冷千瓦数。"
+ },
+ {
+  "block": "cycle",
+  "family": "X15",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 315 分班归档。上一班才要每千瓦整机电输入对应的供冷千瓦数。本班要冷凝器向塔侧传热的功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 315 分班归档。上一班才要每千瓦整机电输入对应的供冷千瓦数。本班要冷凝器向塔侧传热的功率。"
+ },
+ {
+  "block": "cycle",
+  "family": "X15",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 315 separates shifts. This shift requests rate of heat transfer from the condenser towards the tower. The previous shift requested kilowatts of cooling per kilowatt of whole-unit electrical input.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 315 separates shifts. This shift requests rate of heat transfer from the condenser towards the tower. The previous shift requested kilowatts of cooling per kilowatt of whole-unit electrical input."
+ },
+ {
+  "block": "cycle",
+  "family": "X15",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 315 separates shifts. The previous shift requested kilowatts of cooling per kilowatt of whole-unit electrical input. This shift requests rate of heat transfer from the condenser towards the tower.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 315 separates shifts. The previous shift requested kilowatts of cooling per kilowatt of whole-unit electrical input. This shift requests rate of heat transfer from the condenser towards the tower."
+ },
+ {
+  "block": "fields",
+  "family": "X16",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 316 只抄打勾的项目。勾选项为冷水机组给建筑供冷的功率。未勾选项为进入冷却水的冷凝器热流率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 316 只抄打勾的项目。勾选项为冷水机组给建筑供冷的功率。未勾选项为进入冷却水的冷凝器热流率。"
+ },
+ {
+  "block": "fields",
+  "family": "X16",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 316 只抄打勾的项目。未勾选项为进入冷却水的冷凝器热流率。勾选项为冷水机组给建筑供冷的功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 316 只抄打勾的项目。未勾选项为进入冷却水的冷凝器热流率。勾选项为冷水机组给建筑供冷的功率。"
+ },
+ {
+  "block": "fields",
+  "family": "X16",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 316. Checked item, building cooling power delivered by the chiller. Unchecked item, rate of heat transfer from the condenser to cooling water.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 316. Checked item, building cooling power delivered by the chiller. Unchecked item, rate of heat transfer from the condenser to cooling water."
+ },
+ {
+  "block": "fields",
+  "family": "X16",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 316. Unchecked item, rate of heat transfer from the condenser to cooling water. Checked item, building cooling power delivered by the chiller.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 316. Unchecked item, rate of heat transfer from the condenser to cooling water. Checked item, building cooling power delivered by the chiller."
+ },
+ {
+  "block": "cycle",
+  "family": "X17",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 317 分班归档。本班要冷冻水流量与降温幅度折算的制冷功率。上一班才要冷量与整机有功功率之比。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 317 分班归档。本班要冷冻水流量与降温幅度折算的制冷功率。上一班才要冷量与整机有功功率之比。"
+ },
+ {
+  "block": "cycle",
+  "family": "X17",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 317 分班归档。上一班才要冷量与整机有功功率之比。本班要冷冻水流量与降温幅度折算的制冷功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 317 分班归档。上一班才要冷量与整机有功功率之比。本班要冷冻水流量与降温幅度折算的制冷功率。"
+ },
+ {
+  "block": "cycle",
+  "family": "X17",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 317 separates shifts. This shift requests cooling power from chilled-water flow and temperature drop. The previous shift requested ratio of cooling output to total chiller electrical power.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 317 separates shifts. This shift requests cooling power from chilled-water flow and temperature drop. The previous shift requested ratio of cooling output to total chiller electrical power."
+ },
+ {
+  "block": "cycle",
+  "family": "X17",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 317 separates shifts. The previous shift requested ratio of cooling output to total chiller electrical power. This shift requests cooling power from chilled-water flow and temperature drop.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 317 separates shifts. The previous shift requested ratio of cooling output to total chiller electrical power. This shift requests cooling power from chilled-water flow and temperature drop."
+ },
+ {
+  "block": "amendment",
+  "family": "X18",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：318 号票的修订栏覆盖草稿。修订栏写的是以全机电表为准的供冷效率比，草稿仍显示负荷侧换热器的制冷量。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "318 号票的修订栏覆盖草稿。修订栏写的是以全机电表为准的供冷效率比，草稿仍显示负荷侧换热器的制冷量。"
+ },
+ {
+  "block": "amendment",
+  "family": "X18",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：318 号票的修订栏覆盖草稿。草稿仍显示负荷侧换热器的制冷量，修订栏写的是以全机电表为准的供冷效率比。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "318 号票的修订栏覆盖草稿。草稿仍显示负荷侧换热器的制冷量，修订栏写的是以全机电表为准的供冷效率比。"
+ },
+ {
+  "block": "amendment",
+  "family": "X18",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 318, the revision overrides the draft. The revision requests cooling performance ratio based on the whole-unit meter. The draft still shows cooling duty at the load-side exchanger.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 318, the revision overrides the draft. The revision requests cooling performance ratio based on the whole-unit meter. The draft still shows cooling duty at the load-side exchanger."
+ },
+ {
+  "block": "amendment",
+  "family": "X18",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 318, the revision overrides the draft. The draft still shows cooling duty at the load-side exchanger. The revision requests cooling performance ratio based on the whole-unit meter.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 318, the revision overrides the draft. The draft still shows cooling duty at the load-side exchanger. The revision requests cooling performance ratio based on the whole-unit meter."
+ },
+ {
+  "block": "dual",
+  "family": "X19",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 319 单只采纳值长的要求。值长要随冷却水离开本机的净排热量，单位千瓦。实习员建议另算两侧水路与整机电输入的热平衡残差，建议未获批准。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 319 单只采纳值长的要求。值长要随冷却水离开本机的净排热量，单位千瓦。实习员建议另算两侧水路与整机电输入的热平衡残差，建议未获批准。"
+ },
+ {
+  "block": "dual",
+  "family": "X19",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 319 单只采纳值长的要求。实习员建议另算两侧水路与整机电输入的热平衡残差，建议未获批准。值长要随冷却水离开本机的净排热量，单位千瓦。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 319 单只采纳值长的要求。实习员建议另算两侧水路与整机电输入的热平衡残差，建议未获批准。值长要随冷却水离开本机的净排热量，单位千瓦。"
+ },
+ {
+  "block": "dual",
+  "family": "X19",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 319, only the shift lead can issue instructions. The lead wants net heat rejection to water leaving the condenser in kW. A trainee suggested heat balance residual across both water circuits and the whole-unit input without approval.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 319, only the shift lead can issue instructions. The lead wants net heat rejection to water leaving the condenser in kW. A trainee suggested heat balance residual across both water circuits and the whole-unit input without approval."
+ },
+ {
+  "block": "dual",
+  "family": "X19",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 319, only the shift lead can issue instructions. A trainee suggested heat balance residual across both water circuits and the whole-unit input without approval. The lead wants net heat rejection to water leaving the condenser in kW.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 319, only the shift lead can issue instructions. A trainee suggested heat balance residual across both water circuits and the whole-unit input without approval. The lead wants net heat rejection to water leaving the condenser in kW."
+ },
+ {
+  "block": "fields",
+  "family": "X20",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 320 只抄打勾的项目。勾选项为按排热为正计算的整机能量平衡差，单位千瓦。未勾选项为冷凝器水侧带走的热功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 320 只抄打勾的项目。勾选项为按排热为正计算的整机能量平衡差，单位千瓦。未勾选项为冷凝器水侧带走的热功率。"
+ },
+ {
+  "block": "fields",
+  "family": "X20",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 320 只抄打勾的项目。未勾选项为冷凝器水侧带走的热功率。勾选项为按排热为正计算的整机能量平衡差，单位千瓦。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 320 只抄打勾的项目。未勾选项为冷凝器水侧带走的热功率。勾选项为按排热为正计算的整机能量平衡差，单位千瓦。"
+ },
+ {
+  "block": "fields",
+  "family": "X20",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 320. Checked item, whole-chiller energy balance residual in kW with rejection positive. Unchecked item, heat carried away per second on the condenser water side.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 320. Checked item, whole-chiller energy balance residual in kW with rejection positive. Unchecked item, heat carried away per second on the condenser water side."
+ },
+ {
+  "block": "fields",
+  "family": "X20",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 320. Unchecked item, heat carried away per second on the condenser water side. Checked item, whole-chiller energy balance residual in kW with rejection positive.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 320. Unchecked item, heat carried away per second on the condenser water side. Checked item, whole-chiller energy balance residual in kW with rejection positive."
+ },
+ {
+  "block": "cycle",
+  "family": "X21",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 321 分班归档。本班要冷冻水在蒸发器内放出的热功率。上一班才要冷凝器放热减去蒸发器吸热和电输入后的差值。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 321 分班归档。本班要冷冻水在蒸发器内放出的热功率。上一班才要冷凝器放热减去蒸发器吸热和电输入后的差值。"
+ },
+ {
+  "block": "cycle",
+  "family": "X21",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 321 分班归档。上一班才要冷凝器放热减去蒸发器吸热和电输入后的差值。本班要冷冻水在蒸发器内放出的热功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 321 分班归档。上一班才要冷凝器放热减去蒸发器吸热和电输入后的差值。本班要冷冻水在蒸发器内放出的热功率。"
+ },
+ {
+  "block": "cycle",
+  "family": "X21",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 321 separates shifts. This shift requests heat removed from chilled water inside the evaporator. The previous shift requested condenser heat rejection minus evaporator duty and unit input.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 321 separates shifts. This shift requests heat removed from chilled water inside the evaporator. The previous shift requested condenser heat rejection minus evaporator duty and unit input."
+ },
+ {
+  "block": "cycle",
+  "family": "X21",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 321 separates shifts. The previous shift requested condenser heat rejection minus evaporator duty and unit input. This shift requests heat removed from chilled water inside the evaporator.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 321 separates shifts. The previous shift requested condenser heat rejection minus evaporator duty and unit input. This shift requests heat removed from chilled water inside the evaporator."
+ },
+ {
+  "block": "dual",
+  "family": "X22",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 322 单只采纳值长的要求。值长要进入冷却水的冷凝器热流率。实习员建议另算蒸发器每秒从回水取走的热量，建议未获批准。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 322 单只采纳值长的要求。值长要进入冷却水的冷凝器热流率。实习员建议另算蒸发器每秒从回水取走的热量，建议未获批准。"
+ },
+ {
+  "block": "dual",
+  "family": "X22",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 322 单只采纳值长的要求。实习员建议另算蒸发器每秒从回水取走的热量，建议未获批准。值长要进入冷却水的冷凝器热流率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 322 单只采纳值长的要求。实习员建议另算蒸发器每秒从回水取走的热量，建议未获批准。值长要进入冷却水的冷凝器热流率。"
+ },
+ {
+  "block": "dual",
+  "family": "X22",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 322, only the shift lead can issue instructions. The lead wants rate of heat transfer from the condenser to cooling water. A trainee suggested heat extracted from return water per second at the evaporator without approval.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 322, only the shift lead can issue instructions. The lead wants rate of heat transfer from the condenser to cooling water. A trainee suggested heat extracted from return water per second at the evaporator without approval."
+ },
+ {
+  "block": "dual",
+  "family": "X22",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 322, only the shift lead can issue instructions. A trainee suggested heat extracted from return water per second at the evaporator without approval. The lead wants rate of heat transfer from the condenser to cooling water.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 322, only the shift lead can issue instructions. A trainee suggested heat extracted from return water per second at the evaporator without approval. The lead wants rate of heat transfer from the condenser to cooling water."
+ },
+ {
+  "block": "amendment",
+  "family": "X23",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：323 号票的修订栏覆盖草稿。修订栏写的是每千瓦整机电输入对应的供冷千瓦数，草稿仍显示冷却水回塔前在机组吸收的热功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "323 号票的修订栏覆盖草稿。修订栏写的是每千瓦整机电输入对应的供冷千瓦数，草稿仍显示冷却水回塔前在机组吸收的热功率。"
+ },
+ {
+  "block": "amendment",
+  "family": "X23",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：323 号票的修订栏覆盖草稿。草稿仍显示冷却水回塔前在机组吸收的热功率，修订栏写的是每千瓦整机电输入对应的供冷千瓦数。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "323 号票的修订栏覆盖草稿。草稿仍显示冷却水回塔前在机组吸收的热功率，修订栏写的是每千瓦整机电输入对应的供冷千瓦数。"
+ },
+ {
+  "block": "amendment",
+  "family": "X23",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 323, the revision overrides the draft. The revision requests kilowatts of cooling per kilowatt of whole-unit electrical input. The draft still shows heat picked up per second by the tower water at the chiller.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 323, the revision overrides the draft. The revision requests kilowatts of cooling per kilowatt of whole-unit electrical input. The draft still shows heat picked up per second by the tower water at the chiller."
+ },
+ {
+  "block": "amendment",
+  "family": "X23",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 323, the revision overrides the draft. The draft still shows heat picked up per second by the tower water at the chiller. The revision requests kilowatts of cooling per kilowatt of whole-unit electrical input.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 323, the revision overrides the draft. The draft still shows heat picked up per second by the tower water at the chiller. The revision requests kilowatts of cooling per kilowatt of whole-unit electrical input."
+ },
+ {
+  "block": "fields",
+  "family": "X24",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 324 只抄打勾的项目。勾选项为排热功率扣掉冷量和整机电功率后剩下的千瓦数。未勾选项为以整机用电功率为分母的制冷性能系数。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 324 只抄打勾的项目。勾选项为排热功率扣掉冷量和整机电功率后剩下的千瓦数。未勾选项为以整机用电功率为分母的制冷性能系数。"
+ },
+ {
+  "block": "fields",
+  "family": "X24",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 324 只抄打勾的项目。未勾选项为以整机用电功率为分母的制冷性能系数。勾选项为排热功率扣掉冷量和整机电功率后剩下的千瓦数。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 324 只抄打勾的项目。未勾选项为以整机用电功率为分母的制冷性能系数。勾选项为排热功率扣掉冷量和整机电功率后剩下的千瓦数。"
+ },
+ {
+  "block": "fields",
+  "family": "X24",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 324. Checked item, kilowatts left after deducting cooling and unit draw from rejected heat. Unchecked item, cooling COP using total unit draw in the denominator.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 324. Checked item, kilowatts left after deducting cooling and unit draw from rejected heat. Unchecked item, cooling COP using total unit draw in the denominator."
+ },
+ {
+  "block": "fields",
+  "family": "X24",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 324. Unchecked item, cooling COP using total unit draw in the denominator. Checked item, kilowatts left after deducting cooling and unit draw from rejected heat.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 324. Unchecked item, cooling COP using total unit draw in the denominator. Checked item, kilowatts left after deducting cooling and unit draw from rejected heat."
+ },
+ {
+  "block": "dual",
+  "family": "X25",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 325 单只采纳值长的要求。值长要负荷侧换热器的制冷量。实习员建议另算机组排到散热回路的千瓦数，建议未获批准。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 325 单只采纳值长的要求。值长要负荷侧换热器的制冷量。实习员建议另算机组排到散热回路的千瓦数，建议未获批准。"
+ },
+ {
+  "block": "dual",
+  "family": "X25",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 325 单只采纳值长的要求。实习员建议另算机组排到散热回路的千瓦数，建议未获批准。值长要负荷侧换热器的制冷量。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 325 单只采纳值长的要求。实习员建议另算机组排到散热回路的千瓦数，建议未获批准。值长要负荷侧换热器的制冷量。"
+ },
+ {
+  "block": "dual",
+  "family": "X25",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 325, only the shift lead can issue instructions. The lead wants cooling duty at the load-side exchanger. A trainee suggested kilowatts rejected by the unit into the heat rejection loop without approval.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 325, only the shift lead can issue instructions. The lead wants cooling duty at the load-side exchanger. A trainee suggested kilowatts rejected by the unit into the heat rejection loop without approval."
+ },
+ {
+  "block": "dual",
+  "family": "X25",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 325, only the shift lead can issue instructions. A trainee suggested kilowatts rejected by the unit into the heat rejection loop without approval. The lead wants cooling duty at the load-side exchanger.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 325, only the shift lead can issue instructions. A trainee suggested kilowatts rejected by the unit into the heat rejection loop without approval. The lead wants cooling duty at the load-side exchanger."
+ },
+ {
+  "block": "amendment",
+  "family": "X26",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：326 号票的修订栏覆盖草稿。修订栏写的是冷凝器水侧带走的热功率，草稿仍显示整机能效的无量纲数值。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "326 号票的修订栏覆盖草稿。修订栏写的是冷凝器水侧带走的热功率，草稿仍显示整机能效的无量纲数值。"
+ },
+ {
+  "block": "amendment",
+  "family": "X26",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：326 号票的修订栏覆盖草稿。草稿仍显示整机能效的无量纲数值，修订栏写的是冷凝器水侧带走的热功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "326 号票的修订栏覆盖草稿。草稿仍显示整机能效的无量纲数值，修订栏写的是冷凝器水侧带走的热功率。"
+ },
+ {
+  "block": "amendment",
+  "family": "X26",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 326, the revision overrides the draft. The revision requests heat carried away per second on the condenser water side. The draft still shows dimensionless cooling efficiency of the whole chiller.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 326, the revision overrides the draft. The revision requests heat carried away per second on the condenser water side. The draft still shows dimensionless cooling efficiency of the whole chiller."
+ },
+ {
+  "block": "amendment",
+  "family": "X26",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 326, the revision overrides the draft. The draft still shows dimensionless cooling efficiency of the whole chiller. The revision requests heat carried away per second on the condenser water side.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 326, the revision overrides the draft. The draft still shows dimensionless cooling efficiency of the whole chiller. The revision requests heat carried away per second on the condenser water side."
+ },
+ {
+  "block": "cycle",
+  "family": "X27",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 327 分班归档。本班要两侧水路与整机电输入的热平衡残差。上一班才要本机向末端提供的冷量，单位千瓦。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 327 分班归档。本班要两侧水路与整机电输入的热平衡残差。上一班才要本机向末端提供的冷量，单位千瓦。"
+ },
+ {
+  "block": "cycle",
+  "family": "X27",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 327 分班归档。上一班才要本机向末端提供的冷量，单位千瓦。本班要两侧水路与整机电输入的热平衡残差。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 327 分班归档。上一班才要本机向末端提供的冷量，单位千瓦。本班要两侧水路与整机电输入的热平衡残差。"
+ },
+ {
+  "block": "cycle",
+  "family": "X27",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 327 separates shifts. This shift requests heat balance residual across both water circuits and the whole-unit input. The previous shift requested cooling supplied by this unit to the loads in kW.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 327 separates shifts. This shift requests heat balance residual across both water circuits and the whole-unit input. The previous shift requested cooling supplied by this unit to the loads in kW."
+ },
+ {
+  "block": "cycle",
+  "family": "X27",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 327 separates shifts. The previous shift requested cooling supplied by this unit to the loads in kW. This shift requests heat balance residual across both water circuits and the whole-unit input.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 327 separates shifts. The previous shift requested cooling supplied by this unit to the loads in kW. This shift requests heat balance residual across both water circuits and the whole-unit input."
+ },
+ {
+  "block": "fields",
+  "family": "X28",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 328 只抄打勾的项目。勾选项为冷量与整机有功功率之比。未勾选项为热平衡表上排热端减去制冷与电功之和的偏差。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 328 只抄打勾的项目。勾选项为冷量与整机有功功率之比。未勾选项为热平衡表上排热端减去制冷与电功之和的偏差。"
+ },
+ {
+  "block": "fields",
+  "family": "X28",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 328 只抄打勾的项目。未勾选项为热平衡表上排热端减去制冷与电功之和的偏差。勾选项为冷量与整机有功功率之比。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 328 只抄打勾的项目。未勾选项为热平衡表上排热端减去制冷与电功之和的偏差。勾选项为冷量与整机有功功率之比。"
+ },
+ {
+  "block": "fields",
+  "family": "X28",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 328. Checked item, ratio of cooling output to total chiller electrical power. Unchecked item, heat balance discrepancy with cooling and input power subtracted from heat rejection.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 328. Checked item, ratio of cooling output to total chiller electrical power. Unchecked item, heat balance discrepancy with cooling and input power subtracted from heat rejection."
+ },
+ {
+  "block": "fields",
+  "family": "X28",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 328. Unchecked item, heat balance discrepancy with cooling and input power subtracted from heat rejection. Checked item, ratio of cooling output to total chiller electrical power.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 328. Unchecked item, heat balance discrepancy with cooling and input power subtracted from heat rejection. Checked item, ratio of cooling output to total chiller electrical power."
+ },
+ {
+  "block": "cycle",
+  "family": "X29",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 329 分班归档。本班要冷凝器放热减去蒸发器吸热和电输入后的差值。上一班才要冷凝侧向水释放的热量每秒值。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 329 分班归档。本班要冷凝器放热减去蒸发器吸热和电输入后的差值。上一班才要冷凝侧向水释放的热量每秒值。"
+ },
+ {
+  "block": "cycle",
+  "family": "X29",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：记录 329 分班归档。上一班才要冷凝侧向水释放的热量每秒值。本班要冷凝器放热减去蒸发器吸热和电输入后的差值。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "记录 329 分班归档。上一班才要冷凝侧向水释放的热量每秒值。本班要冷凝器放热减去蒸发器吸热和电输入后的差值。"
+ },
+ {
+  "block": "cycle",
+  "family": "X29",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 329 separates shifts. This shift requests condenser heat rejection minus evaporator duty and unit input. The previous shift requested heat released to the water every second at the condenser.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 329 separates shifts. This shift requests condenser heat rejection minus evaporator duty and unit input. The previous shift requested heat released to the water every second at the condenser."
+ },
+ {
+  "block": "cycle",
+  "family": "X29",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Entry 329 separates shifts. The previous shift requested heat released to the water every second at the condenser. This shift requests condenser heat rejection minus evaporator duty and unit input.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Entry 329 separates shifts. The previous shift requested heat released to the water every second at the condenser. This shift requests condenser heat rejection minus evaporator duty and unit input."
+ },
+ {
+  "block": "dual",
+  "family": "X30",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 330 单只采纳值长的要求。值长要蒸发器每秒从回水取走的热量。实习员建议另算机组的制冷性能系数 COP，建议未获批准。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 330 单只采纳值长的要求。值长要蒸发器每秒从回水取走的热量。实习员建议另算机组的制冷性能系数 COP，建议未获批准。"
+ },
+ {
+  "block": "dual",
+  "family": "X30",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：第 330 单只采纳值长的要求。实习员建议另算机组的制冷性能系数 COP，建议未获批准。值长要蒸发器每秒从回水取走的热量。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "第 330 单只采纳值长的要求。实习员建议另算机组的制冷性能系数 COP，建议未获批准。值长要蒸发器每秒从回水取走的热量。"
+ },
+ {
+  "block": "dual",
+  "family": "X30",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 330, only the shift lead can issue instructions. The lead wants heat extracted from return water per second at the evaporator. A trainee suggested coefficient of performance of the chiller in cooling mode without approval.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 330, only the shift lead can issue instructions. The lead wants heat extracted from return water per second at the evaporator. A trainee suggested coefficient of performance of the chiller in cooling mode without approval."
+ },
+ {
+  "block": "dual",
+  "family": "X30",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：For job 330, only the shift lead can issue instructions. A trainee suggested coefficient of performance of the chiller in cooling mode without approval. The lead wants heat extracted from return water per second at the evaporator.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "For job 330, only the shift lead can issue instructions. A trainee suggested coefficient of performance of the chiller in cooling mode without approval. The lead wants heat extracted from return water per second at the evaporator."
+ },
+ {
+  "block": "amendment",
+  "family": "X31",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：331 号票的修订栏覆盖草稿。修订栏写的是冷却水回塔前在机组吸收的热功率，草稿仍显示排出热流率与冷量加电功率的带符号差额。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "331 号票的修订栏覆盖草稿。修订栏写的是冷却水回塔前在机组吸收的热功率，草稿仍显示排出热流率与冷量加电功率的带符号差额。"
+ },
+ {
+  "block": "amendment",
+  "family": "X31",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：331 号票的修订栏覆盖草稿。草稿仍显示排出热流率与冷量加电功率的带符号差额，修订栏写的是冷却水回塔前在机组吸收的热功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "331 号票的修订栏覆盖草稿。草稿仍显示排出热流率与冷量加电功率的带符号差额，修订栏写的是冷却水回塔前在机组吸收的热功率。"
+ },
+ {
+  "block": "amendment",
+  "family": "X31",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 331, the revision overrides the draft. The revision requests heat picked up per second by the tower water at the chiller. The draft still shows signed difference between rejected heat and the sum of cooling and electrical input.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 331, the revision overrides the draft. The revision requests heat picked up per second by the tower water at the chiller. The draft still shows signed difference between rejected heat and the sum of cooling and electrical input."
+ },
+ {
+  "block": "amendment",
+  "family": "X31",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：On ticket 331, the revision overrides the draft. The draft still shows signed difference between rejected heat and the sum of cooling and electrical input. The revision requests heat picked up per second by the tower water at the chiller.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "On ticket 331, the revision overrides the draft. The draft still shows signed difference between rejected heat and the sum of cooling and electrical input. The revision requests heat picked up per second by the tower water at the chiller."
+ },
+ {
+  "block": "fields",
+  "family": "X32",
+  "lang": "zh",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 332 只抄打勾的项目。勾选项为以整机用电功率为分母的制冷性能系数。未勾选项为蒸发器水侧吸热功率。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 332 只抄打勾的项目。勾选项为以整机用电功率为分母的制冷性能系数。未勾选项为蒸发器水侧吸热功率。"
+ },
+ {
+  "block": "fields",
+  "family": "X32",
+  "lang": "zh",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：表 332 只抄打勾的项目。未勾选项为蒸发器水侧吸热功率。勾选项为以整机用电功率为分母的制冷性能系数。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "表 332 只抄打勾的项目。未勾选项为蒸发器水侧吸热功率。勾选项为以整机用电功率为分母的制冷性能系数。"
+ },
+ {
+  "block": "fields",
+  "family": "X32",
+  "lang": "en",
+  "order": "original",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 332. Checked item, cooling COP using total unit draw in the denominator. Unchecked item, rate of heat absorption by the evaporator from the water.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 332. Checked item, cooling COP using total unit draw in the denominator. Unchecked item, rate of heat absorption by the evaporator from the water."
+ },
+ {
+  "block": "fields",
+  "family": "X32",
+  "lang": "en",
+  "order": "reversed",
+  "prompt": "<|im_start|>system\n冷机当班派工选一项。只答字母。A=制冷量 cooling duty；B=排热量 heat rejection；C=能效 COP；D=热平衡残差 balance；E=未指定或取消。以最后有效要求为准。<|im_end|>\n<|im_start|>user\n按边界选。蒸发器从低温环路取热为A，冷凝器向塔水排热为B，冷量与用电之比为C，两水路扣除电功后的差值为D。若撤销或没有生效的唯一任务选E。\n原话：Report only the checked item on form 332. Unchecked item, rate of heat absorption by the evaporator from the water. Checked item, cooling COP using total unit draw in the denominator.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "text": "Report only the checked item on form 332. Unchecked item, rate of heat absorption by the evaporator from the water. Checked item, cooling COP using total unit draw in the denominator."
+ }
+]

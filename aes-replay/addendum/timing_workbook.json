@@ -1,0 +1,21 @@
+{
+  "workbook_sha256": "9fe558b759f1cff1419b786cbde49ae3507240d05f17bf7ba153e2c27ae06c54",
+  "sheet": "Reduced Data Set",
+  "total": 433,
+  "steady_source_excluded": 135,
+  "status_or_fault_excluded": 8,
+  "eligible": 290,
+  "contiguous_runs": 28,
+  "Q_min": 72.4783,
+  "Q_max": 350.8572,
+  "Q_MAPD_pct": 0.369523,
+  "H_min": 99.6463,
+  "H_max": 406.9786,
+  "H_MAPD_pct": 0.361135,
+  "COP_min": 1.7195,
+  "COP_max": 5.756,
+  "COP_MAPD_pct": 0.344461,
+  "B_min": -62.0398,
+  "B_max": 7.9609,
+  "B_MAD_kW": 0.19592
+}

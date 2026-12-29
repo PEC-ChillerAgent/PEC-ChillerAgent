@@ -1,0 +1,8 @@
+test,n,published_matches_spec,guard_matches_spec
+original,384,384,384
+reverse_records,384,384,384
+duplicate_current,384,384,384
+prefix,384,0,384
+invalid_clock,384,384,384
+missing_asset,384,384,384
+same_minute_conflict,384,384,384

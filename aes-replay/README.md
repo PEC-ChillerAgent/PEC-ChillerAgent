@@ -1,6 +1,6 @@
 # PEC-ChillerAgent | Decision replay for work orders
 
-Companion to *Tracing work order errors and testing knowledge distillation in PEC-ChillerAgent*. Version 1.0 includes authored bilingual work orders and recorded decisions. It supports offline evaluation of a read-only chiller agent. The application in the parent directory implements the earlier explanation workflow.
+Companion to *Tracing errors in chiller work orders through decision replay with PEC-ChillerAgent*. Version 1.1 includes the original results and a [research addendum](addendum/README.md) with paired clause-order inference, engineering checks and the revised figures. The original tag remains available. The parent application implements the earlier workflow.
 
 See [the methods and data dictionary](METHODS.md) for a worked example, variable definitions, table mappings and the optional adapter implementation. See [metadata](metadata.json) for attribution and sources.
 
@@ -11,6 +11,13 @@ Use a fresh checkout or extract a source archive to a writable folder. From the 
     python -B -E -s -S -X utf8 verify.py
 
 The program checks input and output digests, joins authored inputs to their IDs, runs nine scripts and compares all tracked files with their initial digests. A fresh extraction avoids mixing versions. No network or accelerator is used. The checksums detect accidental changes. They do not certify the origin of the data.
+
+For the additional analysis and the **current figures**, use the following commands. See the [addendum](addendum/README.md) for inputs and [figure guide](addendum/plates/README.md) for optional plotting dependencies.
+
+    python -B -E -s -S -X utf8 addendum/check_addendum.py
+    python -B -X utf8 addendum/plates/rebuild.py --output revised_figures --jobs 2
+
+The commands below draw the historical v1.0 artwork only.
 
 Optional figure commands require the packages pinned in requirements-figures.txt and Arial for the original typography.
 

@@ -1,0 +1,4 @@
+grouping,groups,transfer_minus_reference_pp,exact_two_sided_unadjusted
+family,32,6.25,0.06298828125
+reference,8,6.25,0.078125
+transfer,4,6.25,0.25

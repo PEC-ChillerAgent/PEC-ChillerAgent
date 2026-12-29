@@ -1,0 +1,5 @@
+start_in_run,power_relative_to_water,n_pairs,residual_closer_to_zero,tied_abs_residual,residual_farther_from_zero,changed_B_at_0p1_kW,changed_COP_at_0p01,changed_B_and_closer,median_abs_delta_B_kW,max_abs_delta_B_kW,median_abs_delta_COP,max_abs_delta_COP,min_interval_minutes,max_interval_minutes
+1,Earlier,144,76,1,67,124,119,69,0.975,13.720,0.0653,1.6121,2.000,2.083
+1,Later,144,61,1,82,130,123,54,0.975,13.720,0.0657,1.0323,2.000,2.083
+2,Earlier,118,68,4,46,106,101,63,1.425,20.790,0.0883,2.5259,2.000,2.000
+2,Later,118,46,4,68,104,101,41,1.425,20.790,0.0844,1.3062,2.000,2.000

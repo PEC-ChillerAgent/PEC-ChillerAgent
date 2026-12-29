@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the version and the Git commit used for your analysis."
 type: dataset
 title: "Decision records and replay code for PEC-ChillerAgent"
-version: "1.0"
+version: "1.1"
 authors:
   - family-names: Liu
     given-names: Zexu
@@ -13,4 +13,4 @@ authors:
   - family-names: Zhang
     given-names: Chi
 repository-code: "https://github.com/PEC-ChillerAgent/PEC-ChillerAgent"
-url: "https://github.com/PEC-ChillerAgent/PEC-ChillerAgent/tree/main/aes-replay"
+url: "https://github.com/PEC-ChillerAgent/PEC-ChillerAgent/tree/aes-replay-v1.1/aes-replay"

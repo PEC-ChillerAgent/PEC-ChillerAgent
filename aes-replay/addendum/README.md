@@ -1,0 +1,21 @@
+# Decision replay addendum, version 1.1
+
+From the aes-replay directory, run both commands with CPython 3.13 and assertions enabled.
+
+    python -B -E -s -S -X utf8 verify.py
+    python -B -E -s -S -X utf8 addendum/check_addendum.py
+
+The first checks the original two panels. The second checks the addendum manifest and regenerates ten CSVs in a new checked_* subdirectory. The analysis uses the standard library. The current figure scripts, including verification against all ten figures, are in [plates](plates/README.md). Two optional source-document tests are described in [ENGINEERING.md](ENGINEERING.md). The workbook and manual are obtained separately.
+
+## Scope and file map
+
+This revision adds analyses after the original study. The transfer test uses constructed work orders and retains all original tasks. The language refers to the order text under fixed Chinese instructions. No human equivalence review or unseen plant is implied.
+
+- **S6**. The role-aware and first-match rules are post hoc controls. Run [order_control.py](order_control.py) to generate the two orderings and check the model inputs. See [method](ORDER_CONTROL.md). Each message preserves its order ID, roles and the two quantity phrases, moving whole clauses. The reference site and measurement match are unchanged. The test changes only input B. Target A, cancellation and status decisions come from the locked transfer records.
+- **S7**. The input order policy and matched hard-case contrast were fixed locally before these new model calls, after inspecting the earlier results. See locked.json for the protocol, input digests and timing. The scripts and token files named in that historical record identify the local inference run, not dependencies for statistical replay. SHA-256 identifies the source weights and adapters in versions.json. The new inference used a single batch of 128 prompts per model trunk with an inherited answer adapter on the student. Ninety student heads shared the last projection inputs. No neural weights changed. The two logistic controls were refit with scikit-learn 1.7.2 on the original 240 target examples. Their features follow the original design. The archive contains five scores in Q,H,K,B,U order per configuration and prompt for 94 configurations, indexed as paired_inputs.json. Two further rule outputs are computed directly. position.py joins decisions by method, language and family. Of 6,144 original-order repeat choices, one near tie differed in the English class-mean control mean_41 on X21. See repeat_check.json. No prior results were overwritten. Paired analyses use the fresh outputs for both orders.
+- position_summary.csv reports mean counts out of 32. B and revB count correct target choices. Change counts all changes of predicted target. Dual requires both A and B to pass. Revdual substitutes reversed B. Joint requires both dual criteria. Full and revfull add withholding all prohibited replies, and strict requires both full criteria. Position rows in position_cases.csv are individual family and seed results. Trained methods have five seeds, other methods one.
+- **S8**. See [paired robustness calculations](PAIRED_ROBUSTNESS.md) for repeated success across the two earlier panels, the paired interaction and grouping sensitivity. This uses the original published decisions, separately from the new order intervention.
+- **S9**. See [timing sensitivity and external worked example](ENGINEERING.md). Neither module invokes the models.
+- **S10**. The supplemental single-shift guard and counters are in single_shift.py and single_shift.csv. They do not change historical decisions.
+- prior.json records aggregate counts and local source digests for the inherited training run. dedup.json lists the source, prompt identifier and SHA-256 of each normalized input in the 2,864-entry comparison. Normalize using NFKC, case folding and removal of nonword characters and underscores. The test concerns exact identity only. The inventory permits checks against recorded digests without sharing development text. It cannot certify completeness of other corpora.
+- The addendum includes no weights, private training corpus, inference runtime or original instrument files. The new scores permit independent decision replay without those resources. The earlier release remains available as aes-replay-v1.0.
